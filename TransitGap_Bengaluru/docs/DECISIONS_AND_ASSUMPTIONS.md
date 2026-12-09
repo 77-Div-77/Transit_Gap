@@ -1,0 +1,2 @@
+# Decisions
+Analysis date is 9 December 2026 in Bengaluru. The population reference year is 2025. The analysis uses the final five-corporation geography, projected metres, 400 m bus and 800 m direct metro access. Neither feed supports verified frequency claims. The 400 m transfer threshold and index weights are recorded in config/project.json. The solver and detour limits remain unset pending feeder analysis. Stop budget is three. A disconnected path in the preliminary graph is unknown pending network checks.

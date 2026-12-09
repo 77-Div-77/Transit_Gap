@@ -1,0 +1,95 @@
+{
+  "spatial_feature_counts": {
+    "study_area": 1,
+    "analysis_buffer": 1,
+    "wards": 369,
+    "corporations": 5,
+    "bmtc_stops": 10171,
+    "bmtc_routes": 8657,
+    "metro_stations": 88,
+    "metro_entrances": 235,
+    "metro_lines": 4,
+    "population_demand_cells": 86978,
+    "network_controls": 25800,
+    "pedestrian_nodes": 593679,
+    "pedestrian_edges": 661730,
+    "road_nodes": 522027,
+    "road_network": 582677
+  },
+  "allocated_people": 6048447.282546113,
+  "allocation_sql_delta": 0.0,
+  "alignment": {
+    "bmtc_stops": {
+      "median_m": 7.441641683607345,
+      "p95_m": 31.046498167725925,
+      "over_100m": 8,
+      "max_m": 256.2484321706669
+    },
+    "metro_stations": {
+      "median_m": 16.468914373809298,
+      "p95_m": 49.400548612418596,
+      "over_100m": 0,
+      "max_m": 65.59823655320609
+    },
+    "metro_entrances": {
+      "median_m": 0.4561591770118561,
+      "p95_m": 31.043217663673506,
+      "over_100m": 0,
+      "max_m": 60.89272291064877
+    },
+    "metro_line_residual_top10": [
+      [
+        69.7701920884952,
+        "Rashtreeya Vidyalaya Road",
+        "YELLOW"
+      ],
+      [
+        19.14229492014014,
+        "Nadaprabhu Kempegowda Station, Majestic",
+        "GREEN"
+      ],
+      [
+        9.513091287549615,
+        "Goraguntepalya",
+        "GREEN"
+      ],
+      [
+        9.401023099919161,
+        "Rashtreeya Vidyalaya Road",
+        "GREEN"
+      ],
+      [
+        8.413043927840114,
+        "Rajarajeshwari Nagar",
+        "PURPLE"
+      ],
+      [
+        8.330715418369365,
+        "Beratena Agrahara",
+        "YELLOW"
+      ],
+      [
+        8.080128694052233,
+        "Sri Balagangadharanatha Swamiji Station, Hosahalli",
+        "PURPLE"
+      ],
+      [
+        8.020222435314013,
+        "Hopefarm Channasandra",
+        "PURPLE"
+      ],
+      [
+        6.266079634154563,
+        "Nadaprabhu Kempegowda Station, Majestic",
+        "PURPLE"
+      ],
+      [
+        5.930616789912545,
+        "Infosys Foundation Konappana Agrahara",
+        "YELLOW"
+      ]
+    ]
+  },
+  "qgis_layers": 19,
+  "layouts": 5
+}

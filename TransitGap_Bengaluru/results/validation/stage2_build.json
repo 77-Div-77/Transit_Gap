@@ -1,0 +1,76 @@
+{
+  "wards": {
+    "count": 369,
+    "multipart": 7,
+    "holes": 1,
+    "hole_m2": 2.9802322387695312e-08,
+    "largest_holes_m2": [
+      2.9802322387695312e-08
+    ],
+    "overlaps_over_001m2": [
+      [
+        "GBA25-04-042",
+        "GBA25-04-056",
+        0.010791497072204947
+      ],
+      [
+        "GBA25-04-042",
+        "GBA25-04-041",
+        0.010791497305035591
+      ],
+      [
+        "GBA25-04-041",
+        "GBA25-04-056",
+        0.010791497168611386
+      ],
+      [
+        "GBA25-04-035",
+        "GBA25-04-062",
+        0.011683825869113207
+      ],
+      [
+        "GBA25-04-035",
+        "GBA25-04-065",
+        0.014476163312792778
+      ]
+    ]
+  },
+  "bus": {
+    "stops": 10171,
+    "local": 5342,
+    "patterns": 8657,
+    "routes": 5005,
+    "trips": 67343,
+    "coincident_coordinate_groups": 3,
+    "nameless": 0,
+    "missing_shapes": []
+  },
+  "population": {
+    "cells": 86978,
+    "nodata_cells": 2562,
+    "shared_ward_cells": 16694,
+    "sum_unallocated": 6082280.047012726,
+    "allocated": 6048447.28254654,
+    "independent_city_clip": 6048447.282546827,
+    "subtracted_overlap_m2": 0.05491206459774389
+  },
+  "roads_input": 210154,
+  "pedestrian": {
+    "nodes": 593679,
+    "edges": 661730,
+    "components": 5510,
+    "largest": 535845,
+    "isolated": 0,
+    "one_way": 0,
+    "ways": 171811
+  },
+  "road": {
+    "nodes": 522027,
+    "edges": 582677,
+    "components": 3710,
+    "largest": 452933,
+    "isolated": 0,
+    "one_way": 70165,
+    "ways": 154576
+  }
+}
