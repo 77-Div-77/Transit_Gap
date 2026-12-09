@@ -19,3 +19,8 @@ __pycache__/
 /results/tables/junction_candidates.csv
 /results/tables/stage3_demand_access.csv
 /results/tables/stage3_route_witnesses.csv
+/maps/stage4/
+/results/figures/
+/results/Stage4_Atlas*.pdf
+/results/tables/stage4_*.csv
+/results/tables/underserved_demand.csv

@@ -1,3 +1,9 @@
+# Stage 4 | Multimodal accessibility
+
+Open qgis/TransitGap_Stage4.qgz from the fully extracted Stage 4 package. Keep data/processed beside the other project folders. See [findings](docs/STAGE4_REPORT.md) and [methods](docs/STAGE4_METHODOLOGY.md). The atlas is results/Stage4_Atlas.pdf. Git tracks the project definition, code and summary tables. The portable ZIP also includes the large spatial databases and exports.
+
+To rebuild from the completed Stage 3 project, install python3-scipy, python3-matplotlib and poppler-utils alongside the dependencies below. Close QGIS and run bash scripts/run_stage4.sh here. To check existing outputs run /usr/bin/python3 tests/stage4_check.py.
+
 # Stages 1–3
 
 The rerun integrates the team’s project, a verified BBBike OpenStreetMap GeoPackage, dated BMTC and Namma Metro GTFS feeds and WorldPop 2025. The study uses EPSG:32643 and covers 369 wards.

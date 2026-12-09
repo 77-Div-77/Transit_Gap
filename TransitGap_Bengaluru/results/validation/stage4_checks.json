@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "cells": 86978,
+  "allocation_rows": 104708,
+  "boundary_cells": 16694,
+  "nodata": 2562,
+  "native_clipped_population": 6048447.28254654,
+  "absolute_error": 0.0,
+  "tolerance": 0.001,
+  "wards": 369,
+  "corporations": 5,
+  "stations": 88,
+  "gap_points": 21789,
+  "valid_layers": 44,
+  "layouts": 17
+}
