@@ -61,3 +61,15 @@
 **What is the practical recommendation?** Field-check both the two-stop and three-stop options. Two stops deliver 85.9% of the three-stop gain. The third adds about 336 residents and 535 m of road travel.
 
 **Is the improvement observed ridership?** It estimates potential access from residence cells under model assumptions. Ridership needs observed uptake and service operations.
+
+## Final review questions
+
+**What drives unresolved access?** Possible service or transfer evidence overlaps 1.87 million unresolved residents. The exclusive first-match total for that trigger is 1.55 million. Wider snapping alone cannot validate a crossing.
+
+**Why is 74.20% different from 50.25%?** It divides by classified residents only. The principal denominator includes all measured residents. The extreme upper bound is 82.53%.
+
+**Why keep an inbound model?** F548 has a 6.42 km directed return but needs a reversal at C0448. MF-4A could loop through C0114, adding approximately 2.24 km at the closest tested attachment. Both need signed-turn and curb checks.
+
+**Why discuss F156?** It reaches 85.9% of the best gain with two stops. A 4.5 km inbound cap selects it. The heuristic uses three stops on this same path and obtains the same unique gain.
+
+**What changed after rebuilding?** At 300, 400 and 500 m there are 38, 36 and 34 plausible sites. The fixed and regenerated solutions agree within each threshold. Stops change between thresholds.

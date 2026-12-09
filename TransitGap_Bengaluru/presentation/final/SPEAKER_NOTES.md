@@ -1,8 +1,8 @@
 # TransitGap Bengaluru · 15-slide script
 
-Slide time 17:10. Add a 2:00 demo after slide 12 and 0:30 for handoffs. Total 19:40.
+Slide time 16:30. Add a 2:00 demo after slide 12 and 0:30 for handoffs. Total 19:00.
 
-## 01 · TransitGap Bengaluru (45 seconds)
+## 01 · TransitGap Bengaluru (35 seconds)
 
 **Main point** — GIS-based multimodal accessibility and feeder connectivity
 
@@ -20,13 +20,13 @@ Slide time 17:10. Add a 2:00 demo after slide 12 and 0:30 for handoffs. Total 19
 
 **Asset** — maps/final/01_Greater_Bengaluru_and_its_five_corporations.png
 
-## 02 · A stop nearby is only part of the trip (65 seconds)
+## 02 · A stop nearby is only part of the trip (55 seconds)
 
 **Main point** — Background and literature
 
-- Kori et al. · Bengaluru transfers
-- Rathod et al. · composite index
-- Church and ReVelle · maximal coverage
+- Kori et al. (2026) · Bengaluru transfers
+- Rathod et al. (2025) · composite index
+- Church & ReVelle (1974) · maximal coverage
 
 **Say** — Kori and colleagues motivate checking transfers and traveller experience. Rathod and colleagues motivate a transparent composite index. Church and ReVelle provide the basis for maximizing covered demand under a facility budget.
 
@@ -36,13 +36,15 @@ Slide time 17:10. Add a 2:00 demo after slide 12 and 0:30 for handoffs. Total 19
 
 **Asset** — maps/final/02_Bus_and_metro_networks.png
 
-## 03 · Where would a feeder help most? (60 seconds)
+## 03 · Where would a feeder help most? (55 seconds)
 
-**Main point** — Problem and research questions
+**Main point** — Problem and five objectives
 
-- Which wards have confirmed gaps?
-- Which stations lack strong bus connections?
-- Which feasible set of up to three stops reaches the most people?
+- Map BMTC and metro networks
+- Measure walking access
+- Score bus–metro integration
+- Locate population-weighted gaps
+- Design a feeder with up to three stops
 
 **Say** — We ask where underserved residents are located and how a feeder can improve access without counting a resident twice.
 
@@ -52,7 +54,7 @@ Slide time 17:10. Add a 2:00 demo after slide 12 and 0:30 for handoffs. Total 19
 
 **Asset** — Editable slide text and figures
 
-## 04 · From spatial layers to feeder scenarios (70 seconds)
+## 04 · From spatial layers to feeder scenarios (65 seconds)
 
 **Main point** — End-to-end methodology
 
@@ -73,12 +75,13 @@ Slide time 17:10. Add a 2:00 demo after slide 12 and 0:30 for handoffs. Total 19
 
 **Main point** — Study area and inputs
 
-- GBA boundaries and notifications
-- BMTC and BMRCL dated GTFS
-- OSM streets and station entrances
+- 10,171 BMTC stops · 5,160 analysed
+- 5,005 route IDs · 8,657 patterns
+- 4,617 boardable IDs in city wards
+- 88 metro stations · 9 Dec 2026
 - WorldPop 2025 population counts
 
-**Say** — The GBA counters add to 369 wards. Transport comes from pinned unofficial feeds with published metro evidence. WorldPop represents 2025 and the model uses a December 2026 service snapshot.
+**Say** — We mapped 369 wards across five corporations. One route ID can include several directional stop sequences. The web map shows 8,264 local pattern geometries. We use unofficial service feeds and 2025 population estimates.
 
 **Technical explanation** — UTM 43N, EPSG:32643, measures local distances in metres. The native count raster is not resampled for the population overlay.
 
@@ -86,7 +89,7 @@ Slide time 17:10. Add a 2:00 demo after slide 12 and 0:30 for handoffs. Total 19
 
 **Asset** — maps/final/01_Greater_Bengaluru_and_its_five_corporations.png
 
-## 06 · How QGIS integrates the data (65 seconds)
+## 06 · How QGIS integrates the data (60 seconds)
 
 **Main point** — Data integration and preprocessing
 
@@ -95,7 +98,7 @@ Slide time 17:10. Add a 2:00 demo after slide 12 and 0:30 for handoffs. Total 19
 - Directed pedestrian and road graphs
 - QGIS layout export shown
 
-**Say** — The editable project contains transport, ward, network and population views in one coordinate system. The displayed image is an actual QGIS layout export. Replace it with the local desktop screenshot if captured.
+**Say** — The layout shows ward boundaries, stops, routes and metro lines in the actual QGIS project. The metre-based coordinate system lets us compare walking and road distances.
 
 **Technical explanation** — We retain source geometry and apply edits or visualization styles to derived data. Use the layer tree to locate the cleaned sources and results.
 
@@ -103,14 +106,15 @@ Slide time 17:10. Add a 2:00 demo after slide 12 and 0:30 for handoffs. Total 19
 
 **Asset** — maps/final/02_Bus_and_metro_networks.png
 
-## 07 · Walking limits change who qualifies (75 seconds)
+## 07 · Walking limits change who qualifies (70 seconds)
 
 **Main point** — Walking accessibility
 
-- 400 m to bus · 800 m to metro
+- 400 m bus walk · 800 m metro walk
 - 400 m transfer to a mapped gate
-- Bus access · 82.84% straight line
-- Bus access · 51.51% network
+- 82.84% within a circular bus buffer
+- 51.51% within a network walk
+- QGIS layout export
 
 **Say** — The straight line is a lower bound. The pedestrian graph includes connectors from snapped origins and destinations. Crossings and disconnected links can increase the distance or leave it unresolved.
 
@@ -141,13 +145,14 @@ Slide time 17:10. Add a 2:00 demo after slide 12 and 0:30 for handoffs. Total 19
 
 **Main point** — Population-weighted accessibility
 
-- 6,048,447 measured residents
-- 65.37% have a complete index
-- 0.541 weighted mean on complete cases
+- 50.25% qualify for metro access
+- 17.47% confirmed underserved
+- 32.27% unresolved · kept separate
+- Weighted mean 0.541 across 65.37% with complete scores
 
 **Say** — We assign a cell share to each ward by intersection area. The city index is the sum of score times population over the population with a complete score.
 
-**Technical explanation** — A cell with zero measured population contributes no weight. Splitting one boundary cell across wards preserves the count.
+**Technical explanation** — A cell with zero measured population contributes no weight. Splitting one boundary cell across wards preserves the count. Uncertain transfers could change classification. The logical coverage range is 50.25 to 82.53 percent. Of classified residents, 74.20 percent qualify.
 
 **Transition** — Locate the confirmed gap.
 
@@ -157,43 +162,47 @@ Slide time 17:10. Add a 2:00 demo after slide 12 and 0:30 for handoffs. Total 19
 
 **Main point** — Underserved areas and pilot choice
 
-- 1.06 million in the confirmed city gap
-- Kundalahalli gap · 23,737 residents
-- 51.60% of measured ward residents
+- 23,737 confirmed gap residents
+- Seven nearby anchor stations
+- 21 eligible road junctions
+- Citywide · 11 weak, 23 watch
+- 42 stronger, 12 insufficient evidence
 
 **Say** — The pilot is East ward 37. From the twenty largest gaps, selection also considered weak access, nearby gate anchors and plausible road connections.
 
-**Technical explanation** — Unresolved access stays separate. The confirmed ward gap is the pool for the incremental objective.
+**Technical explanation** — Unresolved access stays separate. The confirmed ward gap is the pool for the incremental objective. Sampigehalli and Yamalur had no qualifying anchor within five kilometres of their centroids.
 
 **Transition** — Turn possible sites into valid inbound options.
 
 **Asset** — maps/final/07_Where_residents_lack_qualifying_metro_access.png
 
-## 11 · One route can serve up to three sites (90 seconds)
+## 11 · One route can serve up to three sites (95 seconds)
 
 **Main point** — Feasibility and optimization
 
-- 505 screened → 36 retained
-- 555 directed inbound alternatives
-- Maximize Σ population × covered cell
-- 7.5 km and 1.8 circuity limits
+- Maximize unique residents reached
+- Binary x stops ≤ 3 · z routes ≤ 1
+- Count y once per reachable cell
+- 36 sites on 555 screened paths
+- 7.5 km · 1.8× · approval pending
 
 **Say** — Candidate stops lie on eligible roads and require an evidenced pedestrian link. Each selected site must sit on the same activated inbound path.
 
-**Technical explanation** — Binary x selects stops, y indicates cell coverage and z activates a route. Sum x is at most three. y is capped by the reachable selected stops and counts each cell once. HiGHS matched enumeration.
+**Technical explanation** — Binary x selects stops, y indicates cell coverage and z activates a route. Sum x is at most three. y is capped by the reachable selected stops and counts each cell once. HiGHS matched enumeration. The optimum applies only to this catalogue. The heuristic ranks sites by standalone reach and checks compatibility.
 
 **Transition** — Compare the actual competing scenarios.
 
 **Asset** — maps/final/09_Kundalahalli_feeder_candidates.png
 
-## 12 · Three stops add access for 2,381 residents (90 seconds)
+## 12 · Three stops add access for 2,381 residents (85 seconds)
 
 **Main point** — Comparable pilot scenarios
 
-- Existing · 22.69%
-- Heuristic · 27.13% · +2,045
-- Optimized · 27.86% · +2,381
+- Baseline · 22.69%
+- Heuristic · 27.13% · +2,045 · 4.44 km
+- Optimized · 27.86% · +2,381 · 4.97 km
 - Gain over baseline · 5.18 points
+- Two stops also reach +2,045
 
 **Say** — F548 is a 4.97 km inbound route ending near the SAP Labs transfer. The three selected stops are C0448, C0093 and C0114.
 
@@ -207,14 +216,14 @@ Slide time 17:10. Add a 2:00 demo after slide 12 and 0:30 for handoffs. Total 19
 
 **Main point** — Accuracy and sensitivity
 
-- 12 walking threshold combinations
-- Four weighting schemes · ρ ≥ 0.986
-- 24 route constraint scenarios
-- 10 network rechecks · 0 field visits
+- 10 walks rechecked on the same graph
+- 0 of 14 visits complete
+- Ward rank correlation ≥ 0.986
+- 300 / 400 / 500 m give different sites
 
 **Say** — The same-network checks agreed in ten sampled walks. They compare implementations and do not provide independent field accuracy.
 
-**Technical explanation** — Weights preserved the pilot. Different walking thresholds can change selected stops. A 5 km cap and 1.4 circuity still admit F548.
+**Technical explanation** — Weights preserved the pilot. Different walking thresholds can change selected stops. A 5 km cap and 1.4 circuity still admit F548. Rebuilding candidates gave 38, 36 and 34 sites, matching fixed-catalogue gains of 2,354, 2,381 and 2,336 people.
 
 **Transition** — Describe what must be checked physically.
 
@@ -224,12 +233,13 @@ Slide time 17:10. Add a 2:00 demo after slide 12 and 0:30 for handoffs. Total 19
 
 **Main point** — Discussion and future work
 
-- Visit 14 planned locations
-- Check curb, crossing and gate access
-- Verify turning and return route
-- Obtain service approval
+- Unofficial GTFS · seven missing gate sets
+- Walking limits affect site choice
+- F548 round trip · 11.39 km modelled
+- Verify reversal and curb access
+- Check gate B and seek approval
 
-**Say** — The feeder is a standalone inbound concept. We need observations from residential paths, boarding sites, transfer walks and the station gate.
+**Say** — F548 has a directed road path back, but the bus would have to reverse direction at C0448. F156 faces the same issue at C0093. Even our MF-4A loop needs a reversal. We recommend checking these sites before choosing a service.
 
 **Technical explanation** — Population is modelled. GTFS is unofficial and structural choices replace unverified frequency. No independent walking error can be estimated yet.
 

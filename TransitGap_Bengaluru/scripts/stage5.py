@@ -15,6 +15,15 @@ R=Path('results/stage5')
 R.mkdir(exist_ok=True,parents=True)
 cfg=json.load(open('config/project.json'))
 C=cfg['stage5']
+snap_m=cfg['walking_snap_m']
+budget=cfg['max_stops']
+assert isinstance(budget,int) and budget>=0
+bus_m=cfg['bus_m']
+if len(sys.argv)>1:
+    # Controlled pilot experiment using Stage 6 reclassification at fixed metro threshold.
+    bus_m=int(sys.argv[1])
+    R=Path('results/validation')/f'bus_{bus_m}'
+    R.mkdir(parents=True,exist_ok=True)
 db=sqlite3.connect(P/'TransitGap.gpkg')
 db.execute("attach 'data/processed/Stage4.gpkg' as s")
 db.row_factory=sqlite3.Row
@@ -23,6 +32,9 @@ def features(name):
     return {f.GetFID():f for f in src.GetLayerByName(name)}
 def xy(f):return f.geometry().GetPoint_2D()
 def save(name,rows):
+    if not rows:
+        (R/(name+'.csv')).write_text('')
+        return
     with open(R/(name+'.csv'),'w',newline='') as file:
         w=csv.DictWriter(file,fieldnames=list(rows[0]),lineterminator='\n')
         w.writeheader()
@@ -83,14 +95,18 @@ anchors={n:r for n,r in anchors.items() if np.linalg.norm(X[n]-center)<=C['radiu
 print(len(anchors),len(edges),len(bad))
 demand=[dict(r) for r in db.execute("""select d.cell_id,d.demand_x,d.demand_y,d.snap_ok,d.combined_status,a.ward_uid,a.population
  from underserved_demand d join demand_ward_allocation a using(cell_id) where a.ward_uid=? and a.population>0 order by d.cell_id""",(uid,))]
-D=np.array([[r['demand_x'],r['demand_y']] for r in demand])
+if len(sys.argv)>1:
+    with open(R/'eligible.csv') as file:
+        demand=[dict(cell_id=r['cell_id'],population=float(r['population']),demand_x=float(r['x']),demand_y=float(r['y']),snap_ok=int(r['snap']),combined_status=0,ward_uid=uid) for r in csv.DictReader(file)]
+    pilot['gap']=sum(r['population'] for r in demand)
+D=np.array([[r['demand_x'],r['demand_y']] for r in demand]).reshape(-1,2)
 pop=np.array([r['population'] for r in demand])
 assert abs(pop.sum()-pilot['gap'])<.001
 walk=Network(P/'pedestrian_graph.npz')
-orig=walk.snap(D,75)
+orig=walk.snap(D,snap_m['demand']) if len(D) else None
 gates={f['gate_id']:f for f in features('metro_entrances').values()}
 for n,r in list(anchors.items()):
-    dist=walk.distances_to(walk.snap(X[[n]],45),walk.snap(np.array([xy(gates[r['gate_id']])]),45),400,local=True)[0]
+    dist=walk.distances_to(walk.snap(X[[n]],snap_m['bus']),walk.snap(np.array([xy(gates[r['gate_id']])]),snap_m['gate']),cfg['transfer_m'],local=True)[0]
     if not np.isfinite(dist):del anchors[n]
     else:r['node_walk']=float(dist)
 u,v=np.array(list(edges)).T
@@ -112,7 +128,7 @@ coverage={}
 dt=cKDTree(D)
 for k,(priority,offset,n,s,name) in enumerate(sorted(candidates)):
     cid=f'C{k+1:04}'
-    idx=np.array(dt.query_ball_point(X[n],400.0001),int)
+    idx=np.array(dt.query_ball_point(X[n],bus_m+.0001),int)
     row=dict(candidate=cid,node=n,x=X[n,0],y=X[n,1],kind=['Existing stop area','New junction','New roadside'][priority],stop_id=s,stop_name=name,offset_m=offset,road=classes[n],status='Rejected',reason='',individual=0.)
     audit.append(row)
     if offset>C['offset']:row['reason']='Road offset'
@@ -126,8 +142,8 @@ for k,(priority,offset,n,s,name) in enumerate(sorted(candidates)):
                 choices.append((j,a))
         if not choices:row['reason']='No eligible directed path within limits'
         else:
-            wd=walk.distances_to(orig.select(idx),walk.snap(X[[n]],45),400,local=True)
-            cover={int(i):float(d) for i,d in zip(idx,wd) if np.isfinite(d) and d<=400 and demand[i]['snap_ok']}
+            wd=walk.distances_to(orig.select(idx),walk.snap(X[[n]],snap_m['bus']),bus_m,local=True)
+            cover={int(i):float(d) for i,d in zip(idx,wd) if np.isfinite(d) and d<=bus_m and demand[i]['snap_ok']}
             if not cover:row['reason']='No confirmed pedestrian demand'
             else:
                 accepted[n]=cid
@@ -159,6 +175,7 @@ save('coverage_matrix',[dict(candidate=c,cell_id=demand[i]['cell_id'],walk_m=d,p
 def union(ids):return set().union(*(coverage[c] for c in ids))
 def gain(ids):return float(pop[sorted(union(ids))].sum())
 def solve(weights,sets,options,b):
+    if not sets or not options or not b or not len(weights):return 0.,0.
     # Variables ordered as stop, covered cell, active route.
     ids=list(sets)
     m,n,q=len(ids),len(weights),len(options)
@@ -179,13 +196,14 @@ def solve(weights,sets,options,b):
     if res.status!=0:raise RuntimeError(res.message)
     assert max(abs(res.x-np.rint(res.x)))<1e-6 and max(mat@np.rint(res.x)-ub)<=0
     return -res.fun,res.mip_gap
+assert solve([1],{},[],3)[0]==solve([1],{"x":{0}},[],3)[0]==solve([0],{"x":{0}},[{"x"}],1)[0]==0
 assert solve([4,5,6],{'a':{0,1},'b':{1,2},'c':{0}},[{'a','b'},{'c'}],2)[0]==15
 assert solve([4,5,6],{'a':{0,1},'b':{1,2}},[{'a'},{'b'}],2)[0]==11
 options={rid:r['eligible'].split() for rid,r in routes.items()}
 order=sorted(coverage,key=lambda c:(-gain([c]),c))
 summary=[]
 selections={}
-for b in range(4):
+for b in range(budget+1):
     t=time.perf_counter()
     objective,gap=solve(pop,coverage,list(options.values()),b)
     runtime=time.perf_counter()-t
@@ -203,17 +221,22 @@ for b in range(4):
         rid=feasible[ids]
         route=routes.get(rid,{})
         selections[method,b]=(ids,rid)
-        summary.append(dict(method=method,budget=b,selected=' '.join(ids),route=rid,station=route.get('station',''),length_m=route.get('length_m',0),excess_m=route.get('excess_m',0),gain=gain(ids),remaining=pop.sum()-gain(ids),overlap=sum(gain([c]) for c in ids)-gain(ids),status='Optimal' if method=='optimal' else 'Ranked',milp_seconds=runtime if method=='optimal' else '',gap=gap if method=='optimal' else '',feasible_sets=len(feasible)))
+        summary.append(dict(method=method,budget=b,selected=' '.join(ids),route=rid,station=route.get('station',''),length_m=route.get('length_m',0),excess_m=route.get('excess_m',0),gain=gain(ids),remaining=pop.sum()-gain(ids),overlap=sum(gain([c]) for c in ids)-gain(ids),status='No feasible positive gain' if not ids and b else 'Optimal' if method=='optimal' else 'Ranked',milp_seconds=runtime if method=='optimal' else '',gap=gap if method=='optimal' else '',feasible_sets=len(feasible)))
 save('solutions',summary)
 print(summary[-2:])
+if not selections['optimal',budget][0]:
+    print('No feasible intervention with positive gain under this budget. See solutions.csv.')
+if len(sys.argv)>1:
+    sys.exit(0)
 srs=osr.SpatialReference()
-srs.ImportFromEPSG(32643)
+srs.ImportFromEPSG(cfg['crs'])
 srs.SetAxisMappingStrategy(osr.OAMS_TRADITIONAL_GIS_ORDER)
 geo=srs.CloneGeogCS()
 geo.SetAxisMappingStrategy(osr.OAMS_TRADITIONAL_GIS_ORDER)
 transform=osr.CoordinateTransformation(srs,geo)
 out=ogr.GetDriverByName('GPKG').CreateDataSource(str(P/'Stage5.temp.gpkg'))
 def layer(name,rows,geoms):
+    if not rows:return
     geoms=list(geoms)
     add_layer(out,name,geoms[0].GetGeometryType(),rows,geoms,srs)
 layer('pilot_area',[pilot],[area])
@@ -222,7 +245,7 @@ for name,ok in [('feeder_candidate_stops',True),('rejected_candidates',False)]:
     rows=[r for r in audit if (r['candidate'] in coverage)==ok]
     layer(name,rows,[point(X[r['node']]) for r in rows])
 layer('feeder_route_alternatives',list(routes.values()),lines.values())
-ids,rid=selections['optimal',3]
+ids,rid=selections['optimal',budget]
 covered=union(ids)
 for name,indices in [('pilot_underserved_demand',range(len(D))),('newly_covered_population',sorted(covered)),('remaining_underserved_population',sorted(set(range(len(D)))-covered))]:
     layer(name,[demand[i] for i in indices],[point(D[i]) for i in indices])
@@ -230,8 +253,9 @@ save('demand',demand)
 selected=[]
 for method in ['optimal','heuristic']:
     rows=[]
-    for b in range(1,4):
+    for b in range(1,budget+1):
         ids,rid=selections[method,b]
+        if not rid:continue
         r=routes[rid]
         for c in ids:
             rec=next(z for z in audit if z['candidate']==c)
@@ -239,9 +263,9 @@ for method in ['optimal','heuristic']:
             rows.append(dict(**rec,method=method,budget=b,lon=lon,lat=lat,station=r['station'],route=rid,length_m=r['length_m'],transfer_m=r['transfer_m'],exclusive=gain(ids)-gain(set(ids)-{c}),max_walk=max(coverage[c].values()),mean_walk=sum(pop[i]*d for i,d in coverage[c].items())/rec['individual']))
     selected+=rows
     prefix='optimized' if method=='optimal' else method
-    final=[r for r in rows if r['budget']==3]
+    final=[r for r in rows if r['budget']==budget]
     layer(prefix+'_feeder_stops',final,[point(X[r['node']]) for r in final])
-    layer(prefix+'_feeder_routes',[routes[rid]],[lines[rid]])
+    if final:layer(prefix+'_feeder_routes',[routes[rid]],[lines[rid]])
 save('selected_stops',selected)
 ss=sorted(set(r['station_id'] for r in routes.values()))
 layer('pilot_stations',[dict(station_id=s,station=stations[s]['station_name']) for s in ss],[stations[s].geometry() for s in ss])

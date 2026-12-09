@@ -24,17 +24,17 @@ for (const row of rows) {
     slide.images.add({blob:bytes,contentType:'image/png',alt:row.title,fit:'contain',position:{left:502,top:166,width:730,height:411}});
     row.body.forEach((line,i)=>{
       rect(slide,'Bullet accent '+i,teal,50,200+i*66,5,36);
-      text(slide,'Key point '+i,line,67,196+i*66,417,58,{fontSize:22,bold:i===0});
+      text(slide,'Key point '+i,line,67,196+i*66,417,58,{fontSize:21,bold:i===0});
     });
   } else {
     const width=550;
     row.body.forEach((line,i)=>{
-      const x=50+(i%2)*590,y=193+Math.floor(i/2)*171;
+      const x=50+(i%2)*590,y=176+Math.floor(i/2)*(row.body.length>4?150:171);
       rect(slide,'Panel '+i,'#E8F2F3',x,y,width,141);
-      text(slide,'Key point '+i,line,x+24,y+37,width-48,85,{fontSize:30,bold:true});
+      text(slide,'Key point '+i,line,x+24,y+37,width-48,85,{fontSize:27,bold:true});
     });
   }
-  text(slide,'Credit','TransitGap Bengaluru  ·  WorldPop 2025  ·  December 2026 service snapshot',50,670,1140,25,{fontSize:15,color:muted});
+  text(slide,'Credit','TransitGap Bengaluru  ·  GBA · OSM contributors · WorldPop 2025 · BMTC and BMRCL feeds · 9 Dec 2026',50,670,1140,25,{fontSize:15,color:muted});
   text(slide,'Slide number',String(row.i).padStart(2,'0'),1180,667,55,25,{fontSize:15,bold:true,color:teal,alignment:'right'});
   slide.speakerNotes.text=[`Time ${row.t} seconds`,`Main point • ${row.subtitle}`,`Script • ${row.script}`,`Technical detail • ${row.technical}`,`Transition • ${row.transition}`].join('\n\n');
 }

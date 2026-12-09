@@ -1,0 +1,15 @@
+type,trigger,cells,population
+overlap,origin outside tolerance,5703,267290.7428210882
+first match,origin outside tolerance,5703,267290.7428210882
+overlap,station proxy only,699,59252.009760667264
+first match,station proxy only,565,50231.104602814856
+overlap,unsupported gate,122,11913.461158750331
+first match,unsupported gate,113,11320.492691037929
+overlap,unsupported linked stop,797,40755.38973775586
+first match,unsupported linked stop,524,31265.149962473035
+overlap,possible route or transfer,27093,1866292.2125494054
+first match,possible route or transfer,20932,1547991.113264166
+overlap,no routed gate within search,2226,172042.670621514
+first match,no routed gate within search,581,42987.20136815171
+overlap,no routed linked stop within search,3211,211589.9242131153
+first match,no routed linked stop within search,27,1003.2412641346455

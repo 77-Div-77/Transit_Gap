@@ -9,6 +9,10 @@ sys.path.insert(0,'.')
 from src.network import Network
 from scripts.stage3 import classify
 from scripts.stage4 import add_layer
+cfg=json.load(open('config/project.json'))
+C=cfg['stage5']
+Bwalk,Mwalk,Twalk,K=[cfg[k] for k in ('bus_m','metro_m','transfer_m','max_stops')]
+sn=cfg['walking_snap_m']
 P=Path('data/processed')
 R=Path('results/stage6')
 R.mkdir(exist_ok=True,parents=True)
@@ -41,8 +45,8 @@ bus=features('stage3_stop_connectivity')
 stations=features('stage3_stations')
 gates=[f for f in features('metro_entrances') if f['station_id'] in {s['station_id'] for s in stations}]
 walk=Network(P/'pedestrian_graph.npz')
-bs=walk.snap(pts(bus),45)
-gs=walk.snap(pts(gates),45)
+bs=walk.snap(pts(bus),sn['bus'])
+gs=walk.snap(pts(gates),sn['gate'])
 cells=list(db.execute("""select s.*,d.demand_x,d.demand_y,d.snap_ok,d.W,d.S,d.T,coalesce(w.population,0) as pilot
 from stage3_demand_access s join demand_accessibility_index d using(cell_id)
 left join demand_ward_allocation w on w.cell_id=s.cell_id and w.ward_uid=? order by s.cell_id""",(uid,)))
@@ -59,12 +63,12 @@ def state(k,t):return classify(col(k+'_straight_m'),col(k+'_network_m'),t,ok,unk
 cand={r['candidate']:r for r in read('candidate_audit') if r['status']=='Desktop plausible'}
 routes=read('alternatives')
 pilot=np.where((p>0)&ok)[0]
-orig=walk.snap(D[pilot],75)
+orig=walk.snap(D[pilot],sn['demand'])
 dist={}
 for c,r in cand.items():
-    dest=walk.snap(np.array([[float(r['x']),float(r['y'])]]),45)
-    dist[c]=walk.distances_to(orig,dest,800,local=True)
-def optimize(status,t,length,ratio,budget=3,heur=False):
+    dest=walk.snap(np.array([[float(r['x']),float(r['y'])]]),sn['bus'])
+    dist[c]=walk.distances_to(orig,dest,max(800,Bwalk),local=True)
+def optimize(status,t,length,ratio,budget=K,heur=False):
     start=time.perf_counter()
     cover={c:set(pilot[(v<=t)&(status[pilot]==0)]) for c,v in dist.items()}
     options={():None}
@@ -85,10 +89,18 @@ def optimize(status,t,length,ratio,budget=3,heur=False):
     r=options[ids] or {}
     return dict(eligible=sum(len(k)==1 for k in options),selected=' '.join(ids),stops=len(ids),route=r.get('route',''),length_m=float(r.get('length_m',0)),excess_m=float(r.get('excess_m',0)),ratio=float(r.get('ratio',0)),gain=gain(ids),status='Ranked' if heur else 'Exact enumeration',sets=len(options),seconds=time.perf_counter()-start),union(ids)
 thresholds=[]
-for b,m in itertools.product([300,400,500,800],[600,800,1000]):
+for b,m in itertools.product(sorted({300,400,500,800,Bwalk}),sorted({600,800,1000,Mwalk})):
     anybus,linked,direct=state('bus',b),state('linked',b),state('metro',m)
     s=np.where((linked==1)|(direct==1),1,np.where((linked<0)|(direct<0),-1,0))
-    if (b,m)==(400,800):
+    if m==Mwalk and '--export' in sys.argv:
+        dest=Path('results/validation')/f'bus_{b}'
+        dest.mkdir(parents=True,exist_ok=True)
+        with open(dest/'eligible.csv','w') as file:
+            w=csv.writer(file)
+            w.writerow(['cell_id','population','x','y','snap'])
+            for i in np.flatnonzero((p>0)&(s==0)):
+                w.writerow([cells[i]['cell_id'],p[i],*D[i],int(ok[i])])
+    if (b,m)==(Bwalk,Mwalk):
         ref=s
         assert np.array_equal(s,col('combined_status'))
     row=dict(bus_m=b,metro_m=m)
@@ -96,28 +108,29 @@ for b,m in itertools.product([300,400,500,800],[600,800,1000]):
         for name,mask in [('bus',anybus==1),('direct',direct==1),('assisted',linked==1),('combined',s==1),('gap',s==0),('unknown',s<0)]:
             row[area+'_'+name]=v[mask].sum()
         row[area+'_pct']=100*v[s==1].sum()/v.sum()
-    best,_=optimize(s,b,7500,1.8)
+    best,_=optimize(s,b,C['length'],C['ratio'])
     thresholds.append(dict(**row,**best))
+if '--export' in sys.argv:sys.exit(0)
 save('threshold_sensitivity',thresholds)
 limits=[]
 for length,ratio in itertools.product([3000,4000,4500,5000,6000,7500],[1.2,1.4,1.6,1.8]):
-    result,_=optimize(ref,400,length,ratio)
+    result,_=optimize(ref,Bwalk,length,ratio)
     limits.append(dict(max_m=length,max_ratio=ratio,**result))
 save('route_constraint_sensitivity',limits)
 budgets=[]
 covered={}
 for method in ['heuristic','optimal']:
     prev=0
-    for b in range(4):
-        result,ids=optimize(ref,400,7500,1.8,b,method=='heuristic')
+    for b in range(K+1):
+        result,ids=optimize(ref,Bwalk,C['length'],C['ratio'],b,method=='heuristic')
         old=next(r for r in read('solutions') if r['method']==method and int(r['budget'])==b)
         gain=result['gain']
         assert abs(gain-float(old['gain']))<.001 and result['selected']==old['selected'] and result['route']==old['route']
         covered[method,b]=ids
-        budgets.append(dict(method=method,budget=b,**result,baseline=B,population=N,unknown=U,covered=B+gain,remaining=G-gain,coverage_pct=100*(B+gain)/N,pp=100*gain/N,relative_pct=100*gain/B,gap_reduction_pct=100*gain/G,marginal=gain-prev,feasibility='Desktop only' if b else 'Existing',stage5_milp_s=old['milp_seconds']))
+        budgets.append(dict(method=method,budget=b,**result,baseline=B,population=N,unknown=U,covered=B+gain,remaining=G-gain,coverage_pct=100*(B+gain)/N,pp=100*gain/N,relative_pct=100*gain/B,gap_reduction_pct=100*gain/G if G else 0,marginal=gain-prev,feasibility='Desktop only' if ids else 'Existing',stage5_milp_s=old['milp_seconds']))
         prev=gain
 save('intervention_budget_results',budgets)
-save('scenario_comparison',[dict(budgets[0],method='baseline',status='Existing'),budgets[3],budgets[7]])
+save('scenario_comparison',[dict(budgets[0],method='baseline',status='Existing'),budgets[K],budgets[-1]])
 wards=list(db.execute('select ward_uid,weighted_A,ward_name from ward_accessibility_statistics order by ward_uid'))
 wi={r[0]:j for j,r in enumerate(wards)}
 alloc=[(idx[k],wi[w],v) for k,w,v in db.execute('select cell_id,ward_uid,population from demand_ward_allocation where population>0') if cells[idx[k]]['W'] is not None and cells[idx[k]]['T'] is not None]
@@ -142,9 +155,9 @@ save('rank_stability',stability)
 save('persistent_low',[r for r in scores if r['scheme']=='equal' and max(z['rank_low_first'] for z in scores if z['ward_uid']==r['ward_uid'])<=37])
 # Independent forward heap search, on the same OSM graph and snap model.
 import heapq
-def trace(a,targets):
-    A=walk.snap(np.array([a]),75 if len(targets)>1 else 45)
-    end=walk.snap(np.array(targets),45)
+def trace(a,targets,kind):
+    A=walk.snap(np.array([a]),sn['demand'] if len(targets)>1 else sn['bus'])
+    end=walk.snap(np.array(targets),sn['bus' if kind.startswith('bus ') else 'gate'])
     dest={}
     best=(np.inf,-1,None)
     for j,e in enumerate(end.edge):
@@ -185,7 +198,7 @@ def trace(a,targets):
     assert abs(line.Length()-d)<.001
     return j,d,line,A.offset[0],end.offset[j]
 srs=osr.SpatialReference()
-srs.ImportFromEPSG(32643)
+srs.ImportFromEPSG(cfg['crs'])
 srs.SetAxisMappingStrategy(osr.OAMS_TRADITIONAL_GIS_ORDER)
 to=osr.SpatialReference()
 to.ImportFromEPSG(4326)
@@ -199,14 +212,20 @@ def sample(kind,label,a,target,ref_m,threshold,lookup=None):
     lon,lat=ll(a)
     row=dict(sample_id=sid,category=kind,origin=label,x=a[0],y=a[1],longitude=lon,latitude=lat,destination='',end_lon='',end_lat='',model_m='',limit_m='',recheck_m='',difference_m='',straight_m='',origin_snap='',end_snap='',expected='Check curb, visibility, crossing and vehicle clearance',outcome='NOT VERIFIED')
     if target is not None:
-        j,d,line,so,se=trace(a,target)
+        j,d,line,so,se=trace(a,target,kind)
         end=target[j]
         x,y=ll(end)
         row.update(destination=lookup[j],end_lon=x,end_lat=y,model_m=ref_m,limit_m=threshold,recheck_m=d,difference_m=abs(ref_m-d),straight_m=np.linalg.norm(a-end),origin_snap=so,end_snap=se,expected='Within limit' if ref_m<=threshold else 'Over limit')
         assert abs(ref_m-d)<.001
         lines.append(line)
     samples.append(row)
-for c in ['C0448','C0093','C0114','C0104']:
+ordered={}
+for result in reversed(budgets):
+    if result['route']:
+        path=next(z for z in routes if z['route']==result['route'])
+        for site in path['eligible'].split():
+            if site in result['selected'].split():ordered[site]=True
+for c in ordered:
     r=cand[c]
     sample('Feeder site',c,np.array([float(r['x']),float(r['y'])]),None,None,None)
 gate={f['gate_id']:xy(f) for f in gates}
@@ -215,16 +234,17 @@ road=np.load(P/'road_graph.npz')['xy']
 for rid in sorted({r['route'] for r in budgets if r['route']}):
     r=next(z for z in routes if z['route']==rid)
     if any(z['origin']==str(r['terminal_node']) for z in samples):continue
-    sample('Feeder transfer',str(r['terminal_node']),road[int(r['terminal_node'])],[gate[r['gate']]],float(r['transfer_m']),400,[r['gate']])
+    sample('Feeder transfer',str(r['terminal_node']),road[int(r['terminal_node'])],[gate[r['gate']]],float(r['transfer_m']),Twalk,[r['gate']])
 for key in ['1CGGPbZL','QR5V6USf','6jpkVE30']:
     r=db.execute("select * from stage3_transfers where gate_id='KDNH_B' and stop_id=?",(key,)).fetchone()
-    sample('Bus transfer',key,np.array(stop[key]),[gate['KDNH_B']],r['walk_m'],400,['KDNH_B'])
-for k,t,loc in [('bus',400,stop),('metro',800,gate)]:
+    sample('Bus transfer',key,np.array(stop[key]),[gate['KDNH_B']],r['walk_m'],Twalk,['KDNH_B'])
+for k,t,loc in [('bus',Bwalk,stop),('metro',Mwalk,gate)]:
     d=col(k+'_network_m')
     straight=col(k+'_straight_m')
     used=set()
     for category,mask in [('inside',d<=t),('outside',d>t),('detour',(straight<t)&(d>t))]:
         choices=[i for i in pilot if mask[i] and np.isfinite(d[i]) and i not in used]
+        if not choices:continue
         i=min(choices,key=lambda i:abs(d[i]-t) if category!='detour' else straight[i]/d[i])
         used.add(i)
         sample(k+' '+category,cells[i]['cell_id'],D[i],list(loc.values()),d[i],t,list(loc))
@@ -234,7 +254,7 @@ save('field_verification_checklist',checklist)
 out=ogr.GetDriverByName('GPKG').CreateDataSource(str(P/'Stage6.tmp.gpkg'))
 add_layer(out,'validation_samples',ogr.wkbPoint,samples,[point((r['x'],r['y'])) for r in samples],srs)
 add_layer(out,'walking_checks',ogr.wkbLineString,[r for r in samples if r['model_m']!=''],lines,srs)
-changes=[dict(cell_id=cells[i]['cell_id'],population=p[i],baseline=int(ref[i]),heuristic=int(i in covered['heuristic',3]),optimized=int(i in covered['optimal',3])) for i in np.flatnonzero(p>0)]
+changes=[dict(cell_id=cells[i]['cell_id'],population=p[i],baseline=int(ref[i]),heuristic=int(i in covered['heuristic',K]),optimized=int(i in covered['optimal',K])) for i in np.flatnonzero(p>0)]
 add_layer(out,'scenario_demand',ogr.wkbPoint,changes,[point(D[idx[r['cell_id']]]) for r in changes],srs)
 out=None
 (P/'Stage6.tmp.gpkg').replace(P/'Stage6.gpkg')
@@ -247,7 +267,7 @@ for key in ['1CGGPbZL','8NHmdlwo','6jpkVE30']:
         seen.add(r['pattern_id'])
         seq=[z[0] for z in db.execute('select stop_id from bmtc_route_stop where pattern_id=? order by stop_order',(r['pattern_id'],))]
         assert r['board_order']<r['alight_order'] and r['direction_id']==r['feed_direction'] and seq[r['board_order']-1]==r['board_stop'] and seq[r['alight_order']-1]==key
-        assert r['gate_id'] in gate and r['transfer_m']<=400 and r['max_shape_offset_m']<=100
+        assert r['gate_id'] in gate and r['transfer_m']<=Twalk and r['max_shape_offset_m']<=cfg['shape_offset_m']
         patterns.append(dict(r))
         if len(seen)==4:break
 save('pattern_checks',patterns)
