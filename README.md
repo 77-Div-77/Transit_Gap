@@ -1,4 +1,6 @@
 # TransitGap Bengaluru
+**Stage 8 · Final handover.** See the [technical report source](TransitGap_Bengaluru/docs/FINAL_REPORT.md), [reproduction guide](TransitGap_Bengaluru/docs/REPRODUCIBILITY.md) and [proposal audit](TransitGap_Bengaluru/docs/FINAL_TRACEABILITY.md). The submission ZIP includes the editable deck, PDF report and GIS data. Field visits and genuine QGIS Desktop captures remain pending.
+
 
 How many Bengaluru residents can reach Namma Metro on foot or by taking a BMTC bus? This QGIS and Python study combines WorldPop 2025 population counts, pedestrian routes and transit service data across **369 wards in five corporations**.
 
