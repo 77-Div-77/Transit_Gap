@@ -25,3 +25,5 @@ __pycache__/
 /results/tables/stage4_*.csv
 /results/tables/underserved_demand.csv
 /maps/stage5/*.png
+/maps/stage6/*.png
+/results/local_survey/

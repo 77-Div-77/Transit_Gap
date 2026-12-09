@@ -1,4 +1,10 @@
 # TransitGap Bengaluru · QGIS and reproduction guide
+## Stage 6 · Evaluation and validation
+
+Extract **TransitGap_Stage6.zip** and open `qgis/TransitGap_Stage6.qgz` with the four GeoPackages together in `data/processed`. The project contains 61 layers. Read the [evaluation](docs/STAGE6_REPORT.md), [atlas](maps/stage6/Stage6_Atlas.pdf), [tables](results/stage6) and [field plan](docs/validation_summary.md). All 14 samples await observation.
+
+With complete Stage 5 inputs and current code, run `bash scripts/run_stage6.sh` from this directory. Verify outputs with `/usr/bin/python3 tests/stage6_check.py`. Keep field observations in a separate copy of the [template](results/stage6/field_verification_checklist.csv). Rebuilding regenerates the blank template.
+
 
 ## Stage 5 · Kundalahalli pilot
 
@@ -62,6 +68,7 @@ bash scripts/run_stage2.sh
 bash scripts/run_stage3.sh
 bash scripts/run_stage4.sh
 bash scripts/run_stage5.sh
+bash scripts/run_stage6.sh
 ```
 
 If the checkout is shallow, fetch full history with `git fetch --unshallow origin` before archiving.
