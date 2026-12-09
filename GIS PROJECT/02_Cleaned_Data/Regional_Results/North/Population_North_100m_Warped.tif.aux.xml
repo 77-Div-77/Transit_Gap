@@ -1,0 +1,12 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>ind_pop_2025_CN_100m_R2025A_v1</Description>
+    <Metadata>
+      <MDI key="STATISTICS_MINIMUM">0</MDI>
+      <MDI key="STATISTICS_MAXIMUM">139.96305847168</MDI>
+      <MDI key="STATISTICS_MEAN">61.03713704584</MDI>
+      <MDI key="STATISTICS_STDDEV">36.566331591035</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">96.57</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>

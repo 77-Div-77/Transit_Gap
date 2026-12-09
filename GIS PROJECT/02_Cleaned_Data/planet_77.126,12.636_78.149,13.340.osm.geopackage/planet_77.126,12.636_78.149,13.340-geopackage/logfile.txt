@@ -1,0 +1,18 @@
+File:
+  Name: /data/bbbike/extract/running/e80f150d29276cfe4e6761cf23192ac3/planet_77.126,12.636_78.149,13.340.osm.pbf
+  Format: PBF
+  Compression: none
+  Size: 58069701
+Header:
+  Bounding boxes:
+    (77.126,12.636,78.149,13.34)
+  With history: no
+  Options:
+    generator=https://download.BBBike.org
+    osmosis_replication_timestamp=2026-12-01T00:00:00Z
+    pbf_dense_nodes=true
+    pbf_optional_feature_0=Sort.Type_then_ID
+    sorting=Type_then_ID
+    timestamp=2026-12-01T00:00:00Z
+osmium2geopackage version GDAL 3.6.2, released 2023/01/02
+Warning 1: Non closed ring detected. To avoid accepting it, set the OGR_GEOMETRY_ACCEPT_UNCLOSED_RING configuration option to NO

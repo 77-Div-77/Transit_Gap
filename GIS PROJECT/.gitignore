@@ -1,0 +1,23 @@
+# Oversized original OSM dataset
+planet_77.126,12.636_78.149,13.340.osm.geopackage.zip
+# Extracted original exceeds GitHub's 100 MiB limit; share separately for handoff.
+/02_Cleaned_Data/planet_77.126,12.636_78.149,13.340.osm.geopackage/planet_77.126,12.636_78.149,13.340-geopackage/planet_77.126,12.636_78.149,13.340.gpkg
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Temporary GIS files
+*.gpkg-shm
+*.gpkg-wal
+*.qgz~
+*.qgs~
+
+# Temporary system files
+Thumbs.db
+.DS_Store
+
+# Credentials
+.env

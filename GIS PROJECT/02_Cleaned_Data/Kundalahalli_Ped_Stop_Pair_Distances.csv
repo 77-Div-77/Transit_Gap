@@ -1,0 +1,562 @@
+﻿stop_a_id,stop_a_name,stop_b_id,stop_b_name,euclidean_distance_m,pedestrian_network_distance_m,detour_ratio,connectivity_status
+202,SAP Labs,599,BEML Layout Gate,1906.813,,,Unreachable
+202,SAP Labs,793,BEML Layout Gate,1873.807,,,Unreachable
+202,SAP Labs,1073,I Gate,474.171,488.972,1.0312,Reachable
+202,SAP Labs,1348,SAP Labs,18.74,80.533,4.2974,Reachable
+202,SAP Labs,1455,Kundalahalli,2162.869,,,Unreachable
+202,SAP Labs,1967,White field Bus Stand,1351.956,1493.275,1.1045,Reachable
+202,SAP Labs,2175,Kundalahalli Gate,2406.812,,,Unreachable
+202,SAP Labs,2180,Thubarahalli White Field,2494.833,,,Unreachable
+202,SAP Labs,2370,Siddapura,2959.597,,,Unreachable
+202,SAP Labs,2529,Nallurahalli,2484.78,,,Unreachable
+202,SAP Labs,2642,Kundalahalli Colony,819.516,,,Unreachable
+202,SAP Labs,3139,KTPO,846.451,890.831,1.0524,Reachable
+202,SAP Labs,3726,Ramagondanahalli Varthur,3553.159,,,Unreachable
+202,SAP Labs,3776,Kundalahalli Colony,850.713,,,Unreachable
+202,SAP Labs,3850,Kundalahalli,2143.754,,,Unreachable
+202,SAP Labs,4322,KTPO,867.151,888.929,1.0251,Reachable
+202,SAP Labs,4419,Kundalahalli Metro Station,200.206,318.344,1.5901,Reachable
+202,SAP Labs,4557,AECS Layout Kundalahalli,1447.938,,,Unreachable
+202,SAP Labs,4733,Kundalahalli Gate,2408.395,,,Unreachable
+202,SAP Labs,5136,Kundalahalli Metro Station,209.668,233.349,1.1129,Reachable
+202,SAP Labs,5528,Seetharampalya,862.751,1215.743,1.4091,Reachable
+202,SAP Labs,5606,Thubarahalli White Field,2508.749,,,Unreachable
+202,SAP Labs,5683,White field Bus Stand,1348.795,1370.996,1.0165,Reachable
+202,SAP Labs,5912,Siddapura,3024.364,,,Unreachable
+202,SAP Labs,6069,AECS Layout Kundalahalli,1466.463,,,Unreachable
+202,SAP Labs,6622,I Gate,451.861,490.235,1.0849,Reachable
+202,SAP Labs,6838,Siddapura,2966.169,,,Unreachable
+202,SAP Labs,7584,Ramagondanahalli Varthur,3622.099,,,Unreachable
+202,SAP Labs,8173,Kundalahalli Gate,2315.497,,,Unreachable
+202,SAP Labs,8194,Seetharampalya,863.991,1208.663,1.3989,Reachable
+202,SAP Labs,8902,CMRIT College,1109.262,,,Unreachable
+202,SAP Labs,9809,CMRIT College,1110.004,,,Unreachable
+202,SAP Labs,9852,Nallurahalli,2476.997,,,Unreachable
+599,BEML Layout Gate,793,BEML Layout Gate,33.559,61.39,1.8293,Reachable
+599,BEML Layout Gate,1073,I Gate,1858.175,,,Unreachable
+599,BEML Layout Gate,1348,SAP Labs,1924.319,,,Unreachable
+599,BEML Layout Gate,1455,Kundalahalli,278.141,288.735,1.0381,Reachable
+599,BEML Layout Gate,1967,White field Bus Stand,2183.147,,,Unreachable
+599,BEML Layout Gate,2175,Kundalahalli Gate,590.597,704.238,1.1924,Reachable
+599,BEML Layout Gate,2180,Thubarahalli White Field,675.92,1199.747,1.775,Reachable
+599,BEML Layout Gate,2370,Siddapura,1605.823,2264.186,1.41,Reachable
+599,BEML Layout Gate,2529,Nallurahalli,2304.963,,,Unreachable
+599,BEML Layout Gate,2642,Kundalahalli Colony,1189.121,1587.521,1.335,Reachable
+599,BEML Layout Gate,3139,KTPO,1928.275,,,Unreachable
+599,BEML Layout Gate,3726,Ramagondanahalli Varthur,2527.623,3242.107,1.2827,Reachable
+599,BEML Layout Gate,3776,Kundalahalli Colony,1157.096,1549.597,1.3392,Reachable
+599,BEML Layout Gate,3850,Kundalahalli,262.142,348.022,1.3276,Reachable
+599,BEML Layout Gate,4322,KTPO,1911.375,,,Unreachable
+599,BEML Layout Gate,4419,Kundalahalli Metro Station,1880.977,,,Unreachable
+599,BEML Layout Gate,4557,AECS Layout Kundalahalli,541.191,587.737,1.086,Reachable
+599,BEML Layout Gate,4733,Kundalahalli Gate,516.977,616.16,1.1919,Reachable
+599,BEML Layout Gate,5136,Kundalahalli Metro Station,1863.201,,,Unreachable
+599,BEML Layout Gate,5528,Seetharampalya,2279.71,,,Unreachable
+599,BEML Layout Gate,5606,Thubarahalli White Field,679.96,1163.574,1.7112,Reachable
+599,BEML Layout Gate,5683,White field Bus Stand,2085.875,,,Unreachable
+599,BEML Layout Gate,5912,Siddapura,1736.57,2427.336,1.3978,Reachable
+599,BEML Layout Gate,6069,AECS Layout Kundalahalli,526.683,546.397,1.0374,Reachable
+599,BEML Layout Gate,6622,I Gate,1874.166,,,Unreachable
+599,BEML Layout Gate,6838,Siddapura,1648.985,2346.468,1.423,Reachable
+599,BEML Layout Gate,7584,Ramagondanahalli Varthur,2622.681,3357.656,1.2802,Reachable
+599,BEML Layout Gate,8173,Kundalahalli Gate,451.497,532.885,1.1803,Reachable
+599,BEML Layout Gate,8194,Seetharampalya,2278.13,,,Unreachable
+599,BEML Layout Gate,8902,CMRIT College,815.255,1162.015,1.4253,Reachable
+599,BEML Layout Gate,9809,CMRIT College,835.526,1218.885,1.4588,Reachable
+599,BEML Layout Gate,9852,Nallurahalli,2290.398,,,Unreachable
+793,BEML Layout Gate,1073,I Gate,1827.745,,,Unreachable
+793,BEML Layout Gate,1348,SAP Labs,1891.292,,,Unreachable
+793,BEML Layout Gate,1455,Kundalahalli,306.269,335.981,1.097,Reachable
+793,BEML Layout Gate,1967,White field Bus Stand,2160.912,,,Unreachable
+793,BEML Layout Gate,2175,Kundalahalli Gate,614.002,704.572,1.1475,Reachable
+793,BEML Layout Gate,2180,Thubarahalli White Field,706.733,1246.993,1.7644,Reachable
+793,BEML Layout Gate,2370,Siddapura,1625.245,2311.432,1.4222,Reachable
+793,BEML Layout Gate,2529,Nallurahalli,2300.488,,,Unreachable
+793,BEML Layout Gate,2642,Kundalahalli Colony,1155.682,1528.358,1.3225,Reachable
+793,BEML Layout Gate,3139,KTPO,1901.164,,,Unreachable
+793,BEML Layout Gate,3726,Ramagondanahalli Varthur,2542.499,3289.352,1.2937,Reachable
+793,BEML Layout Gate,3776,Kundalahalli Colony,1123.681,1490.434,1.3264,Reachable
+793,BEML Layout Gate,3850,Kundalahalli,289.555,296.392,1.0236,Reachable
+793,BEML Layout Gate,4322,KTPO,1884.532,,,Unreachable
+793,BEML Layout Gate,4419,Kundalahalli Metro Station,1848.797,,,Unreachable
+793,BEML Layout Gate,4557,AECS Layout Kundalahalli,515.059,528.574,1.0262,Reachable
+793,BEML Layout Gate,4733,Kundalahalli Gate,547.309,663.406,1.2121,Reachable
+793,BEML Layout Gate,5136,Kundalahalli Metro Station,1831.06,,,Unreachable
+793,BEML Layout Gate,5528,Seetharampalya,2251.268,,,Unreachable
+793,BEML Layout Gate,5606,Thubarahalli White Field,711.223,1210.819,1.7024,Reachable
+793,BEML Layout Gate,5683,White field Bus Stand,2064.233,,,Unreachable
+793,BEML Layout Gate,5912,Siddapura,1754.809,2474.582,1.4102,Reachable
+793,BEML Layout Gate,6069,AECS Layout Kundalahalli,501.035,539.385,1.0765,Reachable
+793,BEML Layout Gate,6622,I Gate,1843.563,,,Unreachable
+793,BEML Layout Gate,6838,Siddapura,1667.589,2393.714,1.4354,Reachable
+793,BEML Layout Gate,7584,Ramagondanahalli Varthur,2637.262,3404.902,1.2911,Reachable
+793,BEML Layout Gate,8173,Kundalahalli Gate,478.312,481.254,1.0062,Reachable
+793,BEML Layout Gate,8194,Seetharampalya,2249.709,,,Unreachable
+793,BEML Layout Gate,8902,CMRIT College,781.705,1102.852,1.4108,Reachable
+793,BEML Layout Gate,9809,CMRIT College,802.012,1159.722,1.446,Reachable
+793,BEML Layout Gate,9852,Nallurahalli,2285.968,,,Unreachable
+1073,I Gate,1348,SAP Labs,484.911,522.491,1.0775,Reachable
+1073,I Gate,1455,Kundalahalli,2132.509,,,Unreachable
+1073,I Gate,1967,White field Bus Stand,880.857,1015.762,1.1532,Reachable
+1073,I Gate,2175,Kundalahalli Gate,2415.281,,,Unreachable
+1073,I Gate,2180,Thubarahalli White Field,2360.144,,,Unreachable
+1073,I Gate,2370,Siddapura,2661.554,,,Unreachable
+1073,I Gate,2529,Nallurahalli,2031.257,,,Unreachable
+1073,I Gate,2642,Kundalahalli Colony,1010.08,,,Unreachable
+1073,I Gate,3139,KTPO,372.759,413.318,1.1088,Reachable
+1073,I Gate,3726,Ramagondanahalli Varthur,3169.74,,,Unreachable
+1073,I Gate,3776,Kundalahalli Colony,1032.362,,,Unreachable
+1073,I Gate,3850,Kundalahalli,2114.803,,,Unreachable
+1073,I Gate,4322,KTPO,392.986,404.208,1.0286,Reachable
+1073,I Gate,4419,Kundalahalli Metro Station,274.33,301.669,1.0997,Reachable
+1073,I Gate,4557,AECS Layout Kundalahalli,1336.438,,,Unreachable
+1073,I Gate,4733,Kundalahalli Gate,2375.032,,,Unreachable
+1073,I Gate,5136,Kundalahalli Metro Station,264.747,270.991,1.0236,Reachable
+1073,I Gate,5528,Seetharampalya,492.812,738.23,1.498,Reachable
+1073,I Gate,5606,Thubarahalli White Field,2377.658,,,Unreachable
+1073,I Gate,5683,White field Bus Stand,874.67,886.275,1.0133,Reachable
+1073,I Gate,5912,Siddapura,2708.782,,,Unreachable
+1073,I Gate,6069,AECS Layout Kundalahalli,1353.905,,,Unreachable
+1073,I Gate,6622,I Gate,27.923,89.301,3.1981,Reachable
+1073,I Gate,6838,Siddapura,2659.73,,,Unreachable
+1073,I Gate,7584,Ramagondanahalli Varthur,3232.783,,,Unreachable
+1073,I Gate,8173,Kundalahalli Gate,2299.61,,,Unreachable
+1073,I Gate,8194,Seetharampalya,492.669,731.15,1.4841,Reachable
+1073,I Gate,8902,CMRIT College,1156.913,,,Unreachable
+1073,I Gate,9809,CMRIT College,1183.027,,,Unreachable
+1073,I Gate,9852,Nallurahalli,2024.278,,,Unreachable
+1348,SAP Labs,1455,Kundalahalli,2179.993,,,Unreachable
+1348,SAP Labs,1967,White field Bus Stand,1361.078,1483.73,1.0901,Reachable
+1348,SAP Labs,2175,Kundalahalli Gate,2423.153,,,Unreachable
+1348,SAP Labs,2180,Thubarahalli White Field,2513.15,,,Unreachable
+1348,SAP Labs,2370,Siddapura,2978.129,,,Unreachable
+1348,SAP Labs,2529,Nallurahalli,2499.026,,,Unreachable
+1348,SAP Labs,2642,Kundalahalli Colony,833.273,,,Unreachable
+1348,SAP Labs,3139,KTPO,856.621,881.286,1.0288,Reachable
+1348,SAP Labs,3726,Ramagondanahalli Varthur,3570.513,,,Unreachable
+1348,SAP Labs,3776,Kundalahalli Colony,864.645,,,Unreachable
+1348,SAP Labs,3850,Kundalahalli,2160.863,,,Unreachable
+1348,SAP Labs,4322,KTPO,877.725,922.449,1.051,Reachable
+1348,SAP Labs,4419,Kundalahalli Metro Station,210.582,249.492,1.1848,Reachable
+1348,SAP Labs,4557,AECS Layout Kundalahalli,1466.332,,,Unreachable
+1348,SAP Labs,4733,Kundalahalli Gate,2425.479,,,Unreachable
+1348,SAP Labs,5136,Kundalahalli Metro Station,221.232,309.62,1.3995,Reachable
+1348,SAP Labs,5528,Seetharampalya,865.116,1206.197,1.3943,Reachable
+1348,SAP Labs,5606,Thubarahalli White Field,2527.033,,,Unreachable
+1348,SAP Labs,5683,White field Bus Stand,1359.202,1404.515,1.0333,Reachable
+1348,SAP Labs,5912,Siddapura,3042.754,,,Unreachable
+1348,SAP Labs,6069,AECS Layout Kundalahalli,1484.857,,,Unreachable
+1348,SAP Labs,6622,I Gate,462.056,480.689,1.0403,Reachable
+1348,SAP Labs,6838,Siddapura,2984.637,,,Unreachable
+1348,SAP Labs,7584,Ramagondanahalli Varthur,3639.312,,,Unreachable
+1348,SAP Labs,8173,Kundalahalli Gate,2332.321,,,Unreachable
+1348,SAP Labs,8194,Seetharampalya,866.416,1199.117,1.384,Reachable
+1348,SAP Labs,8902,CMRIT College,1125.893,,,Unreachable
+1348,SAP Labs,9809,CMRIT College,1126.122,,,Unreachable
+1348,SAP Labs,9852,Nallurahalli,2491.305,,,Unreachable
+1455,Kundalahalli,1967,White field Bus Stand,2454.68,,,Unreachable
+1455,Kundalahalli,2175,Kundalahalli Gate,323.817,420.385,1.2982,Reachable
+1455,Kundalahalli,2180,Thubarahalli White Field,582.576,915.893,1.5721,Reachable
+1455,Kundalahalli,2370,Siddapura,1629.805,1980.332,1.2151,Reachable
+1455,Kundalahalli,2529,Nallurahalli,2502.826,,,Unreachable
+1455,Kundalahalli,2642,Kundalahalli Colony,1414.419,1862.112,1.3165,Reachable
+1455,Kundalahalli,3139,KTPO,2206.384,,,Unreachable
+1455,Kundalahalli,3726,Ramagondanahalli Varthur,2585.384,2958.253,1.1442,Reachable
+1455,Kundalahalli,3776,Kundalahalli Colony,1381.459,1824.188,1.3205,Reachable
+1455,Kundalahalli,3850,Kundalahalli,19.587,526.67,26.8885,Reachable
+1455,Kundalahalli,4322,KTPO,2189.411,,,Unreachable
+1455,Kundalahalli,4419,Kundalahalli Metro Station,2146.481,,,Unreachable
+1455,Kundalahalli,4557,AECS Layout Kundalahalli,819.107,862.328,1.0528,Reachable
+1455,Kundalahalli,4733,Kundalahalli Gate,245.786,332.307,1.352,Reachable
+1455,Kundalahalli,5136,Kundalahalli Metro Station,2129.027,,,Unreachable
+1455,Kundalahalli,5528,Seetharampalya,2557.497,,,Unreachable
+1455,Kundalahalli,5606,Thubarahalli White Field,576.297,879.72,1.5265,Reachable
+1455,Kundalahalli,5683,White field Bus Stand,2356.08,,,Unreachable
+1455,Kundalahalli,5912,Siddapura,1770.326,2143.482,1.2108,Reachable
+1455,Kundalahalli,6069,AECS Layout Kundalahalli,804.364,820.988,1.0207,Reachable
+1455,Kundalahalli,6622,I Gate,2147.952,,,Unreachable
+1455,Kundalahalli,6838,Siddapura,1680.424,2062.614,1.2274,Reachable
+1455,Kundalahalli,7584,Ramagondanahalli Varthur,2682.505,3073.802,1.1459,Reachable
+1455,Kundalahalli,8173,Kundalahalli Gate,174.575,332.827,1.9065,Reachable
+1455,Kundalahalli,8194,Seetharampalya,2555.932,,,Unreachable
+1455,Kundalahalli,8902,CMRIT College,1058.081,1436.606,1.3577,Reachable
+1455,Kundalahalli,9809,CMRIT College,1069.009,1493.476,1.3971,Reachable
+1455,Kundalahalli,9852,Nallurahalli,2488.066,,,Unreachable
+1967,White field Bus Stand,2175,Kundalahalli Gate,2773.635,,,Unreachable
+1967,White field Bus Stand,2180,Thubarahalli White Field,2476.184,,,Unreachable
+1967,White field Bus Stand,2370,Siddapura,2394.201,,,Unreachable
+1967,White field Bus Stand,2529,Nallurahalli,1308.088,,,Unreachable
+1967,White field Bus Stand,2642,Kundalahalli Colony,1746.874,,,Unreachable
+1967,White field Bus Stand,3139,KTPO,509.839,611.628,1.1996,Reachable
+1967,White field Bus Stand,3726,Ramagondanahalli Varthur,2642.93,,,Unreachable
+1967,White field Bus Stand,3776,Kundalahalli Colony,1758.703,,,Unreachable
+1967,White field Bus Stand,3850,Kundalahalli,2441.075,,,Unreachable
+1967,White field Bus Stand,4322,KTPO,494.129,627.557,1.27,Reachable
+1967,White field Bus Stand,4419,Kundalahalli Metro Station,1151.998,1262.908,1.0963,Reachable
+1967,White field Bus Stand,4557,AECS Layout Kundalahalli,1653.835,,,Unreachable
+1967,White field Bus Stand,4733,Kundalahalli Gate,2669.351,,,Unreachable
+1967,White field Bus Stand,5136,Kundalahalli Metro Station,1144.314,1275.294,1.1145,Reachable
+1967,White field Bus Stand,5528,Seetharampalya,641.47,916.337,1.4285,Reachable
+1967,White field Bus Stand,5606,Thubarahalli White Field,2498.821,,,Unreachable
+1967,White field Bus Stand,5683,White field Bus Stand,108.931,160.78,1.476,Reachable
+1967,White field Bus Stand,5912,Siddapura,2393.344,,,Unreachable
+1967,White field Bus Stand,6069,AECS Layout Kundalahalli,1665.385,,,Unreachable
+1967,White field Bus Stand,6622,I Gate,901.141,1009.429,1.1202,Reachable
+1967,White field Bus Stand,6838,Siddapura,2371.347,,,Unreachable
+1967,White field Bus Stand,7584,Ramagondanahalli Varthur,2686.285,,,Unreachable
+1967,White field Bus Stand,8173,Kundalahalli Gate,2629.009,,,Unreachable
+1967,White field Bus Stand,8194,Seetharampalya,638.46,904.179,1.4162,Reachable
+1967,White field Bus Stand,8902,CMRIT College,1732.012,,,Unreachable
+1967,White field Bus Stand,9809,CMRIT College,1780.957,,,Unreachable
+1967,White field Bus Stand,9852,Nallurahalli,1305.478,,,Unreachable
+2175,Kundalahalli Gate,2180,Thubarahalli White Field,737.239,773.679,1.0494,Reachable
+2175,Kundalahalli Gate,2370,Siddapura,1823.093,1838.118,1.0082,Reachable
+2175,Kundalahalli Gate,2529,Nallurahalli,2809.291,,,Unreachable
+2175,Kundalahalli Gate,2642,Kundalahalli Colony,1622.724,2230.704,1.3747,Reachable
+2175,Kundalahalli Gate,3139,KTPO,2510.377,,,Unreachable
+2175,Kundalahalli Gate,3726,Ramagondanahalli Varthur,2793.861,2816.038,1.0079,Reachable
+2175,Kundalahalli Gate,3776,Kundalahalli Colony,1589.354,2192.78,1.3797,Reachable
+2175,Kundalahalli Gate,3850,Kundalahalli,335.05,419.266,1.2514,Reachable
+2175,Kundalahalli Gate,4322,KTPO,2494.613,,,Unreachable
+2175,Kundalahalli Gate,4419,Kundalahalli Metro Station,2408.171,,,Unreachable
+2175,Kundalahalli Gate,4557,AECS Layout Kundalahalli,1128.146,1230.92,1.0911,Reachable
+2175,Kundalahalli Gate,4733,Kundalahalli Gate,212.814,268.919,1.2636,Reachable
+2175,Kundalahalli Gate,5136,Kundalahalli Metro Station,2391.465,,,Unreachable
+2175,Kundalahalli Gate,5528,Seetharampalya,2854.06,,,Unreachable
+2175,Kundalahalli Gate,5606,Thubarahalli White Field,721.198,737.505,1.0226,Reachable
+2175,Kundalahalli Gate,5683,White field Bus Stand,2676.014,,,Unreachable
+2175,Kundalahalli Gate,5912,Siddapura,1969.06,2001.268,1.0164,Reachable
+2175,Kundalahalli Gate,6069,AECS Layout Kundalahalli,1114.589,1234.199,1.1073,Reachable
+2175,Kundalahalli Gate,6622,I Gate,2429.06,,,Unreachable
+2175,Kundalahalli Gate,6838,Siddapura,1879.051,1920.4,1.022,Reachable
+2175,Kundalahalli Gate,7584,Ramagondanahalli Varthur,2891.913,2931.588,1.0137,Reachable
+2175,Kundalahalli Gate,8173,Kundalahalli Gate,159.69,225.424,1.4116,Reachable
+2175,Kundalahalli Gate,8194,Seetharampalya,2852.626,,,Unreachable
+2175,Kundalahalli Gate,8902,CMRIT College,1298.514,1805.198,1.3902,Reachable
+2175,Kundalahalli Gate,9809,CMRIT College,1297.513,1862.068,1.4351,Reachable
+2175,Kundalahalli Gate,9852,Nallurahalli,2794.472,,,Unreachable
+2180,Thubarahalli White Field,2370,Siddapura,1085.905,1108.321,1.0206,Reachable
+2180,Thubarahalli White Field,2529,Nallurahalli,2218.133,,,Unreachable
+2180,Thubarahalli White Field,2642,Kundalahalli Colony,1841.1,2773.124,1.5062,Reachable
+2180,Thubarahalli White Field,3139,KTPO,2342.992,,,Unreachable
+2180,Thubarahalli White Field,3726,Ramagondanahalli Varthur,2057.458,2085.811,1.0138,Reachable
+2180,Thubarahalli White Field,3776,Kundalahalli Colony,1810.431,2735.2,1.5108,Reachable
+2180,Thubarahalli White Field,3850,Kundalahalli,595.651,962.975,1.6167,Reachable
+2180,Thubarahalli White Field,4322,KTPO,2320.237,,,Unreachable
+2180,Thubarahalli White Field,4419,Kundalahalli Metro Station,2436.43,,,Unreachable
+2180,Thubarahalli White Field,4557,AECS Layout Kundalahalli,1047.579,1773.34,1.6928,Reachable
+2180,Thubarahalli White Field,4733,Kundalahalli Gate,524.429,752.851,1.4356,Reachable
+2180,Thubarahalli White Field,5136,Kundalahalli Metro Station,2417.602,,,Unreachable
+2180,Thubarahalli White Field,5528,Seetharampalya,2718.331,,,Unreachable
+2180,Thubarahalli White Field,5606,Thubarahalli White Field,24.889,111.122,4.4648,Reachable
+2180,Thubarahalli White Field,5683,White field Bus Stand,2369.364,,,Unreachable
+2180,Thubarahalli White Field,5912,Siddapura,1232.15,1235.948,1.0031,Reachable
+2180,Thubarahalli White Field,6069,AECS Layout Kundalahalli,1029.084,1732.0,1.6831,Reachable
+2180,Thubarahalli White Field,6622,I Gate,2380.64,,,Unreachable
+2180,Thubarahalli White Field,6838,Siddapura,1142.239,1155.08,1.0112,Reachable
+2180,Thubarahalli White Field,7584,Ramagondanahalli Varthur,2155.586,2166.268,1.005,Reachable
+2180,Thubarahalli White Field,8173,Kundalahalli Gate,612.623,769.133,1.2555,Reachable
+2180,Thubarahalli White Field,8194,Seetharampalya,2716.237,,,Unreachable
+2180,Thubarahalli White Field,8902,CMRIT College,1455.741,2347.618,1.6127,Reachable
+2180,Thubarahalli White Field,9809,CMRIT College,1486.416,2404.488,1.6176,Reachable
+2180,Thubarahalli White Field,9852,Nallurahalli,2203.333,,,Unreachable
+2370,Siddapura,2529,Nallurahalli,1572.664,,,Unreachable
+2370,Siddapura,2642,Kundalahalli Colony,2535.654,3837.563,1.5134,Reachable
+2370,Siddapura,3139,KTPO,2488.993,,,Unreachable
+2370,Siddapura,3726,Ramagondanahalli Varthur,973.407,981.516,1.0083,Reachable
+2370,Siddapura,3776,Kundalahalli Colony,2512.287,3799.639,1.5124,Reachable
+2370,Siddapura,3850,Kundalahalli,1637.935,2027.415,1.2378,Reachable
+2370,Siddapura,4322,KTPO,2459.614,,,Unreachable
+2370,Siddapura,4419,Kundalahalli Metro Station,2835.111,,,Unreachable
+2370,Siddapura,4557,AECS Layout Kundalahalli,1668.852,2837.779,1.7004,Reachable
+2370,Siddapura,4733,Kundalahalli Gate,1610.281,1817.29,1.1286,Reachable
+2370,Siddapura,5136,Kundalahalli Metro Station,2816.123,,,Unreachable
+2370,Siddapura,5528,Seetharampalya,2857.402,,,Unreachable
+2370,Siddapura,5606,Thubarahalli White Field,1102.635,1108.935,1.0057,Reachable
+2370,Siddapura,5683,White field Bus Stand,2288.976,,,Unreachable
+2370,Siddapura,5912,Siddapura,148.533,167.357,1.1267,Reachable
+2370,Siddapura,6069,AECS Layout Kundalahalli,1653.922,2796.439,1.6908,Reachable
+2370,Siddapura,6622,I Gate,2687.974,,,Unreachable
+2370,Siddapura,6838,Siddapura,64.571,86.489,1.3394,Reachable
+2370,Siddapura,7584,Ramagondanahalli Varthur,1071.634,1097.678,1.0243,Reachable
+2370,Siddapura,8173,Kundalahalli Gate,1693.261,1833.572,1.0829,Reachable
+2370,Siddapura,8194,Seetharampalya,2854.596,,,Unreachable
+2370,Siddapura,8902,CMRIT College,2166.443,3412.057,1.575,Reachable
+2370,Siddapura,9809,CMRIT College,2218.206,3468.927,1.5638,Reachable
+2370,Siddapura,9852,Nallurahalli,1560.148,,,Unreachable
+2529,Nallurahalli,2642,Kundalahalli Colony,2532.006,,,Unreachable
+2529,Nallurahalli,3139,KTPO,1693.512,,,Unreachable
+2529,Nallurahalli,3726,Ramagondanahalli Varthur,1430.81,,,Unreachable
+2529,Nallurahalli,3776,Kundalahalli Colony,2527.257,,,Unreachable
+2529,Nallurahalli,3850,Kundalahalli,2498.3,,,Unreachable
+2529,Nallurahalli,4322,KTPO,1665.365,,,Unreachable
+2529,Nallurahalli,4419,Kundalahalli Metro Station,2295.118,,,Unreachable
+2529,Nallurahalli,4557,AECS Layout Kundalahalli,1953.723,,,Unreachable
+2529,Nallurahalli,4733,Kundalahalli Gate,2630.463,,,Unreachable
+2529,Nallurahalli,5136,Kundalahalli Metro Station,2281.178,,,Unreachable
+2529,Nallurahalli,5528,Seetharampalya,1941.1,,,Unreachable
+2529,Nallurahalli,5606,Thubarahalli White Field,2242.834,,,Unreachable
+2529,Nallurahalli,5683,White field Bus Stand,1244.204,,,Unreachable
+2529,Nallurahalli,5912,Siddapura,1498.056,,,Unreachable
+2529,Nallurahalli,6069,AECS Layout Kundalahalli,1952.787,,,Unreachable
+2529,Nallurahalli,6622,I Gate,2057.959,,,Unreachable
+2529,Nallurahalli,6838,Siddapura,1522.397,,,Unreachable
+2529,Nallurahalli,7584,Ramagondanahalli Varthur,1452.277,,,Unreachable
+2529,Nallurahalli,8173,Kundalahalli Gate,2649.792,,,Unreachable
+2529,Nallurahalli,8194,Seetharampalya,1938.017,,,Unreachable
+2529,Nallurahalli,8902,CMRIT College,2317.08,,,Unreachable
+2529,Nallurahalli,9809,CMRIT College,2379.759,,,Unreachable
+2529,Nallurahalli,9852,Nallurahalli,14.869,17.86,1.2012,Reachable
+2642,Kundalahalli Colony,3139,KTPO,1284.466,,,Unreachable
+2642,Kundalahalli Colony,3726,Ramagondanahalli Varthur,3297.889,4815.483,1.4602,Reachable
+2642,Kundalahalli Colony,3776,Kundalahalli Colony,33.371,774.275,23.2022,Reachable
+2642,Kundalahalli Colony,3850,Kundalahalli,1394.839,1822.523,1.3066,Reachable
+2642,Kundalahalli Colony,4322,KTPO,1286.473,,,Unreachable
+2642,Kundalahalli Colony,4419,Kundalahalli Metro Station,882.482,,,Unreachable
+2642,Kundalahalli Colony,4557,AECS Layout Kundalahalli,870.62,1014.223,1.1649,Reachable
+2642,Kundalahalli Colony,4733,Kundalahalli Gate,1654.208,2189.537,1.3236,Reachable
+2642,Kundalahalli Colony,5136,Kundalahalli Metro Station,870.655,,,Unreachable
+2642,Kundalahalli Colony,5528,Seetharampalya,1502.881,,,Unreachable
+2642,Kundalahalli Colony,5606,Thubarahalli White Field,1849.97,2736.95,1.4795,Reachable
+2642,Kundalahalli Colony,5683,White field Bus Stand,1693.357,,,Unreachable
+2642,Kundalahalli Colony,5912,Siddapura,2632.193,4000.713,1.5199,Reachable
+2642,Kundalahalli Colony,6069,AECS Layout Kundalahalli,886.792,1058.789,1.194,Reachable
+2642,Kundalahalli Colony,6622,I Gate,1010.059,,,Unreachable
+2642,Kundalahalli Colony,6838,Siddapura,2558.384,3919.845,1.5322,Reachable
+2642,Kundalahalli Colony,7584,Ramagondanahalli Varthur,3380.763,4931.033,1.4586,Reachable
+2642,Kundalahalli Colony,8173,Kundalahalli Gate,1550.236,2007.386,1.2949,Reachable
+2642,Kundalahalli Colony,8194,Seetharampalya,1502.748,,,Unreachable
+2642,Kundalahalli Colony,8902,CMRIT College,387.889,453.91,1.1702,Reachable
+2642,Kundalahalli Colony,9809,CMRIT College,355.099,443.562,1.2491,Reachable
+2642,Kundalahalli Colony,9852,Nallurahalli,2520.554,,,Unreachable
+3139,KTPO,3726,Ramagondanahalli Varthur,2905.233,,,Unreachable
+3139,KTPO,3776,Kundalahalli Colony,1300.705,,,Unreachable
+3139,KTPO,3850,Kundalahalli,2190.341,,,Unreachable
+3139,KTPO,4322,KTPO,30.559,212.703,6.9605,Reachable
+3139,KTPO,4419,Kundalahalli Metro Station,646.279,660.464,1.0219,Reachable
+3139,KTPO,4557,AECS Layout Kundalahalli,1387.501,,,Unreachable
+3139,KTPO,4733,Kundalahalli Gate,2439.411,,,Unreachable
+3139,KTPO,5136,Kundalahalli Metro Station,637.388,672.85,1.0556,Reachable
+3139,KTPO,5528,Seetharampalya,380.515,432.105,1.1356,Reachable
+3139,KTPO,5606,Thubarahalli White Field,2363.069,,,Unreachable
+3139,KTPO,5683,White field Bus Stand,502.738,547.177,1.0884,Reachable
+3139,KTPO,5912,Siddapura,2518.204,,,Unreachable
+3139,KTPO,6069,AECS Layout Kundalahalli,1402.683,,,Unreachable
+3139,KTPO,6622,I Gate,394.61,406.985,1.0314,Reachable
+3139,KTPO,6838,Siddapura,2478.96,,,Unreachable
+3139,KTPO,7584,Ramagondanahalli Varthur,2961.683,,,Unreachable
+3139,KTPO,8173,Kundalahalli Gate,2379.45,,,Unreachable
+3139,KTPO,8194,Seetharampalya,378.1,419.947,1.1107,Reachable
+3139,KTPO,8902,CMRIT College,1339.433,,,Unreachable
+3139,KTPO,9809,CMRIT College,1379.175,,,Unreachable
+3139,KTPO,9852,Nallurahalli,1687.685,,,Unreachable
+3726,Ramagondanahalli Varthur,3776,Kundalahalli Colony,3279.983,4777.56,1.4566,Reachable
+3726,Ramagondanahalli Varthur,3850,Kundalahalli,2591.838,3005.335,1.1595,Reachable
+3726,Ramagondanahalli Varthur,4322,KTPO,2874.715,,,Unreachable
+3726,Ramagondanahalli Varthur,4419,Kundalahalli Metro Station,3393.997,,,Unreachable
+3726,Ramagondanahalli Varthur,4557,AECS Layout Kundalahalli,2474.75,3815.7,1.5419,Reachable
+3726,Ramagondanahalli Varthur,4733,Kundalahalli Gate,2581.194,2795.211,1.0829,Reachable
+3726,Ramagondanahalli Varthur,5136,Kundalahalli Metro Station,3376.484,,,Unreachable
+3726,Ramagondanahalli Varthur,5528,Seetharampalya,3226.429,,,Unreachable
+3726,Ramagondanahalli Varthur,5606,Thubarahalli White Field,2074.841,2086.856,1.0058,Reachable
+3726,Ramagondanahalli Varthur,5683,White field Bus Stand,2555.849,,,Unreachable
+3726,Ramagondanahalli Varthur,5912,Siddapura,825.79,851.739,1.0314,Reachable
+3726,Ramagondanahalli Varthur,6069,AECS Layout Kundalahalli,2463.274,3774.36,1.5323,Reachable
+3726,Ramagondanahalli Varthur,6622,I Gate,3197.635,,,Unreachable
+3726,Ramagondanahalli Varthur,6838,Siddapura,915.399,953.199,1.0413,Reachable
+3726,Ramagondanahalli Varthur,7584,Ramagondanahalli Varthur,98.227,124.87,1.2712,Reachable
+3726,Ramagondanahalli Varthur,8173,Kundalahalli Gate,2660.253,2811.492,1.0569,Reachable
+3726,Ramagondanahalli Varthur,8194,Seetharampalya,3223.359,,,Unreachable
+3726,Ramagondanahalli Varthur,8902,CMRIT College,2962.697,4389.978,1.4818,Reachable
+3726,Ramagondanahalli Varthur,9809,CMRIT College,3020.976,4446.848,1.472,Reachable
+3726,Ramagondanahalli Varthur,9852,Nallurahalli,1425.787,,,Unreachable
+3776,Kundalahalli Colony,3850,Kundalahalli,1361.877,1784.599,1.3104,Reachable
+3776,Kundalahalli Colony,4322,KTPO,1302.02,,,Unreachable
+3776,Kundalahalli Colony,4419,Kundalahalli Metro Station,910.329,,,Unreachable
+3776,Kundalahalli Colony,4557,AECS Layout Kundalahalli,845.692,976.299,1.1544,Reachable
+3776,Kundalahalli Colony,4733,Kundalahalli Gate,1621.082,2151.614,1.3273,Reachable
+3776,Kundalahalli Colony,5136,Kundalahalli Metro Station,898.186,,,Unreachable
+3776,Kundalahalli Colony,5528,Seetharampalya,1525.132,,,Unreachable
+3776,Kundalahalli Colony,5606,Thubarahalli White Field,1819.136,2699.027,1.4837,Reachable
+3776,Kundalahalli Colony,5683,White field Bus Stand,1703.462,,,Unreachable
+3776,Kundalahalli Colony,5912,Siddapura,2609.889,3962.789,1.5184,Reachable
+3776,Kundalahalli Colony,6069,AECS Layout Kundalahalli,861.629,1020.865,1.1848,Reachable
+3776,Kundalahalli Colony,6622,I Gate,1033.011,,,Unreachable
+3776,Kundalahalli Colony,6838,Siddapura,2535.591,3881.921,1.531,Reachable
+3776,Kundalahalli Colony,7584,Ramagondanahalli Varthur,3363.301,4893.109,1.4549,Reachable
+3776,Kundalahalli Colony,8173,Kundalahalli Gate,1516.977,1969.462,1.2983,Reachable
+3776,Kundalahalli Colony,8194,Seetharampalya,1524.949,,,Unreachable
+3776,Kundalahalli Colony,8902,CMRIT College,359.015,415.986,1.1587,Reachable
+3776,Kundalahalli Colony,9809,CMRIT College,324.057,341.234,1.053,Reachable
+3776,Kundalahalli Colony,9852,Nallurahalli,2515.682,,,Unreachable
+3850,Kundalahalli,4322,KTPO,2173.499,,,Unreachable
+3850,Kundalahalli,4419,Kundalahalli Metro Station,2127.846,,,Unreachable
+3850,Kundalahalli,4557,AECS Layout Kundalahalli,803.328,822.739,1.0242,Reachable
+3850,Kundalahalli,4733,Kundalahalli Gate,264.727,379.389,1.4331,Reachable
+3850,Kundalahalli,5136,Kundalahalli Metro Station,2110.415,,,Unreachable
+3850,Kundalahalli,5528,Seetharampalya,2540.785,,,Unreachable
+3850,Kundalahalli,5606,Thubarahalli White Field,589.962,926.802,1.571,Reachable
+3850,Kundalahalli,5683,White field Bus Stand,2342.752,,,Unreachable
+3850,Kundalahalli,5912,Siddapura,1777.942,2190.565,1.2321,Reachable
+3850,Kundalahalli,6069,AECS Layout Kundalahalli,788.75,826.018,1.0472,Reachable
+3850,Kundalahalli,6622,I Gate,2130.155,,,Unreachable
+3850,Kundalahalli,6838,Siddapura,1688.118,2109.696,1.2497,Reachable
+3850,Kundalahalli,7584,Ramagondanahalli Varthur,2688.853,3120.885,1.1607,Reachable
+3850,Kundalahalli,8173,Kundalahalli Gate,189.438,195.948,1.0344,Reachable
+3850,Kundalahalli,8194,Seetharampalya,2539.232,,,Unreachable
+3850,Kundalahalli,8902,CMRIT College,1038.727,1397.017,1.3449,Reachable
+3850,Kundalahalli,9809,CMRIT College,1049.512,1453.887,1.3853,Reachable
+3850,Kundalahalli,9852,Nallurahalli,2483.554,,,Unreachable
+4322,KTPO,4419,Kundalahalli Metro Station,667.178,701.627,1.0516,Reachable
+4322,KTPO,4557,AECS Layout Kundalahalli,1370.336,,,Unreachable
+4322,KTPO,4733,Kundalahalli Gate,2421.575,,,Unreachable
+4322,KTPO,5136,Kundalahalli Metro Station,657.7,670.948,1.0201,Reachable
+4322,KTPO,5528,Seetharampalya,406.903,545.617,1.3409,Reachable
+4322,KTPO,5606,Thubarahalli White Field,2340.441,,,Unreachable
+4322,KTPO,5683,White field Bus Stand,481.714,496.731,1.0312,Reachable
+4322,KTPO,5912,Siddapura,2488.383,,,Unreachable
+4322,KTPO,6069,AECS Layout Kundalahalli,1385.323,,,Unreachable
+4322,KTPO,6622,I Gate,415.794,458.758,1.1033,Reachable
+4322,KTPO,6838,Siddapura,2449.374,,,Unreachable
+4322,KTPO,7584,Ramagondanahalli Varthur,2931.221,,,Unreachable
+4322,KTPO,8173,Kundalahalli Gate,2362.722,,,Unreachable
+4322,KTPO,8194,Seetharampalya,404.413,538.537,1.3317,Reachable
+4322,KTPO,8902,CMRIT College,1332.501,,,Unreachable
+4322,KTPO,9809,CMRIT College,1373.31,,,Unreachable
+4322,KTPO,9852,Nallurahalli,1659.442,,,Unreachable
+4419,Kundalahalli Metro Station,4557,AECS Layout Kundalahalli,1391.159,,,Unreachable
+4419,Kundalahalli Metro Station,4733,Kundalahalli Gate,2392.053,,,Unreachable
+4419,Kundalahalli Metro Station,5136,Kundalahalli Metro Station,19.274,455.105,23.612,Reachable
+4419,Kundalahalli Metro Station,5528,Seetharampalya,686.136,985.375,1.4361,Reachable
+4419,Kundalahalli Metro Station,5606,Thubarahalli White Field,2451.902,,,Unreachable
+4419,Kundalahalli Metro Station,5683,White field Bus Stand,1148.731,1183.693,1.0304,Reachable
+4419,Kundalahalli Metro Station,5912,Siddapura,2892.764,,,Unreachable
+4419,Kundalahalli Metro Station,6069,AECS Layout Kundalahalli,1409.495,,,Unreachable
+4419,Kundalahalli Metro Station,6622,I Gate,251.672,259.868,1.0326,Reachable
+4419,Kundalahalli Metro Station,6838,Siddapura,2838.232,,,Unreachable
+4419,Kundalahalli Metro Station,7584,Ramagondanahalli Varthur,3460.506,,,Unreachable
+4419,Kundalahalli Metro Station,8173,Kundalahalli Gate,2306.078,,,Unreachable
+4419,Kundalahalli Metro Station,8194,Seetharampalya,687.02,978.295,1.424,Reachable
+4419,Kundalahalli Metro Station,8902,CMRIT College,1114.23,,,Unreachable
+4419,Kundalahalli Metro Station,9809,CMRIT College,1126.208,,,Unreachable
+4419,Kundalahalli Metro Station,9852,Nallurahalli,2287.682,,,Unreachable
+4557,AECS Layout Kundalahalli,4733,Kundalahalli Gate,1052.741,1189.754,1.1301,Reachable
+4557,AECS Layout Kundalahalli,5136,Kundalahalli Metro Station,1372.505,,,Unreachable
+4557,AECS Layout Kundalahalli,5528,Seetharampalya,1742.271,,,Unreachable
+4557,AECS Layout Kundalahalli,5606,Thubarahalli White Field,1062.168,1737.167,1.6355,Reachable
+4557,AECS Layout Kundalahalli,5683,White field Bus Stand,1559.951,,,Unreachable
+4557,AECS Layout Kundalahalli,5912,Siddapura,1770.848,3000.929,1.6946,Reachable
+4557,AECS Layout Kundalahalli,6069,AECS Layout Kundalahalli,18.526,119.509,6.4509,Reachable
+4557,AECS Layout Kundalahalli,6622,I Gate,1354.487,,,Unreachable
+4557,AECS Layout Kundalahalli,6838,Siddapura,1694.303,2920.061,1.7235,Reachable
+4557,AECS Layout Kundalahalli,7584,Ramagondanahalli Varthur,2562.483,3931.249,1.5342,Reachable
+4557,AECS Layout Kundalahalli,8173,Kundalahalli Gate,992.679,1007.602,1.015,Reachable
+4557,AECS Layout Kundalahalli,8194,Seetharampalya,1740.607,,,Unreachable
+4557,AECS Layout Kundalahalli,8902,CMRIT College,498.043,588.717,1.1821,Reachable
+4557,AECS Layout Kundalahalli,9809,CMRIT College,551.899,645.587,1.1698,Reachable
+4557,AECS Layout Kundalahalli,9852,Nallurahalli,1940.014,,,Unreachable
+4733,Kundalahalli Gate,5136,Kundalahalli Metro Station,2374.56,,,Unreachable
+4733,Kundalahalli Gate,5528,Seetharampalya,2794.59,,,Unreachable
+4733,Kundalahalli Gate,5606,Thubarahalli White Field,508.532,716.678,1.4093,Reachable
+4733,Kundalahalli Gate,5683,White field Bus Stand,2568.624,,,Unreachable
+4733,Kundalahalli Gate,5912,Siddapura,1756.287,1980.44,1.1276,Reachable
+4733,Kundalahalli Gate,6069,AECS Layout Kundalahalli,1037.105,1148.414,1.1073,Reachable
+4733,Kundalahalli Gate,6622,I Gate,2390.871,,,Unreachable
+4733,Kundalahalli Gate,6838,Siddapura,1666.292,1899.572,1.14,Reachable
+4733,Kundalahalli Gate,7584,Ramagondanahalli Varthur,2679.263,2910.76,1.0864,Reachable
+4733,Kundalahalli Gate,8173,Kundalahalli Gate,121.129,185.546,1.5318,Reachable
+4733,Kundalahalli Gate,8194,Seetharampalya,2792.961,,,Unreachable
+4733,Kundalahalli Gate,8902,CMRIT College,1302.564,1764.032,1.3543,Reachable
+4733,Kundalahalli Gate,9809,CMRIT College,1311.821,1820.901,1.3881,Reachable
+4733,Kundalahalli Gate,9852,Nallurahalli,2615.605,,,Unreachable
+5136,Kundalahalli Metro Station,5528,Seetharampalya,688.011,997.762,1.4502,Reachable
+5136,Kundalahalli Metro Station,5606,Thubarahalli White Field,2433.108,,,Unreachable
+5136,Kundalahalli Metro Station,5683,White field Bus Stand,1139.404,1153.015,1.0119,Reachable
+5136,Kundalahalli Metro Station,5912,Siddapura,2873.956,,,Unreachable
+5136,Kundalahalli Metro Station,6069,AECS Layout Kundalahalli,1390.831,,,Unreachable
+5136,Kundalahalli Metro Station,6622,I Gate,243.215,272.254,1.1194,Reachable
+5136,Kundalahalli Metro Station,6838,Siddapura,2819.324,,,Unreachable
+5136,Kundalahalli Metro Station,7584,Ramagondanahalli Varthur,3443.167,,,Unreachable
+5136,Kundalahalli Metro Station,8173,Kundalahalli Gate,2288.892,,,Unreachable
+5136,Kundalahalli Metro Station,8194,Seetharampalya,688.811,990.682,1.4382,Reachable
+5136,Kundalahalli Metro Station,8902,CMRIT College,1098.229,,,Unreachable
+5136,Kundalahalli Metro Station,9809,CMRIT College,1110.828,,,Unreachable
+5136,Kundalahalli Metro Station,9852,Nallurahalli,2273.667,,,Unreachable
+5528,Seetharampalya,5606,Thubarahalli White Field,2738.032,,,Unreachable
+5528,Seetharampalya,5683,White field Bus Stand,696.924,970.098,1.392,Reachable
+5528,Seetharampalya,5912,Siddapura,2880.873,,,Unreachable
+5528,Seetharampalya,6069,AECS Layout Kundalahalli,1758.321,,,Unreachable
+5528,Seetharampalya,6622,I Gate,493.774,731.896,1.4822,Reachable
+5528,Seetharampalya,6838,Siddapura,2844.988,,,Unreachable
+5528,Seetharampalya,7584,Ramagondanahalli Varthur,3277.333,,,Unreachable
+5528,Seetharampalya,8173,Kundalahalli Gate,2728.864,,,Unreachable
+5528,Seetharampalya,8194,Seetharampalya,3.101,23.355,7.5312,Reachable
+5528,Seetharampalya,8902,CMRIT College,1631.507,,,Unreachable
+5528,Seetharampalya,9809,CMRIT College,1662.598,,,Unreachable
+5528,Seetharampalya,9852,Nallurahalli,1937.515,,,Unreachable
+5606,Thubarahalli White Field,5683,White field Bus Stand,2392.091,,,Unreachable
+5606,Thubarahalli White Field,5912,Siddapura,1249.268,1272.085,1.0183,Reachable
+5606,Thubarahalli White Field,6069,AECS Layout Kundalahalli,1043.697,1695.827,1.6248,Reachable
+5606,Thubarahalli White Field,6622,I Gate,2398.012,,,Unreachable
+5606,Thubarahalli White Field,6838,Siddapura,1159.473,1191.217,1.0274,Reachable
+5606,Thubarahalli White Field,7584,Ramagondanahalli Varthur,2173.002,2202.405,1.0135,Reachable
+5606,Thubarahalli White Field,8173,Kundalahalli Gate,599.674,732.96,1.2223,Reachable
+5606,Thubarahalli White Field,8194,Seetharampalya,2735.95,,,Unreachable
+5606,Thubarahalli White Field,8902,CMRIT College,1465.273,2311.445,1.5775,Reachable
+5606,Thubarahalli White Field,9809,CMRIT College,1495.08,2368.315,1.5841,Reachable
+5606,Thubarahalli White Field,9852,Nallurahalli,2228.036,,,Unreachable
+5683,White field Bus Stand,5912,Siddapura,2290.117,,,Unreachable
+5683,White field Bus Stand,6069,AECS Layout Kundalahalli,1571.001,,,Unreachable
+5683,White field Bus Stand,6622,I Gate,897.147,940.825,1.0487,Reachable
+5683,White field Bus Stand,6838,Siddapura,2266.889,,,Unreachable
+5683,White field Bus Stand,7584,Ramagondanahalli Varthur,2601.438,,,Unreachable
+5683,White field Bus Stand,8173,Kundalahalli Gate,2530.208,,,Unreachable
+5683,White field Bus Stand,8194,Seetharampalya,693.839,957.94,1.3806,Reachable
+5683,White field Bus Stand,8902,CMRIT College,1658.498,,,Unreachable
+5683,White field Bus Stand,9809,CMRIT College,1709.259,,,Unreachable
+5683,White field Bus Stand,9852,Nallurahalli,1240.591,,,Unreachable
+5912,Siddapura,6069,AECS Layout Kundalahalli,1756.637,2959.589,1.6848,Reachable
+5912,Siddapura,6622,I Gate,2735.637,,,Unreachable
+5912,Siddapura,6838,Siddapura,90.181,103.336,1.1459,Reachable
+5912,Siddapura,7584,Ramagondanahalli Varthur,924.001,932.196,1.0089,Reachable
+5912,Siddapura,8173,Kundalahalli Gate,1837.663,1996.722,1.0866,Reachable
+5912,Siddapura,8194,Seetharampalya,2878.004,,,Unreachable
+5912,Siddapura,8902,CMRIT College,2268.851,3575.207,1.5758,Reachable
+5912,Siddapura,9809,CMRIT College,2322.263,3632.077,1.564,Reachable
+5912,Siddapura,9852,Nallurahalli,1486.26,,,Unreachable
+6069,AECS Layout Kundalahalli,6622,I Gate,1372.048,,,Unreachable
+6069,AECS Layout Kundalahalli,6838,Siddapura,1679.77,2878.721,1.7138,Reachable
+6069,AECS Layout Kundalahalli,7584,Ramagondanahalli Varthur,2551.263,3889.909,1.5247,Reachable
+6069,AECS Layout Kundalahalli,8173,Kundalahalli Gate,978.16,1010.881,1.0335,Reachable
+6069,AECS Layout Kundalahalli,8194,Seetharampalya,1756.644,,,Unreachable
+6069,AECS Layout Kundalahalli,8902,CMRIT College,512.593,633.283,1.2354,Reachable
+6069,AECS Layout Kundalahalli,9809,CMRIT College,565.704,690.153,1.22,Reachable
+6069,AECS Layout Kundalahalli,9852,Nallurahalli,1939.023,,,Unreachable
+6622,I Gate,6838,Siddapura,2686.36,,,Unreachable
+6622,I Gate,7584,Ramagondanahalli Varthur,3260.7,,,Unreachable
+6622,I Gate,8173,Kundalahalli Gate,2314.51,,,Unreachable
+6622,I Gate,8194,Seetharampalya,493.806,724.816,1.4678,Reachable
+6622,I Gate,8902,CMRIT College,1165.973,,,Unreachable
+6622,I Gate,9809,CMRIT College,1190.782,,,Unreachable
+6622,I Gate,9852,Nallurahalli,2051.033,,,Unreachable
+6838,Siddapura,7584,Ramagondanahalli Varthur,1013.583,1033.656,1.0198,Reachable
+6838,Siddapura,8173,Kundalahalli Gate,1747.49,1915.854,1.0963,Reachable
+6838,Siddapura,8194,Seetharampalya,2842.154,,,Unreachable
+6838,Siddapura,8902,CMRIT College,2192.311,3494.339,1.5939,Reachable
+6838,Siddapura,9809,CMRIT College,2245.015,3551.209,1.5818,Reachable
+6838,Siddapura,9852,Nallurahalli,1510.098,,,Unreachable
+7584,Ramagondanahalli Varthur,8173,Kundalahalli Gate,2758.072,2927.042,1.0613,Reachable
+7584,Ramagondanahalli Varthur,8194,Seetharampalya,3274.253,,,Unreachable
+7584,Ramagondanahalli Varthur,8902,CMRIT College,3048.701,4505.527,1.4779,Reachable
+7584,Ramagondanahalli Varthur,9809,CMRIT College,3107.344,4562.397,1.4683,Reachable
+7584,Ramagondanahalli Varthur,9852,Nallurahalli,1448.195,,,Unreachable
+8173,Kundalahalli Gate,8194,Seetharampalya,2727.333,,,Unreachable
+8173,Kundalahalli Gate,8902,CMRIT College,1206.895,1581.88,1.3107,Reachable
+8173,Kundalahalli Gate,9809,CMRIT College,1212.576,1638.75,1.3515,Reachable
+8173,Kundalahalli Gate,9852,Nallurahalli,2634.976,,,Unreachable
+8194,Seetharampalya,8902,CMRIT College,1630.659,,,Unreachable
+8194,Seetharampalya,9809,CMRIT College,1661.849,,,Unreachable
+8194,Seetharampalya,9852,Nallurahalli,1934.43,,,Unreachable
+8902,CMRIT College,9809,CMRIT College,62.981,85.274,1.354,Reachable
+8902,CMRIT College,9852,Nallurahalli,2304.467,,,Unreachable
+9809,CMRIT College,9852,Nallurahalli,2367.167,,,Unreachable
