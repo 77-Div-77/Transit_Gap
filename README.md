@@ -1,4 +1,13 @@
 # TransitGap Bengaluru
+
+## Stage 9 · Submission review
+
+[Audit and field assignments](TransitGap_Bengaluru/docs/STAGE9_REPORT.md) · [Results](TransitGap_Bengaluru/docs/FINAL_REPORT.md) · [Demo](TransitGap_Bengaluru/docs/DEMO_GUIDE.md) · [Coverage audit](TransitGap_Bengaluru/results/validation/comparison.csv)
+
+Use **TransitGap_Bengaluru_Final.zip** supplied separately with the Stage 9 handover. Extract it completely and open **qgis/TransitGap_Bengaluru.qgz** or **demo/TransitGap.html**. The repository and presentation kit omit the large databases. For the 69-layer project run the checks in the audit guide. Later sections describe historical releases.
+
+The reference optimum reproduced at 27.86% pilot coverage. F548 totals 11.39 km including a modelled return. Both return options need a turnaround check. All 14 field observations, independent positional and walking validation, two Desktop screenshots and the official group number remain outstanding.
+
 **Stage 8 · Final handover.** See the [technical report source](TransitGap_Bengaluru/docs/FINAL_REPORT.md), [reproduction guide](TransitGap_Bengaluru/docs/REPRODUCIBILITY.md) and [proposal audit](TransitGap_Bengaluru/docs/FINAL_TRACEABILITY.md). The submission ZIP includes the editable deck, PDF report and GIS data. Field visits and genuine QGIS Desktop captures remain pending.
 
 

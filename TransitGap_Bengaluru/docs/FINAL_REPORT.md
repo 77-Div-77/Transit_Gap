@@ -57,6 +57,46 @@ Ten independently computed paths on the same OSM graph agreed with stored thresh
 
 Across 12 threshold pairs, a bus reach limit of 300, 400, 500 or 800 m with metro fixed at 800 m gives city coverage of 36.75%, 50.25%, 61.04% and 79.02%, respectively. Optimal stop IDs can change. Alternative index weights yield Spearman correlations of 0.9864–0.9921 against equal weights and retain Kundalahalli. F548 survives a 5 km cap and 1.4 circuity. The 24 route tests use the same precomputed alternatives.
 
+### What the unresolved share means
+
+Across measured residents, 50.25% qualify. Among residents whose access could be classified, 74.20% qualify. Assigning all unresolved cases first to no access and then to access gives a logical range of 50.25–82.53%. This is a bound on classification, with no probability attached. Another 2,562 intersecting cells lack a usable count. Their population is unknown and excluded from both denominators.
+
+We intersected the unresolved mask with the same proximity triggers used for routing. Possible service or transfer evidence occurred near 1,866,292 unresolved residents in 27,093 cells. This overlaps other problems. Assigning each cell to the first applicable trigger gives the following breakdown. The ordering is a reporting convention. Some people have several unresolved legs.
+
+| First applicable trigger | Cells | Residents |
+|---|---|---|
+| Unsupported origin near a possible confirmed destination | 5,703 | 267,291 |
+| Station with no mapped gate | 565 | 50,231 |
+| Unsupported gate snap | 113 | 11,320 |
+| Unsupported linked stop snap | 524 | 31,265 |
+| Possible route or transfer | 20,932 | 1,547,991 |
+| No gate path found within search | 581 | 42,987 |
+| No linked stop path within search | 27 | 1,003 |
+
+Sane Guruvana Halli in West has the highest unresolved share (92.55%). North leads corporations at 34.62%. The sample takes the first, middle and last positive-population ID per trigger. For example, IND25-26853-11252 has both an unsupported origin and possible transfer evidence. IND25-27114-11351 lacks a routed linked stop within the search. A search failure cannot distinguish disconnection from a long detour. The feed combines missing geometry and ambiguous transfer evidence in one flag. Splitting that flag without new evidence would imply false precision.
+
+Changing only the origin snap tolerance to 50, 75 and 100 m matched 67,922, 74,703 and 78,742 cells respectively. The larger tolerance could attach another 124,362 unresolved residents to the graph. An unobserved connector could cross a wall or divided road, so no access status changed. Prioritize transfer verification and barrier mapping before widening the tolerance.
+
+### Service feasibility and alternatives
+
+The five-kilometre centroid screen found seven nearby anchor stations for Kundalahalli and none for Sampigehalli or Yamalur. This can exclude connections near ward edges. Incremental credit requires a confirmed baseline gap. Crediting ambiguous access could count people who already qualify. The heuristic ranks standalone reach and accepts compatible improvements. The optimizer compares joint unions. Enumeration including the empty choice found 37, 273 and 1,210 feasible selections under one, two and three stops. All reference gains reproduced within 0.00001 resident.
+
+We routed from the SAP Labs road node back through the selected nodes in reverse order on access-filtered directed roads. F156 runs 4.437 km inbound and 5.886 km back, or 10.323 km total. F548 runs 4.972 km inbound and 6.422 km back, or 11.394 km total. Both paths require immediate reversal before the next inbound trip, at C0093 for F156 and C0448 for F548. No additional return coverage was credited. These are path diagnostics under the inbound model. The return leg has no approved schedule or independently established operating constraints.
+
+Of 225 active shapes intersecting the pilot, 53 patterns across 43 route IDs had ordered evidence to Kundalahalli Metro. We screened five nearby attachment stops on MF-4A, direction 0. At YC5TDodq the trial leaves at visit 13, loops through C0114 and rejoins before visit 14, preserving existing visits through transfer visit 21 at gate A. The directed loop adds 2,239 m to the 18,654 m feed shape, giving a provisional 20,892 m with independent rounding. The snapped road node lies 3.54 m from the stop. Exact splice geometry remains unverified. Every loop requires a reversal. None was accepted as an approved extension or substituted for F548. The 1,395 m excess of F548 over its chord measures circuity and cannot measure a BMTC detour.
+
+Check both boarding sides, opposing lanes, bus dimensions, swept paths, signed turns, median crossings, road width, layover space and the 260 m terminal walk to gate B. The graph respects mapped direction, barriers and explicit bus and motor access exclusions. It cannot establish legal turns or permission. No field visit has been recorded.
+
+### Regenerated sensitivity and evidence quality
+
+We held the pilot, metro walk and transfer thresholds fixed, reclassified the baseline, rebuilt pedestrian links and repeated spacing, road screening, routing and optimization. At 300 m, 38 candidates and 576 paths gave 2,354 additional residents towards Pattandur Agrahara. At 400 m, 36 and 555 gave 2,381 towards Kundalahalli. At 500 m, 34 and 538 gave 2,336 towards Nallurahalli. The fixed catalogue gave identical gains and selected stops within each threshold. Across thresholds the preferred sites changed because the baseline gap pool also changed. A 4.5 km inbound cap at 1.8 circuity leaves F156 and 2,045 additional residents.
+
+The pinned snapshot has seven station proxies without entrance geometry, identified by SGRC, NSPL, IIMB, HIMU, GTGR, MNJN and JIDL. Station names vary across sources. Kundala Halli and Kundalahalli refer to the same study station. BusPe lists MF-4A and nearby SAP Labs, and Accountable describes the station entrances. These secondary listings have uncertain feed independence and timing. They support a name and corridor check only. Neither validates a specific gate coordinate or measured walk on 9 December. Independent positional RMSE, walking MAE and physical access agreement remain unavailable.
+
+Desktop references consulted 10 December 2026
+https://buspe.app/bengaluru/stops/kundalahalli-metro-station-5136
+https://www.accountable.social/bengaluru/metro/stations/kundalahalli
+
 ### Discussion and conclusion
 
 The two- and three-stop proposals both warrant an on-site check. The third stop adds 336 potential beneficiaries at roughly 535 m of extra inbound travel. Inspect access at C0448, legal turning movements, gate B conditions, layover space and a workable return run. Unofficial feeds, different reference years, estimated population, missing gates, incomplete street tags and limited validation make service readiness uncertain. The reported population gains describe potential access. Observed travel, operating costs and ridership would require separate evidence.

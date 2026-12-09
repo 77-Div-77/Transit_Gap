@@ -7,21 +7,23 @@ Update exactly slides 1–8 of our 15-slide TransitGap Bengaluru deck. Use 16:9,
 - Divyanshu Ghosh · IMT2024068
 - Group number · confirm before presenting
 Asset — 01_Greater_Bengaluru_and_its_five_corporations.png
-Speaker notes — Our GIS study measures how residents can walk to and connect with Namma Metro. We use citywide evidence to choose a pilot and evaluate a feeder under explicit constraints. This is a model of access for the 9 December 2026 service snapshot with WorldPop 2025 counts. Why proximity alone falls short. (45 s)
+Speaker notes — Our GIS study measures how residents can walk to and connect with Namma Metro. We use citywide evidence to choose a pilot and evaluate a feeder under explicit constraints. This is a model of access for the 9 December 2026 service snapshot with WorldPop 2025 counts. Why proximity alone falls short. (35 s)
 
 2. A stop nearby is only part of the trip
-- Kori et al. · Bengaluru transfers
-- Rathod et al. · composite index
-- Church and ReVelle · maximal coverage
+- Kori et al. (2026) · Bengaluru transfers
+- Rathod et al. (2025) · composite index
+- Church & ReVelle (1974) · maximal coverage
 Asset — 02_Bus_and_metro_networks.png
-Speaker notes — Kori and colleagues motivate checking transfers and traveller experience. Rathod and colleagues motivate a transparent composite index. Church and ReVelle provide the basis for maximizing covered demand under a facility budget. We bring these ideas together with directed paths and an explicit statement of what the model cannot observe, including reliability. Our questions and model boundary. (65 s)
+Speaker notes — Kori and colleagues motivate checking transfers and traveller experience. Rathod and colleagues motivate a transparent composite index. Church and ReVelle provide the basis for maximizing covered demand under a facility budget. We bring these ideas together with directed paths and an explicit statement of what the model cannot observe, including reliability. Our questions and model boundary. (55 s)
 
 3. Where would a feeder help most?
-- Which wards have confirmed gaps?
-- Which stations lack strong bus connections?
-- Which feasible set of up to three stops reaches the most people?
+- Map BMTC and metro networks
+- Measure walking access
+- Score bus–metro integration
+- Locate population-weighted gaps
+- Design a feeder with up to three stops
 Asset — Editable slide content
-Speaker notes — We ask where underserved residents are located and how a feeder can improve access without counting a resident twice. The budget limits selected stops. One prevalidated inbound path links them to metro. How raw data become a scenario. (60 s)
+Speaker notes — We ask where underserved residents are located and how a feeder can improve access without counting a resident twice. The budget limits selected stops. One prevalidated inbound path links them to metro. How raw data become a scenario. (55 s)
 
 4. From spatial layers to feeder scenarios
 - Clean → project → build networks
@@ -29,15 +31,16 @@ Speaker notes — We ask where underserved residents are located and how a feede
 - Allocate residents → rank wards
 - Screen roads → optimize → compare
 Asset — Editable slide content
-Speaker notes — We harmonized geometry, built directed graphs, scored access and intersected population cells with ward boundaries. We then screened a pilot and compared scenarios. Each output is keyed by the corresponding cell, ward, route or candidate ID so the result can be audited. Where the analysis applies. (70 s)
+Speaker notes — We harmonized geometry, built directed graphs, scored access and intersected population cells with ward boundaries. We then screened a pilot and compared scenarios. Each output is keyed by the corresponding cell, ward, route or candidate ID so the result can be audited. Where the analysis applies. (65 s)
 
 5. Five corporations and 369 wards
-- GBA boundaries and notifications
-- BMTC and BMRCL dated GTFS
-- OSM streets and station entrances
+- 10,171 BMTC stops · 5,160 analysed
+- 5,005 route IDs · 8,657 patterns
+- 4,617 boardable IDs in city wards
+- 88 metro stations · 9 Dec 2026
 - WorldPop 2025 population counts
 Asset — 01_Greater_Bengaluru_and_its_five_corporations.png
-Speaker notes — The GBA counters add to 369 wards. Transport comes from pinned unofficial feeds with published metro evidence. WorldPop represents 2025 and the model uses a December 2026 service snapshot. UTM 43N, EPSG:32643, measures local distances in metres. The native count raster is not resampled for the population overlay. The dataset as implemented in QGIS. (60 s)
+Speaker notes — We mapped 369 wards across five corporations. One route ID can include several directional stop sequences. The web map shows 8,264 local pattern geometries. We use unofficial service feeds and 2025 population estimates. UTM 43N, EPSG:32643, measures local distances in metres. The native count raster is not resampled for the population overlay. The dataset as implemented in QGIS. (60 s)
 
 6. How QGIS integrates the data
 - EPSG:32643 for vector analysis
@@ -45,15 +48,16 @@ Speaker notes — The GBA counters add to 369 wards. Transport comes from pinned
 - Directed pedestrian and road graphs
 - QGIS layout export shown
 Asset — 02_Bus_and_metro_networks.png
-Speaker notes — The editable project contains transport, ward, network and population views in one coordinate system. The displayed image is an actual QGIS layout export. Replace it with the local desktop screenshot if captured. We retain source geometry and apply edits or visualization styles to derived data. Use the layer tree to locate the cleaned sources and results. Compare circles with actual network paths. (65 s)
+Speaker notes — The layout shows ward boundaries, stops, routes and metro lines in the actual QGIS project. The metre-based coordinate system lets us compare walking and road distances. We retain source geometry and apply edits or visualization styles to derived data. Use the layer tree to locate the cleaned sources and results. Compare circles with actual network paths. (60 s)
 
 7. Walking limits change who qualifies
-- 400 m to bus · 800 m to metro
+- 400 m bus walk · 800 m metro walk
 - 400 m transfer to a mapped gate
-- Bus access · 82.84% straight line
-- Bus access · 51.51% network
+- 82.84% within a circular bus buffer
+- 51.51% within a network walk
+- QGIS layout export
 Asset — 04_How_far_is_a_bus_stop_on_foot.png
-Speaker notes — The straight line is a lower bound. The pedestrian graph includes connectors from snapped origins and destinations. Crossings and disconnected links can increase the distance or leave it unresolved. A qualifying assisted trip requires a boardable pattern with later alighting and a walk to the gate. The two bus percentages use the same population denominator. Combine initial walking, choice and interchange. (75 s)
+Speaker notes — The straight line is a lower bound. The pedestrian graph includes connectors from snapped origins and destinations. Crossings and disconnected links can increase the distance or leave it unresolved. A qualifying assisted trip requires a boardable pattern with later alighting and a walk to the gate. The two bus percentages use the same population denominator. Combine initial walking, choice and interchange. (70 s)
 
 8. Three components measure access
 - A = (W + S + T) / 3
@@ -63,4 +67,4 @@ Speaker notes — The straight line is a lower bound. The pedestrian graph inclu
 Asset — Editable slide content
 Speaker notes — Each component runs from zero to one. W takes the better normalized walk, S counts distinct accessible route options and T rewards a short confirmed transfer or direct metro access. Equal weights are a reference, while the weighted sum is only evaluated for complete component records. The binary coverage test is separate from the index. Give each resident their share in ward findings. (75 s)
 
-Slide 6 uses the real QGIS layout export. If our team supplies 01_qgis_data_integration.png, replace the export with that genuine Desktop capture. Keep a two-minute demo after slide 12.
+Slide 6 uses the real QGIS layout export. If our team supplies 01_qgis_data_integration.png, replace the export with that genuine Desktop capture. For slide 7 use only a genuine 02_qgis_accessibility_analysis.png or retain the named QGIS export. Never synthesize GIS screenshots. Keep a two-minute demo after slide 12.
