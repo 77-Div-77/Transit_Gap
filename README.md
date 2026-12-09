@@ -2,7 +2,9 @@
 
 How many Bengaluru residents can reach Namma Metro on foot or by taking a BMTC bus? This QGIS and Python study combines WorldPop 2025 population counts, pedestrian routes and transit service data across **369 wards in five corporations**.
 
-**Stages 1–4 are complete.** Stage 5 will evaluate feeder options for residents outside modelled metro coverage.
+**Stages 1–5 are complete.** A proposed 4.97 km inbound feeder in Kundalahalli could reach 2,381 additional residents across three new stops. Field checks are still required.
+
+[Stage 5 report](TransitGap_Bengaluru/docs/STAGE5_REPORT.md) · [Five maps](TransitGap_Bengaluru/maps/stage5/Stage5_Atlas.pdf) · [Budget comparison](TransitGap_Bengaluru/results/stage5/solutions.csv)
 
 ## What the analysis found
 
@@ -20,7 +22,7 @@ The unresolved group lacks enough evidence to classify access. Stage 5 excludes 
 
 ## Open the project
 
-Extract the full **TransitGap_Stage4.zip** handover and open `TransitGap_Bengaluru/qgis/TransitGap_Stage4.qgz`. The ZIP includes the large spatial databases and a nine-page atlas. A GitHub checkout alone needs the data restored or rebuilt.
+Extract the full **TransitGap_Stage5.zip** handover and open `TransitGap_Bengaluru/qgis/TransitGap_Stage5.qgz`. The ZIP includes the large spatial databases and both analytical atlases. A GitHub checkout alone needs the data restored or rebuilt.
 
 See the [setup and validation guide](TransitGap_Bengaluru/README.md) for both workflows. The [original team project](GIS%20PROJECT/03_Master_QGIS) remains available separately.
 
@@ -32,4 +34,5 @@ See the [setup and validation guide](TransitGap_Bengaluru/README.md) for both wo
 | 2 · GIS preparation | [Cleaned layers and network preparation](TransitGap_Bengaluru/docs/STAGE2_REPORT.md) |
 | 3 · Walking and transfers | [Pedestrian distances and route continuity](TransitGap_Bengaluru/docs/STAGE3_REPORT.md) |
 | 4 · Accessibility and population | [Index assumptions and gap classification](TransitGap_Bengaluru/docs/STAGE4_METHODOLOGY.md) |
-| 5 · Feeder optimization | Planned. The starting dataset contains 21,789 populated demand points. |
+| 5 · Feeder optimization | [Kundalahalli model and checks](TransitGap_Bengaluru/docs/STAGE5_METHODOLOGY.md) |
+| 6 · Sensitivity | Planned. Test walking and route constraints. |

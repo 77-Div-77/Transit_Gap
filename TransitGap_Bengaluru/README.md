@@ -1,5 +1,12 @@
 # TransitGap Bengaluru · QGIS and reproduction guide
 
+## Stage 5 · Kundalahalli pilot
+
+Extract **TransitGap_Stage5.zip** and open `qgis/TransitGap_Stage5.qgz`. The project has 58 layers. See the [pilot report](docs/STAGE5_REPORT.md), [method](docs/STAGE5_METHODOLOGY.md), [map atlas](maps/stage5/Stage5_Atlas.pdf) and [result tables](results/stage5). The three-stop proposal covers 2,381 additional residents under the model. It requires field verification.
+
+From a complete Stage 4 package with the current scripts and config, close QGIS and run `bash scripts/run_stage5.sh` here. Use `/usr/bin/python3 tests/stage5_check.py` to verify existing results. Keep all three GeoPackages in data/processed. The portable archive includes the full spatial data.
+
+
 ## Open the Stage 4 handover
 
 1. Extract **TransitGap_Stage4.zip** and enter the `TransitGap_Bengaluru` folder.
@@ -22,7 +29,7 @@ The script rebuilds the layers, tables, maps and atlas, then runs validation. To
 
 The [index](docs/STAGE4_METHODOLOGY.md) gives equal weight to walking, structural service availability and transfer convenience. The population-weighted mean of **0.541** covers the 65.37% of measured residents with complete scores. The [coverage results](docs/STAGE4_REPORT.md) use all measured residents.
 
-For Stage 5, use `underserved_demand` in `data/processed/Stage4.gpkg`. Count each `cell_id` once using `known_pop`. For rows with `snap_ok = 0`, verify a walking connection before crediting any benefit. See the [cluster table](results/tables/underserved_clusters.csv) for geographic groupings.
+Stage 5 uses `underserved_demand` in `data/processed/Stage4.gpkg`. Count each `cell_id` once using `known_pop`. For rows with `snap_ok = 0`, verify a walking connection before crediting any benefit. See the [cluster table](results/tables/underserved_clusters.csv) for geographic groupings.
 
 ## Earlier stages and reference data
 
@@ -54,6 +61,7 @@ bash scripts/run.sh
 bash scripts/run_stage2.sh
 bash scripts/run_stage3.sh
 bash scripts/run_stage4.sh
+bash scripts/run_stage5.sh
 ```
 
 If the checkout is shallow, fetch full history with `git fetch --unshallow origin` before archiving.
