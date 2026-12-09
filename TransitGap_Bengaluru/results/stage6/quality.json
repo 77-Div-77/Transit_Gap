@@ -1,0 +1,50 @@
+{
+  "bus": {
+    "count": 5160,
+    "invalid": 0,
+    "duplicate_wkb": 1
+  },
+  "stations": {
+    "count": 88,
+    "invalid": 0,
+    "duplicate_wkb": 0
+  },
+  "gates": {
+    "count": 235,
+    "invalid": 0,
+    "duplicate_wkb": 0
+  },
+  "wards": {
+    "count": 369,
+    "invalid": 0,
+    "duplicate_wkb": 0
+  },
+  "bus_snap": {
+    "n": 5100,
+    "median": 2.4404410811787356,
+    "p95": 11.309525526506144,
+    "unmatched": 60
+  },
+  "gate_snap": {
+    "n": 234,
+    "median": 0.34164905283065505,
+    "p95": 14.28438523383918,
+    "unmatched": 1
+  },
+  "station_gate": {
+    "n": 235,
+    "median": 51.92019526230369,
+    "p95": 149.88781594339463,
+    "unmatched": 0
+  },
+  "visits": 266712,
+  "missing_stops": 0,
+  "missing_patterns": 0,
+  "components": 5510,
+  "largest_component": 535845,
+  "area_delta_m2": 0.05495595932006836,
+  "patterns": 12,
+  "paths": 10,
+  "mean_abs_m": 2.1886975281404376e-05,
+  "agreement_count": 10
+}
