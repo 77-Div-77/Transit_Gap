@@ -1,10 +1,30 @@
-# Stage 4 | Multimodal accessibility
+# TransitGap Bengaluru · QGIS and reproduction guide
 
-Open qgis/TransitGap_Stage4.qgz from the fully extracted Stage 4 package. Keep data/processed beside the other project folders. See [findings](docs/STAGE4_REPORT.md) and [methods](docs/STAGE4_METHODOLOGY.md). The atlas is results/Stage4_Atlas.pdf. Git tracks the project definition, code and summary tables. The portable ZIP also includes the large spatial databases and exports.
+## Open the Stage 4 handover
 
-To rebuild from the completed Stage 3 project, install python3-scipy, python3-matplotlib and poppler-utils alongside the dependencies below. Close QGIS and run bash scripts/run_stage4.sh here. To check existing outputs run /usr/bin/python3 tests/stage4_check.py.
+1. Extract **TransitGap_Stage4.zip** and enter the `TransitGap_Bengaluru` folder.
+2. Open `qgis/TransitGap_Stage4.qgz`. Keep the `data` and `qgis` folders together so relative paths resolve.
+3. Open `results/Stage4_Atlas.pdf` for six maps and three charts. The editable project includes 44 layers and 17 layouts across all completed stages.
 
-# Stages 1–3
+GitHub contains the project definitions, scripts and summary tables. If QGIS reports missing layers, check for `data/processed/TransitGap.gpkg` and `data/processed/Stage4.gpkg`. Restore the full package or rebuild from source below.
+
+## Rebuild from completed Stage 3 outputs
+
+Use the Stage 3 data and raw BMTC feed with the current scripts and configuration. Install `python3-scipy`, `python3-matplotlib` and `poppler-utils` alongside the QGIS dependencies below. Close QGIS Desktop and run from this directory.
+
+```bash
+bash scripts/run_stage4.sh
+```
+
+The script rebuilds the layers, tables, maps and atlas, then runs validation. To check existing outputs without rebuilding, run `/usr/bin/python3 tests/stage4_check.py`. Compare with the [recorded validation results](results/validation/stage4_checks.json).
+
+## Interpret the outputs
+
+The [index](docs/STAGE4_METHODOLOGY.md) gives equal weight to walking, structural service availability and transfer convenience. The population-weighted mean of **0.541** covers the 65.37% of measured residents with complete scores. The [coverage results](docs/STAGE4_REPORT.md) use all measured residents.
+
+For Stage 5, use `underserved_demand` in `data/processed/Stage4.gpkg`. Count each `cell_id` once using `known_pop`. For rows with `snap_ok = 0`, verify a walking connection before crediting any benefit. See the [cluster table](results/tables/underserved_clusters.csv) for geographic groupings.
+
+## Earlier stages and reference data
 
 The rerun integrates the team’s project, a verified BBBike OpenStreetMap GeoPackage, dated BMTC and Namma Metro GTFS feeds and WorldPop 2025. The study uses EPSG:32643 and covers 369 wards.
 
@@ -16,7 +36,7 @@ The rerun integrates the team’s project, a verified BBBike OpenStreetMap GeoPa
 | Data provenance and input hashes | [GitHub baseline](docs/GITHUB_BASELINE.md) and [source manifest](data/metadata/source_manifest.csv) |
 | Validation | [Check results](results/validation) and [tests](tests) |
 
-## Open the editable QGIS project
+### Open the earlier Stage 3 project
 
 The companion **TransitGap_Stages1-3_Rerun.zip** distributed with the project handover includes the integrated GeoPackage, network arrays, rasters, complete evidence tables and full-resolution PDF and PNG maps. Extract it and open `qgis/TransitGap_Bengaluru.qgz` in QGIS. Keep `data` and `qgis` beside each other.
 
@@ -33,6 +53,7 @@ git archive --format=zip 2eead3f68ca22cb3f8c8be16e8cfe51e3fc88f3f > data/raw/Tra
 bash scripts/run.sh
 bash scripts/run_stage2.sh
 bash scripts/run_stage3.sh
+bash scripts/run_stage4.sh
 ```
 
-If the checkout is shallow, fetch full history with `git fetch --unshallow origin` before archiving. Stage 3 produces modelled access and transfer eligibility. The proposal’s feeder optimization and field verification are later stages.
+If the checkout is shallow, fetch full history with `git fetch --unshallow origin` before archiving.
