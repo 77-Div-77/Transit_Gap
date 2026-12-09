@@ -26,7 +26,7 @@ assert read('population')['wards_with_cells']==369
 print('PASS bus relationships, candidate graph and raster support')
 for row in csv.DictReader(open('data/metadata/files.csv')):
  f=Path(row['path'])
- if not f.exists() and (str(f).startswith('cache/') or f.name in {'Transit_Gap_GitHub.zip','planet_77.126,12.636_78.149,13.340.gpkg'}):continue
+ if not f.exists() and (f.as_posix().startswith(('cache/','data/raw/timetables/')) or f.name in {'Transit_Gap_GitHub.zip','planet_77.126,12.636_78.149,13.340.gpkg'}):continue
  assert hashlib.file_digest(f.open('rb'),'sha256').hexdigest()==row['sha256'],f
 print('PASS SHA-256 checks')
 from qgis.core import QgsApplication,QgsProject

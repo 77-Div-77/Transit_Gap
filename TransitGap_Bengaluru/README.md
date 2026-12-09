@@ -1,4 +1,8 @@
 # TransitGap Bengaluru · QGIS and reproduction guide
+## Final handover
+
+Start with [the reproduction guide](docs/REPRODUCIBILITY.md), [technical report source](docs/FINAL_REPORT.md), and [requirements audit](docs/FINAL_TRACEABILITY.md). The [final result table](results/final_results.csv) and [JSON](results/final_results.json) are reconciled against the spatial tables and scenario map. For the classroom see [speaker notes](presentation/final/SPEAKER_NOTES.md), [Gamma A](presentation/final/GAMMA_A.txt), [Gamma B](presentation/final/GAMMA_B.txt) and [viva preparation](docs/VIVA.md).
+
 ## Stage 7 · Start here
 
 Extract **TransitGap_Stage7.zip** before opening `qgis/TransitGap_Bengaluru.qgz`. Keep the adjacent data directory intact. Use the [two-minute guide](docs/DEMO_GUIDE.md) for the ten themes, two bookmarks and screenshot steps. The [Stage 7 report](docs/STAGE7_REPORT.md) describes the 12 layouts, 15 exported styles and [validation](results/stage7/validation.json).
