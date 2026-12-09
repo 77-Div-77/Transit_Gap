@@ -1,0 +1,89 @@
+station_id,station_name,lines,mapped_entrances,proxy_only,nearby_stops,connected_stops,unresolved_stops,nearest_confirmed_m,continuous_routes,station_status,nearby_gap_pop,nearby_unknown_pop,nearby_covered_pop,context_cells,screen,flags,reasons,route_q25,context_radius_m
+UWVL,Hopefarm Channasandra,PURPLE,2,0,2,1,0,367.4096,77,multiple_supported_routes,418.3649263381814,4518.618331432298,7772.6131124486365,239,Weak,3,Few transfer stops / Low route count / Long walk,108.75,800
+CKPE,Chickpete,GREEN,4,0,7,2,0,263.8477,65,multiple_supported_routes,275.2543640136719,1583.766792296955,18088.324475285885,238,Weak,3,Few transfer stops / Low route count / Long walk,108.75,800
+HBGI,Biocon Hebbagodi,YELLOW,1,0,3,2,1,223.362,103,multiple_supported_routes,0,0,0,0,Weak,3,Few transfer stops / Low route count / Long walk,108.75,800
+SSHP,Sri Sathya Sai Hospital,PURPLE,2,0,2,2,0,161.0548,51,multiple_supported_routes,2123.9419555664062,9777.57122015953,8051.1329841596535,240,Weak,2,Few transfer stops / Low route count,108.75,800
+RGDT,Ragigudda,YELLOW,2,0,5,2,0,46.6164,105,multiple_supported_routes,1236.105201720909,2506.6262283324263,20314.880294797105,239,Weak,2,Few transfer stops / Low route count,108.75,800
+RRRN,Rajarajeshwari Nagar,PURPLE,2,0,6,2,4,24.7733,11,multiple_supported_routes,928.5909824370633,10285.192737339665,6985.068856238916,240,Weak,2,Few transfer stops / Low route count,108.75,800
+SBJT,Central Silk Board,YELLOW,3,0,8,2,5,44.9892,107,multiple_supported_routes,532.1167621610276,6361.599889754097,15035.509788510824,241,Weak,2,Few transfer stops / Low route count,108.75,800
+KGWA,"Nadaprabhu Kempegowda Station, Majestic","GREEN,PURPLE",5,0,9,3,6,250.2432,30,multiple_supported_routes,396.40917205810547,3524.526172637227,14551.252614973359,239,Weak,2,Low route count / Long walk,108.75,800
+NYHM,Pantharapalya - Nayandahalli,PURPLE,2,0,4,1,3,380.9925,255,multiple_supported_routes,251.24405670165655,12358.365428923331,9666.239475249047,246,Weak,2,Few transfer stops / Long walk,108.75,800
+MAGR,Mahatma Gandhi Road,PURPLE,4,0,6,1,1,40.6463,11,multiple_supported_routes,0,4937.428307533264,13852.75949859426,240,Weak,2,Few transfer stops / Low route count,108.75,800
+TGTP,Thalaghattapura,GREEN,2,0,6,2,4,9.3354,108,multiple_supported_routes,0,10487.06869316101,9185.933708190918,241,Weak,2,Few transfer stops / Low route count,108.75,800
+OFDC,Hongasandra,YELLOW,2,0,5,1,4,178.644,163,multiple_supported_routes,5310.605506895942,8781.199050901569,11539.91861724658,239,Watch,1,Few transfer stops,108.75,800
+JTPM,Benniganahalli,PURPLE,2,0,3,2,1,166.2422,348,multiple_supported_routes,5197.81077575665,8339.538866995706,10268.5856819134,243,Watch,1,Few transfer stops,108.75,800
+HSRL,Bommanahalli,YELLOW,1,0,6,1,4,140.5791,220,multiple_supported_routes,4556.804632186514,7552.669525145981,13039.689994810262,240,Watch,1,Few transfer stops,108.75,800
+DSH,Dasarahalli,GREEN,2,0,2,1,0,55.8483,291,multiple_supported_routes,3818.7536964410488,5530.043497085559,15430.195243832339,246,Watch,1,Few transfer stops,108.75,800
+KDNH,Kundalahalli,PURPLE,2,0,6,6,0,94.1867,50,multiple_supported_routes,3355.498313903218,8440.774028777878,6196.931385039908,241,Watch,1,Low route count,108.75,800
+PYID,Peenya Industry,GREEN,2,0,2,1,0,53.2652,243,multiple_supported_routes,2300.899930953711,6821.484146118137,7878.679248809593,241,Watch,1,Few transfer stops,108.75,800
+DKIA,Hoodi,PURPLE,2,0,2,2,0,155.3063,115,multiple_supported_routes,2248.9315700528355,8249.185676574052,10445.252733229554,241,Watch,1,Few transfer stops,108.75,800
+VDHP,Nallurahalli,PURPLE,4,0,4,3,1,175.6388,51,multiple_supported_routes,1709.778270721403,8782.632633209229,8146.13228225506,246,Watch,1,Low route count,108.75,800
+YPM,Yeshwantpur,GREEN,6,0,5,1,3,44.6479,239,multiple_supported_routes,1669.9357378482819,8179.556012421091,10780.284881112453,242,Watch,1,Few transfer stops,108.75,800
+SSFY,Sandal Soap Factory,GREEN,2,0,4,3,0,38.0422,74,multiple_supported_routes,1608.46219253501,5859.489997863001,14654.914104458603,242,Watch,1,Low route count,108.75,800
+BTML,BTM Layout,YELLOW,2,0,11,4,3,103.2054,105,multiple_supported_routes,1282.6777648921698,4867.08428192046,19777.861602780322,239,Watch,1,Low route count,108.75,800
+VJRH,Vajarahalli,GREEN,2,0,6,2,4,40.1793,119,multiple_supported_routes,926.8338539600372,6344.15597724826,11033.242214202348,240,Watch,1,Few transfer stops,108.75,800
+DJNR,Deepanjali Nagar,PURPLE,2,0,6,2,4,41.2083,114,multiple_supported_routes,844.77719879129,8698.234420775596,13954.412494656415,241,Watch,1,Few transfer stops,108.75,800
+KLPK,Doddakallasandra,GREEN,2,0,6,2,2,37.9529,122,multiple_supported_routes,728.205413818069,9281.240009306555,10971.192798612252,241,Watch,1,Few transfer stops,108.75,800
+KGIT,Kengeri,PURPLE,2,0,2,2,0,83.4168,183,multiple_supported_routes,574.9126014709473,5905.549222945989,8206.934778213346,239,Watch,1,Few transfer stops,108.75,800
+APTS,Silk Institute,GREEN,2,0,7,2,4,42.3617,109,multiple_supported_routes,462.7207407951355,6571.521010458469,2337.3575606420636,244,Watch,1,Few transfer stops,108.75,800
+HOSR,Beratena Agrahara,YELLOW,2,0,2,1,1,36.0885,151,multiple_supported_routes,408.8338279724121,8680.73741931812,9654.708355402377,229,Watch,1,Few transfer stops,108.75,800
+IDN,Indiranagar,PURPLE,3,0,8,8,0,10.0667,89,multiple_supported_routes,228.11893463134766,2407.1146965621524,18795.689279554306,236,Watch,1,Low route count,108.75,800
+VJN,Vijayanagar,PURPLE,2,0,6,6,0,201.956,169,multiple_supported_routes,115.9991455078125,1043.8077621459583,24313.079704280433,244,Watch,1,Long walk,108.75,800
+LBGH,Lalbagh,GREEN,3,0,8,7,0,140.601,79,multiple_supported_routes,50.66002142429352,1422.0289495287655,17695.610135791183,240,Watch,1,Low route count,108.75,800
+KVPR,Mahakavi Kuvempu Road,GREEN,3,0,7,5,0,89.0894,65,multiple_supported_routes,0,541.4064102171322,23306.056217188838,241,Watch,1,Low route count,108.75,800
+RVR,Rashtreeya Vidyalaya Road,"GREEN,YELLOW",3,0,10,6,2,125.7792,62,multiple_supported_routes,0,2191.4909172057173,22803.950988766956,240,Watch,1,Low route count,108.75,800
+SPRU,Srirampura,GREEN,3,0,5,3,2,42.9982,66,multiple_supported_routes,0,768.6666336058041,24449.413764948717,242,Watch,1,Low route count,108.75,800
+GDCP,Garudacharpalya,PURPLE,2,0,5,4,0,179.2798,132,multiple_supported_routes,3780.856391906169,8241.68762206947,9407.692264554442,240,Stronger,0,,108.75,800
+MSRN,Kudlu Gate,YELLOW,2,0,6,3,3,23.2949,192,multiple_supported_routes,3386.411344527971,9023.199306725117,7585.20334625089,244,Stronger,0,,108.75,800
+CKBR,Singasandra,YELLOW,2,0,6,4,2,20.9816,171,multiple_supported_routes,2698.238567352295,8750.11006545924,8742.00497406594,244,Stronger,0,,108.75,800
+HLRU,Halasuru,PURPLE,1,0,4,4,0,159.4342,231,multiple_supported_routes,2616.4538269039513,4587.900995254178,17128.92653655644,244,Stronger,0,,108.75,800
+KRAM,Krishnarajapura,PURPLE,3,0,6,5,1,49.5524,281,multiple_supported_routes,2552.980194091195,7579.964347837887,11743.665527342095,241,Stronger,0,,108.75,800
+JLHL,Jalahalli,GREEN,2,0,10,9,0,58.0138,433,multiple_supported_routes,1857.9649791712286,6679.698770522877,11676.405597684998,240,Stronger,0,,108.75,800
+BSRD,Hosa Road,YELLOW,2,0,11,3,8,146.6639,178,multiple_supported_routes,1397.2149977683412,7576.235972403357,12818.740673063594,243,Stronger,0,,108.75,800
+KDGD,Kadugodi Tree Park,PURPLE,2,0,4,4,0,54.439,176,multiple_supported_routes,1271.0241889953613,4385.500707626301,8111.515659331692,238,Stronger,0,,108.75,800
+VSWA,"Sir M. Visvesvaraya Stn., Central College",PURPLE,5,0,11,8,0,70.8158,799,multiple_supported_routes,973.3355941772461,5423.504541992788,11062.058923005194,241,Stronger,0,,108.75,800
+BGUC,Jnanabharathi,PURPLE,3,0,4,4,0,63.7469,256,multiple_supported_routes,939.3773449658853,7647.662214486988,5329.889720886243,238,Stronger,0,,108.75,800
+JPN,Jaya Prakash Nagar,GREEN,3,0,10,5,0,75.8285,154,multiple_supported_routes,934.3783569332443,6536.5319366449385,19181.71257018712,243,Stronger,0,,108.75,800
+YPI,Goraguntepalya,GREEN,4,0,6,3,3,121.6309,347,multiple_supported_routes,795.7831954954529,9998.139368533679,7153.127540109942,245,Stronger,0,,108.75,800
+JDHP,Jayadeva Hospital,"PINK,YELLOW",12,0,13,9,4,21.6779,243,multiple_supported_routes,609.9637374877595,3837.63208770684,22093.542968746147,244,Stronger,0,,108.75,800
+ITPL,Pattandur Agrahara,PURPLE,3,0,4,4,0,82.3902,181,multiple_supported_routes,491.23467254630634,7627.2896979449515,4443.48095893769,238,Stronger,0,,108.75,800
+BYPH,Baiyappanahalli,PURPLE,3,0,9,6,1,53.609,216,multiple_supported_routes,479.5684814453125,6608.580298423401,8704.115814207325,244,Stronger,0,,108.75,800
+APRC,Konanakunte Cross,GREEN,2,0,12,7,3,33.8186,176,multiple_supported_routes,374.96517181366335,9363.486804960385,12170.537120817648,243,Stronger,0,,108.75,800
+CLGA,Challaghatta,PURPLE,2,0,4,4,0,167.566,205,multiple_supported_routes,364.8408624923163,1674.052996261516,2397.3440381862565,115,Stronger,0,,108.75,800
+HSLI,"Sri Balagangadharanatha Swamiji Station, Hosahalli",PURPLE,3,0,9,7,0,90.447,149,multiple_supported_routes,356.76873779296875,3033.3556671135543,22494.31026458198,240,Stronger,0,,108.75,800
+AGPP,Attiguppe,PURPLE,3,0,10,3,2,93.8843,141,multiple_supported_routes,325.8755645751953,1628.8059692380623,22564.19886016435,240,Stronger,0,,108.75,800
+MHLI,Mahalakshmi,GREEN,4,0,9,7,0,11.4386,114,multiple_supported_routes,317.2809982298654,2936.2452545164087,21555.675888056856,239,Stronger,0,,108.75,800
+PUTH,Yelachenahalli,GREEN,5,0,8,3,5,48.9253,144,multiple_supported_routes,296.0821075439453,12314.76546096588,12519.601324079544,245,Stronger,0,,108.75,800
+SPGD,Mantri Square Sampige Road,GREEN,3,0,12,5,3,190.9136,450,multiple_supported_routes,194.3547821044467,4633.779350279728,21345.71207808995,238,Stronger,0,,108.75,800
+NGSA,Nagasandra,GREEN,3,0,6,3,3,71.367,155,multiple_supported_routes,180.05847930908203,7480.751338242955,11721.072227386998,239,Stronger,0,,108.75,800
+KRMT,Krishna Rajendra Market,GREEN,7,0,15,9,0,107.267,610,multiple_supported_routes,133.8156859874581,2409.7280044552067,18705.912649151494,239,Stronger,0,,108.75,800
+SVRD,Swami Vivekananda Road,PURPLE,5,0,8,7,0,57.5354,261,multiple_supported_routes,100.91098022460938,4972.7806521762695,10910.979850767108,244,Stronger,0,,108.75,800
+WHTM,Whitefield (Kadugodi),PURPLE,2,0,6,5,1,34.9905,134,multiple_supported_routes,11.563982009887695,10758.749729573332,4563.939088821116,240,Stronger,0,,108.75,800
+BIET,Madavara,GREEN,3,0,3,3,0,77.6527,183,multiple_supported_routes,0,0,0,0,Stronger,0,,108.75,800
+BMSD,Delta Electronics Bommasandra,YELLOW,2,0,8,7,0,8.1233,176,multiple_supported_routes,0,0,0,0,Stronger,0,,108.75,800
+BRCS,Krantivira Sangolli Rayanna Railway Station,PURPLE,4,0,8,4,3,91.124,186,multiple_supported_routes,0,7131.721317290446,14100.118518827256,239,Stronger,0,,108.75,800
+BSNK,Banashankari,GREEN,3,0,12,4,2,74.4417,142,multiple_supported_routes,0,2581.873809814398,22637.156318661426,238,Stronger,0,,108.75,800
+CBPK,Cubbon Park,PURPLE,7,0,16,11,4,26.1347,526,multiple_supported_routes,0,2713.0904505250633,13000.215610293084,245,Stronger,0,,108.75,800
+ECTN,Infosys Foundation Konappana Agrahara,YELLOW,3,0,13,7,6,54.6815,229,multiple_supported_routes,0,0,0,0,Stronger,0,,108.75,800
+ETCT,Electronic City,YELLOW,3,0,7,3,3,117.2566,207,multiple_supported_routes,0,1250.8901100392545,1831.8517803908528,45,Stronger,0,,108.75,800
+HSKR,Huskur Road,YELLOW,2,0,6,5,1,147.8882,182,multiple_supported_routes,0,0,0,0,Stronger,0,,108.75,800
+JYN,Jayanagar,GREEN,3,0,13,10,0,34.0793,137,multiple_supported_routes,0,797.2553157804426,24785.62716292976,240,Stronger,0,,108.75,800
+MIRD,Magadi Road,PURPLE,3,0,6,4,2,8.9446,185,multiple_supported_routes,0,3081.763114928363,20443.72269439318,241,Stronger,0,,108.75,800
+MYRD,Mysore Road,PURPLE,4,0,7,5,2,44.8444,347,multiple_supported_routes,0,7734.09043097367,13579.235521314286,244,Stronger,0,,108.75,800
+NLC,National College,GREEN,3,0,9,4,0,103.9293,141,multiple_supported_routes,0,1026.93925476048,24688.73070144436,242,Stronger,0,,108.75,800
+RJNR,Rajajinagar,GREEN,3,0,10,7,0,61.3769,148,multiple_supported_routes,0,1265.5368957515193,22371.032642360482,241,Stronger,0,,108.75,800
+SECE,South End Circle,GREEN,3,0,10,8,0,62.8618,174,multiple_supported_routes,0,760.6856327056885,23742.22127055777,245,Stronger,0,,108.75,800
+TTY,Trinity,PURPLE,3,0,9,4,0,30.3017,208,multiple_supported_routes,0,5828.1017599105835,14196.647735593258,241,Stronger,0,,108.75,800
+VDSA,"Dr. B. R. Ambedkar Station, Vidhana Soudha",PURPLE,5,0,8,5,0,98.5321,204,multiple_supported_routes,0,2565.328410387039,9807.759313671564,238,Stronger,0,,108.75,800
+PEYA,Peenya,GREEN,1,0,6,0,6,,0,unresolved,2936.8648052213616,7139.088656902111,5943.304889678955,241,Insufficient data,0,,108.75,800
+MDVP,Singayyanapalya,PURPLE,1,0,4,0,4,,0,unresolved,2748.1331443783874,10958.551002501097,5872.501605985729,239,Insufficient data,0,,108.75,800
+VWIA,Seetharampalya,PURPLE,2,0,4,0,4,,0,unresolved,1363.9613151545054,9937.639119475489,6303.75356292695,239,Insufficient data,0,,108.75,800
+GTGR,Kalena Agrahara,PINK,0,1,6,0,6,,0,proxy_only,0,11199.662412642605,9986.395378111089,239,Insufficient data,0,,108.75,800
+HIMU,Hulimavu,PINK,0,1,4,0,4,,0,proxy_only,0,12551.434394835118,10680.460617064256,241,Insufficient data,0,,108.75,800
+IIMB,Bilekahalli-I.I.M.B,PINK,0,1,5,0,5,,0,proxy_only,0,8830.905986896449,10181.500860213086,238,Insufficient data,0,,108.75,800
+JIDL,Chikkabidarakallu,GREEN,0,1,5,0,5,,0,proxy_only,0,1442.0864407449199,2197.683076404283,71,Insufficient data,0,,108.75,800
+MLSD,Kengeri Bus Terminal,PURPLE,2,0,7,0,7,,0,unresolved,0,11019.014927862656,6263.279384611634,240,Insufficient data,0,,108.75,800
+MNJN,Manjunathanagara,GREEN,0,1,5,0,5,,0,proxy_only,0,6686.594115664352,6088.025289295745,187,Insufficient data,0,,108.75,800
+NSPL,N.S. Palya - J.P. Nagar 4th Phase,PINK,0,1,9,0,9,,0,proxy_only,0,8382.81691741796,17695.00162505815,242,Insufficient data,0,,108.75,800
+PATG,Pattanagere,PURPLE,2,0,5,0,5,,0,unresolved,0,16691.77799987682,1501.2725372312836,245,Insufficient data,0,,108.75,800
+SGRC,S.G. Palya (Suddagunte Palya),PINK,0,1,7,0,7,,0,proxy_only,0,13825.289624213283,10764.655387876588,239,Insufficient data,0,,108.75,800

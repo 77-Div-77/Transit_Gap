@@ -24,5 +24,20 @@
   },
   "shape_offset_m": 100,
   "shape_order_tolerance_m": 35,
-  "routing_search_m": 2000
+  "routing_search_m": 2000,
+  "stage4": {
+    "weights": {
+      "W": 0.3333333333333333,
+      "S": 0.3333333333333333,
+      "T": 0.3333333333333333
+    },
+    "route_cap": 5,
+    "low_score": 0.4,
+    "station_context_m": 800,
+    "weak_stop_max": 2,
+    "weak_route_quantile": 0.25,
+    "long_transfer_m": 200,
+    "cluster_min_population": 1000,
+    "population_tolerance": 0.001
+  }
 }
