@@ -1,4 +1,12 @@
 # TransitGap Bengaluru · QGIS and reproduction guide
+## Stage 7 · Start here
+
+Extract **TransitGap_Stage7.zip** before opening `qgis/TransitGap_Bengaluru.qgz`. Keep the adjacent data directory intact. Use the [two-minute guide](docs/DEMO_GUIDE.md) for the ten themes, two bookmarks and screenshot steps. The [Stage 7 report](docs/STAGE7_REPORT.md) describes the 12 layouts, 15 exported styles and [validation](results/stage7/validation.json).
+
+Open `demo/TransitGap.html` locally or download and extract the [standalone demo](demo/TransitGap_offline.zip). Compare 22.69%, 27.13% and 27.86% coverage. The fallback maps are in maps/final. Presentation slots 01 and 02 still need local QGIS Desktop screenshots. The analytical maps in slots 03–05 are ready.
+
+Close QGIS and run `bash scripts/run_stage7.sh` from this folder with the complete Stage 6 data, Debian QGIS, python3-pil, libjs-leaflet and poppler-utils. The final build replaces the earlier project of the same name. Check it with `/usr/bin/python3 tests/stage7_check.py`. Use the Stage 6 project for the earlier 17 layouts.
+
 ## Stage 6 · Evaluation and validation
 
 Extract **TransitGap_Stage6.zip** and open `qgis/TransitGap_Stage6.qgz` with the four GeoPackages together in `data/processed`. The project contains 61 layers. Read the [evaluation](docs/STAGE6_REPORT.md), [atlas](maps/stage6/Stage6_Atlas.pdf), [tables](results/stage6) and [field plan](docs/validation_summary.md). All 14 samples await observation.
@@ -69,6 +77,7 @@ bash scripts/run_stage3.sh
 bash scripts/run_stage4.sh
 bash scripts/run_stage5.sh
 bash scripts/run_stage6.sh
+bash scripts/run_stage7.sh
 ```
 
 If the checkout is shallow, fetch full history with `git fetch --unshallow origin` before archiving.

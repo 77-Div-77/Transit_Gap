@@ -2,7 +2,10 @@
 
 How many Bengaluru residents can reach Namma Metro on foot or by taking a BMTC bus? This QGIS and Python study combines WorldPop 2025 population counts, pedestrian routes and transit service data across **369 wards in five corporations**.
 
-**Stages 1–6 have been modelled.** In Kundalahalli, the three-stop proposal raises estimated metro access from 22.69% to 27.86%. Two stops deliver 85.9% of that gain. All 14 field checks remain outstanding.
+**Stage 7 · Interactive demonstration and final QGIS maps.** In Kundalahalli, the three-stop proposal raises estimated metro access from 22.69% to 27.86%. Two stops deliver 85.9% of that gain. All 14 field checks remain outstanding.
+[Offline demo ZIP](TransitGap_Bengaluru/demo/TransitGap_offline.zip) · [Two-minute guide](TransitGap_Bengaluru/docs/DEMO_GUIDE.md) · [Stage 7 report](TransitGap_Bengaluru/docs/STAGE7_REPORT.md)
+
+Download the demo ZIP, extract it and open TransitGap.html in a browser. Select Baseline, Heuristic or Optimized to compare the same ward. The full handover contains 12 editable layouts, 10 themes and 67 layer entries. Two genuine QGIS Desktop screenshots remain to be captured locally.
 
 [Stage 6 evaluation](TransitGap_Bengaluru/docs/STAGE6_REPORT.md) · [Scenario atlas](TransitGap_Bengaluru/maps/stage6/Stage6_Atlas.pdf) · [Field plan](TransitGap_Bengaluru/docs/validation_summary.md)
 
@@ -24,7 +27,7 @@ The unresolved group lacks enough evidence to classify access. Stage 5 excludes 
 
 ## Open the project
 
-Extract the full **TransitGap_Stage6.zip** handover and open `TransitGap_Bengaluru/qgis/TransitGap_Stage6.qgz`. The ZIP includes the large spatial databases and all three analytical atlases. A GitHub checkout alone needs the data restored or rebuilt.
+Extract the full **TransitGap_Stage7.zip** handover and open `TransitGap_Bengaluru/qgis/TransitGap_Bengaluru.qgz`. The ZIP includes the large spatial databases and all three analytical atlases. A GitHub checkout alone needs the data restored or rebuilt.
 
 See the [setup and validation guide](TransitGap_Bengaluru/README.md) for both workflows. The [original team project](GIS%20PROJECT/03_Master_QGIS) remains available separately.
 
@@ -38,3 +41,4 @@ See the [setup and validation guide](TransitGap_Bengaluru/README.md) for both wo
 | 4 · Accessibility and population | [Index assumptions and gap classification](TransitGap_Bengaluru/docs/STAGE4_METHODOLOGY.md) |
 | 5 · Feeder optimization | [Kundalahalli model and checks](TransitGap_Bengaluru/docs/STAGE5_METHODOLOGY.md) |
 | 6 · Sensitivity | [12 walking scenarios, four weight schemes and 24 route settings](TransitGap_Bengaluru/results/stage6) |
+| 7 · Visualization | [Offline demonstration and classroom walkthrough](TransitGap_Bengaluru/docs/DEMO_GUIDE.md) |
