@@ -1,0 +1,506 @@
+candidate,node,x,y,kind,stop_id,stop_name,offset_m,road,status,reason,individual
+C0001,209405,794920.484698882,1434826.971264432,Existing stop area,b5N7dm0J,AECS Layout Kundalahalli,3.239037635075025,primary,Rejected,No nearby gap demand,0.0
+C0002,262540,795156.2922194779,1433816.7735296097,Existing stop area,YC5TDodq,Thubarahalli White Field,3.5439450194896236,primary,Rejected,No nearby gap demand,0.0
+C0003,482515,794956.6177404209,1436186.0613513233,Existing stop area,6jpkVE30,I Gate,4.022822406146235,secondary,Rejected,No nearby gap demand,0.0
+C0004,62519,795166.2041325632,1433825.0939093342,Existing stop area,CzGsn0Bo,Thubarahalli White Field,11.734159365505938,primary,Rejected,No nearby gap demand,0.0
+C0005,209430,794645.982172007,1434086.347882562,Existing stop area,8w1pLXNh,Kundalahalli,12.067994476925934,primary,Rejected,No nearby gap demand,0.0
+C0006,10938,794731.8961315932,1434352.3262797305,Existing stop area,3ilXEBx2,BEML Layout Gate,13.24674154689658,primary,Rejected,No nearby gap demand,0.0
+C0007,62552,796266.7725163589,1433874.5382603887,Existing stop area,E07bWGnj,Siddapura,14.715583782879504,primary,Rejected,No confirmed pedestrian demand,0.0
+C0008,378087,795832.2727136449,1436130.1484741897,Existing stop area,YiMJumtX,White field Bus Stand,20.441249509960134,secondary,Rejected,No nearby gap demand,0.0
+C0009,378439,795380.7373300192,1436149.8898085451,Existing stop area,PltkDn3C,KTPO,29.96448483555271,secondary,Rejected,No nearby gap demand,0.0
+C0010,62597,794712.6471343515,1433818.3282051717,Existing stop area,SXNbSKOn,Kundalahalli Gate,63.157006930055,primary,Rejected,Road offset,0.0
+C0011,10938,794731.8961315932,1434352.3262797305,New junction,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0012,10983,795228.6726493344,1436161.6292041515,New junction,,,0.0,secondary,Rejected,No confirmed pedestrian demand,0.0
+C0013,10997,795246.6385686311,1435726.5138619002,New junction,,,0.0,tertiary,Desktop plausible,Field check required,682.2891998291016
+C0014,54446,794911.6428543776,1432654.3364291592,New junction,,,0.0,tertiary,Desktop plausible,Field check required,750.3307926736021
+C0015,54490,794821.572200611,1433808.6595226345,New junction,,,0.0,primary,Desktop plausible,Field check required,296.39183044433594
+C0016,54942,796525.8076286635,1434691.368093899,New junction,,,0.0,tertiary,Desktop plausible,Field check required,490.88625770385676
+C0017,62521,795213.7448048188,1433826.8736070034,New junction,,,0.0,tertiary,Rejected,No confirmed pedestrian demand,0.0
+C0018,62527,795312.957203792,1433828.9605342327,New junction,,,0.0,tertiary,Desktop plausible,Field check required,186.68358612060547
+C0019,62680,795838.1566332588,1435594.12108053,New junction,,,0.0,tertiary,Desktop plausible,Field check required,259.01494477703716
+C0020,62687,795858.2654613063,1435962.6643304103,New junction,,,0.0,tertiary,Rejected,No nearby gap demand,0.0
+C0021,70658,795213.7284719143,1433818.2157988374,New junction,,,0.0,tertiary,Rejected,Spacing,0.0
+C0022,225186,795856.6752622075,1435563.076112591,New junction,,,0.0,tertiary,Rejected,Spacing,0.0
+C0023,253538,795282.5617057211,1436157.233498943,New junction,,,0.0,secondary,Rejected,No confirmed pedestrian demand,0.0
+C0024,378440,795280.4643273425,1436157.4103892047,New junction,,,0.0,tertiary,Rejected,No confirmed pedestrian demand,0.0
+C0025,385402,794544.5676856753,1433804.3626394293,New junction,,,0.0,tertiary,Rejected,No confirmed pedestrian demand,0.0
+C0026,417338,795832.6159470843,1435532.4726969826,New junction,,,0.0,tertiary,Rejected,Spacing,0.0
+C0027,417340,795832.958681756,1435565.4132134083,New junction,,,0.0,tertiary,Rejected,Spacing,0.0
+C0028,417341,795833.3143662292,1435568.7051657017,New junction,,,0.0,tertiary,Rejected,Spacing,0.0
+C0029,417344,795837.7378136159,1435568.2985374252,New junction,,,0.0,tertiary,Rejected,Spacing,0.0
+C0030,417345,795837.3427275384,1435564.6297425316,New junction,,,0.0,tertiary,Rejected,Spacing,0.0
+C0031,428300,794794.4206731191,1432586.0434115073,New junction,,,0.0,primary,Rejected,Spacing,0.0
+C0032,10939,794737.4123549248,1434351.2778726828,New roadside,,,0.0,tertiary,Rejected,No nearby gap demand,0.0
+C0033,10940,794800.3516784811,1434346.6668300503,New roadside,,,0.0,tertiary,Desktop plausible,Field check required,94.27197265625
+C0034,10941,794800.1953907053,1434344.0080994137,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0035,10942,794799.7628846499,1434336.696561334,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0036,10943,794798.0967160426,1434308.5914142157,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0037,10944,794796.3681382898,1434275.1271861335,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0038,10945,794794.2680900919,1434243.9175129514,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0039,10946,794794.1570115144,1434242.1117395558,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0040,10947,794793.9550364608,1434238.644332033,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0041,10948,794792.0587636861,1434206.6507809812,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0042,10949,794791.1753110911,1434191.717521189,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0043,10950,794790.9789347206,1434184.6631337323,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0044,10951,794948.9573685837,1434179.3258174355,New roadside,,,0.0,tertiary,Desktop plausible,Field check required,303.83052825927734
+C0045,10975,795856.2959534691,1435939.7147777562,New roadside,,,0.0,tertiary,Rejected,No nearby gap demand,0.0
+C0046,10984,795228.7543523795,1436149.905712861,New roadside,,,0.0,tertiary,Rejected,No confirmed pedestrian demand,0.0
+C0047,10985,795236.5061744058,1436055.3410657707,New roadside,,,0.0,tertiary,Rejected,No confirmed pedestrian demand,0.0
+C0048,10986,795244.4214390728,1435958.6857108362,New roadside,,,0.0,tertiary,Desktop plausible,Field check required,86.93502044677734
+C0049,10987,795245.981214893,1435939.7042399398,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0050,10988,795246.831563392,1435929.2067805098,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0051,10989,795248.8820762673,1435903.9199832648,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0052,10990,795249.5571612715,1435895.601672604,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0053,10991,795249.0939818684,1435877.9603649792,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0054,10992,795248.7922697283,1435866.5538461783,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0055,10993,795247.3886608782,1435813.9286975276,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0056,10994,795247.2193919758,1435798.2501240075,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0057,10995,795246.3596482598,1435775.035791555,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0058,10996,795246.8015370506,1435736.6789281652,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0059,11247,795110.520629946,1434173.8615120684,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0060,11253,795085.4942191609,1434174.713071941,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0061,11262,794863.2987611401,1434182.222286409,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0062,11291,795320.7001443866,1434010.1892766769,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0063,11292,795320.3581442027,1433994.398165181,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0064,11293,795320.043050515,1433985.2500330731,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0065,11294,795319.0356885832,1433955.4800334058,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0066,11295,795318.0348083476,1433926.119736681,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0067,11296,795317.6994089179,1433915.8199890421,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0068,11297,795317.4925309224,1433912.8175013273,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0069,11298,795317.2675934641,1433906.415977174,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0070,11299,796842.7944434099,1433958.457602508,New roadside,,,0.0,primary,Desktop plausible,Field check required,96.27730123105876
+C0071,24271,794794.8892072961,1434184.5386834093,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0072,24272,794805.1974106528,1434184.1834077372,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0073,24273,794819.176917642,1434183.7122164925,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0074,24274,794839.1740122489,1434183.0393788603,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0075,24275,794876.6483365451,1434181.7665600514,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0076,24276,794878.5925586042,1434181.7097601302,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0077,24277,794956.767187189,1434179.0657758026,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0078,24278,795022.4721678061,1434176.8427471833,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0079,24279,795068.3211879709,1434175.2940361672,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0080,24280,795127.8566412696,1434173.2712389152,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0081,24281,795223.6172059427,1434170.040394692,New roadside,,,0.0,tertiary,Desktop plausible,Field check required,990.5686798095703
+C0082,24282,795275.5926195558,1434168.2805391175,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0083,24283,795302.5741657573,1434167.3724935718,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0084,24284,795326.297200349,1434166.5625855525,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0085,54389,794659.9268035878,1433065.9516722837,New roadside,,,0.0,tertiary,Desktop plausible,Field check required,1155.0454352532563
+C0086,54390,794655.8769665606,1433098.6015529085,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0087,54431,794748.3615474263,1434467.1871251042,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0088,54447,794913.0201457968,1432753.5371362544,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0089,54448,794913.553903796,1432795.2366096186,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0090,54449,794913.6337064024,1432801.0055062997,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0091,54450,794913.5966301023,1432814.7000740375,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0092,54451,794914.1476401922,1432843.5461750538,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0093,54452,794912.70724351,1432957.5190016238,New roadside,,,0.0,tertiary,Desktop plausible,Field check required,947.4616820068145
+C0094,54453,794911.1043100666,1433042.8712843375,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0095,54454,794910.6286136461,1433075.3377926282,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0096,54455,794909.9455546062,1433086.4680637892,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0097,54456,794906.5894343186,1433123.2880885971,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0098,54457,794900.8842168609,1433127.7886903533,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0099,54458,794892.2096858602,1433129.6892066705,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0100,54459,794883.4946243817,1433129.2754324102,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0101,54460,794877.8174628841,1433132.1599544107,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0102,54461,794873.0874622269,1433138.8962275588,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0103,54462,794871.6229422198,1433145.9108024028,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0104,54463,794866.908233179,1433175.708357111,New roadside,,,0.0,tertiary,Desktop plausible,Field check required,1227.7018661499023
+C0105,54464,794863.3885187029,1433204.4336546739,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0106,54465,794862.7106523842,1433209.9730689146,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0107,54466,794861.1999964621,1433222.3455689575,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0108,54467,794858.6175962834,1433237.47444484,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0109,54468,794857.846394778,1433243.6217770213,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0110,54469,794854.0288195098,1433288.0980917236,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0111,54470,794851.484290465,1433307.832950796,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0112,54471,794845.8789550585,1433353.9841252097,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0113,54472,794844.9579823783,1433370.12707435,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0114,54473,794844.1998947185,1433382.186517407,New roadside,,,0.0,tertiary,Desktop plausible,Field check required,1376.989980864164
+C0115,54474,794845.1374776526,1433412.4538312897,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0116,54475,794845.2391381358,1433441.6826398221,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0117,54476,794845.3766528824,1433475.70562077,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0118,54477,794846.2772108761,1433492.1004438037,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0119,54478,794846.2062067064,1433527.3501009985,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0120,54479,794842.0808921908,1433570.1292606764,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0121,54480,794840.8825181255,1433583.7671883109,New roadside,,,0.0,tertiary,Desktop plausible,Field check required,894.4967041015625
+C0122,54481,794838.2064812868,1433607.6965966455,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0123,54482,794837.2841634415,1433616.8204486084,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0124,54483,794834.9099950884,1433663.4045590495,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0125,54484,794831.903868437,1433692.8438671008,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0126,54485,794831.2961299147,1433699.9561241139,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0127,54486,794829.0507654871,1433726.2704026047,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0128,54487,794827.9843426042,1433740.773280271,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0129,54488,794825.9914193621,1433767.8541512545,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0130,54489,794822.3414813047,1433800.6522249018,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0131,54598,796442.146439561,1434697.3807387876,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0132,54918,796420.9960543868,1434224.5336421481,New roadside,,,0.0,tertiary,Desktop plausible,Field check required,552.7211043673001
+C0133,54919,796428.1821812948,1434249.078011116,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0134,54920,796428.7059601317,1434250.866088083,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0135,54921,796429.0513294938,1434252.076550648,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0136,54922,796430.5913973192,1434257.3186633554,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0137,54923,796435.5578694902,1434275.1854603884,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0138,54924,796441.9035215802,1434296.0784019595,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0139,54925,796452.5679867191,1434331.4323458972,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0140,54926,796456.987274792,1434347.6658223264,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0141,54927,796484.4445608341,1434440.2718777754,New roadside,,,0.0,tertiary,Desktop plausible,Field check required,364.00981683711444
+C0142,54928,796486.7082522376,1434447.9020661153,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0143,54929,796490.0769887026,1434460.8361467693,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0144,54930,796492.8090450127,1434471.3720204008,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0145,54931,796494.4056416273,1434478.4304342612,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0146,54932,796510.8744983273,1434541.5911588003,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0147,54933,796511.8765835117,1434545.3550458532,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0148,54935,796517.9606126021,1434582.5532006577,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0149,54936,796518.6594323209,1434588.2734544156,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0150,54937,796520.7250955033,1434605.2678176204,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0151,54938,796521.1404191253,1434614.1403455378,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0152,54939,796523.3441946406,1434661.8367985978,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0153,54940,796524.7014637145,1434678.0596615465,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0154,54941,796525.3165214709,1434685.5172079066,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0155,55142,795856.3802013213,1436017.1145536755,New roadside,,,0.0,tertiary,Rejected,No nearby gap demand,0.0
+C0156,55143,795857.5321315979,1436034.2761891338,New roadside,,,0.0,tertiary,Rejected,No nearby gap demand,0.0
+C0157,56922,795245.6168545581,1435618.7584111113,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0158,56923,795272.3350663744,1435613.9064918612,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0159,56924,795555.835888315,1435564.4889938287,New roadside,,,0.0,tertiary,Desktop plausible,Field check required,391.25862309132674
+C0160,56925,795568.6284111794,1435562.256398696,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0161,56926,795602.723081341,1435557.0407177524,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0162,56927,795682.0899296163,1435543.108625038,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0163,56928,795691.8354493203,1435541.5188675057,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0164,56929,795703.507894515,1435539.451500391,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0165,56930,795739.3091906796,1435532.0289011972,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0166,56931,795746.1084674809,1435530.7951660666,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0167,56932,795830.6974768327,1435514.8932474838,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0168,57092,796893.5484278037,1433966.4192395217,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0169,57093,796876.8206631043,1433963.915005228,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0170,57094,796860.0930161184,1433961.3997116254,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0171,57095,796853.936796115,1433960.3373289946,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0172,57096,796753.6873944795,1433942.4792449893,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0173,57097,796673.1661722553,1433927.8109757132,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0174,57098,796646.9486948391,1433923.2235123964,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0175,57099,796637.6608981946,1433921.5519438274,New roadside,,,0.0,primary,Desktop plausible,Field check required,96.27730123105876
+C0176,57100,796566.4178707004,1433908.433689821,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0177,57101,796435.6968733702,1433883.718630515,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0178,57102,796416.7606003277,1433880.5932150506,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0179,57103,796409.4100729993,1433879.518160491,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0180,57104,796350.9430592041,1433872.8920861466,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0181,57105,796304.1150145142,1433868.4166515958,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0182,57106,796299.2534737168,1433868.1321625467,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0183,57107,796232.7357639866,1433863.9666325192,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0184,57108,796194.3261979008,1433859.1939107114,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0185,57109,796183.7704284842,1433858.3060768915,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0186,57110,796169.6129099189,1433857.1140351389,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0187,57111,796137.7290511543,1433854.3929045273,New roadside,,,0.0,primary,Desktop plausible,Field check required,75.4292984008789
+C0188,57112,796105.270235872,1433851.621382043,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0189,57113,796083.0419471854,1433849.6899283428,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0190,57114,796035.1625179579,1433846.0562119945,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0191,57115,795991.9547596697,1433842.18463831,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0192,57116,795965.8073626516,1433841.196750007,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0193,57117,795883.099738179,1433838.054827757,New roadside,,,0.0,primary,Desktop plausible,Field check required,733.597469329834
+C0194,57118,795862.3576942737,1433837.2686906687,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0195,57119,795743.3501043565,1433833.141733321,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0196,57120,795708.6269930594,1433831.929697299,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0197,57121,795687.6779724001,1433831.207910555,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0198,57122,795680.3838453325,1433830.9529270437,New roadside,,,0.0,primary,Desktop plausible,Field check required,999.3780899047852
+C0199,57123,795670.4082343625,1433830.6471869014,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0200,57124,795628.8881964739,1433829.3959312665,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0201,57125,795614.4295244671,1433828.9538071288,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0202,57126,795609.9573178826,1433828.8175209635,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0203,57127,795495.073002174,1433825.9977485377,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0204,57128,795492.3158749901,1433825.912987039,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0205,62351,794803.4027743511,1434603.7041503622,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0206,62364,794826.9418706824,1434642.559753751,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0207,62506,794791.6305860875,1433816.2899861734,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0208,62507,794797.6239430136,1433816.331613617,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0209,62508,794835.7991753998,1433816.5828351593,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0210,62509,794842.3457754999,1433816.6746440835,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0211,62510,794890.7127838186,1433817.3222507725,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0212,62511,794924.2266865151,1433817.867186235,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0213,62512,794939.9099135632,1433818.5323349556,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0214,62513,794942.1464791761,1433818.556143981,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0215,62514,794945.3927565098,1433818.5907020634,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0216,62515,794971.9091480504,1433819.5815470915,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0217,62516,794983.6434523026,1433819.9168298692,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0218,62517,795048.3881243065,1433821.281574339,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0219,62518,795117.4488883158,1433823.1685032798,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0220,62519,795166.2041325632,1433825.0939093342,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0221,62520,795208.7939522716,1433826.8208549041,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0222,62522,795223.4392812342,1433827.0654748667,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0223,62523,795237.1396869841,1433827.3332468297,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0224,62524,795242.7075097411,1433827.5697169488,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0225,62525,795272.8876347152,1433828.145978076,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0226,62526,795287.1200444304,1433828.4194446567,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0227,62528,795355.6209319697,1433829.8692301612,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0228,62529,795429.5207995605,1433832.1185228718,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0229,62530,795448.6120316233,1433832.9310144242,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0230,62531,795481.277651157,1433834.6300541654,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0231,62532,795492.1301982012,1433835.1775736415,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0232,62533,795494.95081445,1433835.418008802,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0233,62534,795536.6064060712,1433836.1723083504,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0234,62535,795610.0579034111,1433837.7087494563,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0235,62536,795614.3029349826,1433837.7651137963,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0236,62537,795638.551336739,1433838.6327640403,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0237,62538,795818.6884841574,1433843.0576198476,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0238,62539,795859.7521974959,1433844.3375057254,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0239,62540,795882.7080362145,1433845.246924915,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0240,62541,795989.3337348239,1433850.7036107746,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0241,62542,795996.0599860414,1433851.262603949,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0242,62543,796026.9559418148,1433853.961941647,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0243,62544,796042.3047860633,1433855.4434191477,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0244,62545,796060.4980955077,1433856.9663724808,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0245,62546,796065.9623110447,1433857.7554638698,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0246,62547,796136.1165145396,1433863.0333643479,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0247,62548,796212.8644162086,1433870.0979842367,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0248,62549,796224.7519484179,1433871.3432775997,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0249,62550,796234.117092506,1433871.8751895414,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0250,62551,796249.5228302216,1433873.1138271396,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0251,62552,796266.7725163589,1433874.5382603887,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0252,62553,796282.1281124249,1433875.3888872678,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0253,62554,796299.3061798413,1433876.4029397164,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0254,62596,794574.3765688909,1433826.5670953488,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0255,62597,794712.6471343515,1433818.3282051717,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0256,62681,795838.9721000608,1435611.2791061467,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0257,62682,795850.212627223,1435786.6898122283,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0258,62683,795850.3250296931,1435788.3627675541,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0259,62684,795850.8503451479,1435800.1592283589,New roadside,,,0.0,tertiary,Desktop plausible,Field check required,69.71258098973024
+C0260,62685,795855.6461562312,1435921.285324836,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0261,62686,795857.840111316,1435957.766303624,New roadside,,,0.0,tertiary,Rejected,No nearby gap demand,0.0
+C0262,70240,796385.7145013006,1435398.3398279462,New roadside,,,0.0,tertiary,Desktop plausible,Field check required,233.02327207514762
+C0263,70659,795214.2500526928,1433812.0658006605,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0264,70660,795216.5575626655,1433793.2030168667,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0265,70661,795217.0640513748,1433789.4885093663,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0266,70662,795219.1160386386,1433766.0727627974,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0267,70663,795219.9088948652,1433753.825454941,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0268,70664,795222.3676555401,1433727.9008927098,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0269,70665,795223.5410648878,1433709.491012651,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0270,70666,795224.2083816278,1433701.8922472782,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0271,70667,795225.4690258019,1433687.5242638967,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0272,70668,795226.504884518,1433677.947690487,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0273,70669,795095.369197577,1433815.4492387385,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0274,105090,794756.9000897417,1433808.646761597,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0275,105093,794781.9330187024,1433808.2266805856,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0276,106818,795221.9066162583,1433571.416450774,New roadside,,,0.0,tertiary,Desktop plausible,Field check required,470.3648338317871
+C0277,106819,795248.2258316437,1433568.5194386316,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0278,106820,795271.1729383213,1433565.1658156258,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0279,106821,795306.2071991893,1433553.5047994459,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0280,106822,795307.2985732816,1433549.9293773808,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0281,106823,795310.9326332535,1433538.0334050115,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0282,106838,795314.7351643206,1433821.0746827484,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0283,121251,796339.4792327534,1435256.6087409847,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0284,121255,796315.454366818,1435225.8391575194,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0285,121256,796311.0370660406,1435216.5363033551,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0286,121257,796304.0994563914,1435197.2091330786,New roadside,,,0.0,tertiary,Desktop plausible,Field check required,211.54442902060376
+C0287,121261,796272.592492172,1434995.0762923188,New roadside,,,0.0,tertiary,Desktop plausible,Field check required,348.6183907592685
+C0288,121262,796270.8977523712,1434964.722947817,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0289,121263,796266.7610533463,1434920.0615687396,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0290,121264,796266.3362405521,1434911.0561024868,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0291,121265,796262.0548800644,1434853.52839851,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0292,121266,796258.772907044,1434816.2496235666,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0293,121270,796283.035479239,1434711.21066924,New roadside,,,0.0,tertiary,Desktop plausible,Field check required,641.035454214262
+C0294,121274,796376.0603789828,1434703.792098397,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0295,121275,796390.9413434225,1434702.2796278668,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0296,121276,796435.3017404892,1434697.7613801174,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0297,121277,796520.5482666844,1434691.7435500247,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0298,175294,794608.5506764515,1433485.1769671773,New roadside,,,0.0,tertiary,Desktop plausible,Field check required,600.4944974657266
+C0299,175296,794601.9033122829,1433527.242864831,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0300,175298,794616.2864210955,1433421.4233034183,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0301,175301,794582.4398008275,1433661.5386032865,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0302,175309,794612.159888349,1433454.1387886158,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0303,186881,794985.0743042019,1436183.076699674,New roadside,,,0.0,secondary,Rejected,No nearby gap demand,0.0
+C0304,209401,794931.5898034275,1434889.3868010337,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0305,209402,794931.9292230334,1434876.8911128435,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0306,209403,794927.4065015984,1434849.9179487475,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0307,209404,794926.1939392824,1434845.5097939025,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0308,209405,794920.484698882,1434826.971264432,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0309,209406,794914.6295099729,1434812.9592740939,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0310,209407,794911.9939959483,1434807.5838466713,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0311,209408,794885.954352518,1434754.785076208,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0312,209409,794857.2425589187,1434693.9202636764,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0313,209410,794851.8398988906,1434683.2898113402,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0314,209411,794841.3370586261,1434665.2316869758,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0315,209412,794835.2185575755,1434655.5457343797,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0316,209413,794790.4795931778,1434583.505709163,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0317,209414,794771.902782185,1434552.7848940003,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0318,209415,794761.5804237947,1434530.0013799386,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0319,209416,794752.8660839642,1434495.8981724856,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0320,209417,794745.1922997925,1434433.397582518,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0321,209418,794734.339999862,1434365.515833803,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0322,209419,794725.1281783018,1434322.030136419,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0323,209420,794712.5446619126,1434279.0731988186,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0324,209421,794711.7665749863,1434276.6846319777,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0325,209422,794706.9415563939,1434261.7537272815,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0326,209423,794695.5585021069,1434225.363676957,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0327,209424,794687.750724201,1434209.1057260619,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0328,209425,794672.2832616477,1434161.6454272694,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0329,209426,794664.9492218415,1434138.617017096,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0330,209427,794660.6103945407,1434125.9498086765,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0331,209428,794651.0377421309,1434101.0487205249,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0332,209429,794648.8997147748,1434094.826163511,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0333,209430,794645.982172007,1434086.347882562,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0334,209431,794623.045611629,1434024.448991817,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0335,209432,794612.6837638557,1433996.1517854182,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0336,209433,794575.0691997681,1433890.1003709259,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0337,209434,794563.2264592857,1433855.0340974585,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0338,209435,794561.5784215095,1433850.720993295,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0339,209436,794557.3280980205,1433837.8886980554,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0340,213657,794993.8674700335,1436182.1851491712,New roadside,,,0.0,secondary,Rejected,No nearby gap demand,0.0
+C0341,225171,796398.164798011,1435379.4195340828,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0342,225173,796358.8225051948,1435435.5833912336,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0343,225175,796321.0795625704,1435460.023119171,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0344,225176,796319.0652385635,1435461.562596827,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0345,225182,796210.701998651,1435508.4295387962,New roadside,,,0.0,tertiary,Desktop plausible,Field check required,460.0586763819552
+C0346,225183,796136.8786467469,1435521.7331054923,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0347,225185,795949.5611057854,1435549.0678803977,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0348,236836,794791.6997509848,1435078.718654185,New roadside,,,0.0,primary,Rejected,No eligible directed path within limits,0.0
+C0349,236837,794816.0458196264,1435067.2425542667,New roadside,,,0.0,primary,Rejected,No eligible directed path within limits,0.0
+C0350,236838,794831.5671580529,1435058.5731125812,New roadside,,,0.0,primary,Rejected,No eligible directed path within limits,0.0
+C0351,236839,794850.2301722384,1435046.4940217875,New roadside,,,0.0,primary,Rejected,No eligible directed path within limits,0.0
+C0352,236840,794853.722442231,1435043.807723615,New roadside,,,0.0,primary,Rejected,No eligible directed path within limits,0.0
+C0353,236841,794869.750373492,1435030.3941817016,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0354,236842,794873.8657127086,1435026.2974182642,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0355,236843,794882.6282442946,1435017.1020855994,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0356,236844,794895.4766083374,1435001.4847420915,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0357,236845,794903.7691125211,1434989.5276953732,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0358,236846,794910.3116893726,1434976.721672875,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0359,236847,794916.3603932767,1434961.352958857,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0360,236848,794921.6479489543,1434945.068303642,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0361,236849,794925.4835584846,1434930.5395607795,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0362,236850,794928.8572367945,1434908.4111024775,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0363,236881,794757.4797217806,1433817.4433851193,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0364,262529,795473.417700571,1433825.3239484348,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0365,262530,795443.510493515,1433824.606454586,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0366,262531,795418.7383697224,1433823.9769596271,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0367,262532,795398.450724083,1433823.3510149189,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0368,262533,795365.069007201,1433821.6001576951,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0369,262534,795342.3782797,1433821.2918419947,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0370,262535,795242.5332878196,1433819.4637816257,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0371,262536,795237.3453452896,1433819.2424310502,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0372,262537,795209.3865610345,1433818.0809662058,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0373,262538,795194.7631789269,1433817.814446232,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0374,262539,795191.6803423277,1433817.7262446438,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0375,262540,795156.2922194779,1433816.7735296097,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0376,262541,795152.2971486002,1433816.6977566113,New roadside,,,0.0,primary,Rejected,No nearby gap demand,0.0
+C0377,262542,795129.5423703025,1433816.2892933805,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0378,262543,795112.7594879183,1433815.900173499,New roadside,,,0.0,primary,Rejected,No confirmed pedestrian demand,0.0
+C0379,262544,795015.8901705423,1433812.0011157552,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0380,262545,794978.2297474679,1433810.3048118143,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0381,262546,794972.9985010112,1433810.071979207,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0382,262547,794945.6941418624,1433809.6595161823,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0383,262548,794942.3175780543,1433809.6235713447,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0384,262549,794872.9938344586,1433808.985324138,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0385,262565,795225.6960304964,1433641.758577126,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0386,262569,795318.1194563019,1433437.2961060265,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0387,262570,795319.4589435235,1433418.5890666766,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0388,262571,795320.7612574173,1433400.3134059703,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0389,262572,795321.8504657111,1433387.7703295243,New roadside,,,0.0,tertiary,Desktop plausible,Field check required,726.268238067627
+C0390,262573,795323.0813934507,1433349.6986941225,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0391,262574,795324.3728565429,1433333.4600090855,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0392,262575,795329.1801330445,1433303.1762851586,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0393,262576,795330.4079010664,1433292.9153414057,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0394,262577,795331.9337661301,1433281.1740399706,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0395,262578,795335.4098604764,1433254.5517522637,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0396,262579,795336.0608018942,1433249.5102442955,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0397,262580,795339.4191410427,1433226.8058881038,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0398,262581,795338.836911814,1433216.2267371751,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0399,262582,795338.3469781007,1433207.176388367,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0400,262583,795341.9642307868,1433163.2292559594,New roadside,,,0.0,tertiary,Desktop plausible,Field check required,950.3362857938627
+C0401,262584,795344.6572611366,1433131.627677706,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0402,262585,795347.850248932,1433107.1169610985,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0403,262586,795352.6399091545,1433070.3342806688,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0404,262587,795352.8054768178,1433069.0628625895,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0405,262588,795353.4797843638,1433063.866607019,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0406,262589,795354.0359641137,1433059.565855904,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0407,262590,795357.880249954,1433029.9804200116,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0408,262591,795360.9613436281,1433002.7228647873,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0409,262592,795365.3234389785,1432966.3231169328,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0410,262593,795366.2784802559,1432957.1995941182,New roadside,,,0.0,tertiary,Desktop plausible,Field check required,556.5492143293969
+C0411,262594,795371.0595902139,1432912.047030646,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0412,262595,795374.2174902242,1432881.6571569229,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0413,262596,795375.5069893564,1432856.4286752597,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0414,262597,795373.0058281554,1432851.6746484993,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0415,262598,795356.8581587172,1432845.6238450778,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0416,262599,795327.0070549699,1432834.4450687657,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0417,262600,795313.2121635224,1432829.7478932897,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0418,262606,795225.6865492786,1433653.8592353184,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0419,262616,795223.336390877,1433594.1718090193,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0420,262617,795222.5808986974,1433581.5094447008,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0421,300466,795261.3604286502,1432813.54107019,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0422,319796,795241.8483019056,1435726.7063107842,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0423,319797,795208.6695054307,1435728.5443738704,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0424,319798,795179.2714594281,1435730.1681742338,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0425,319799,795116.8155062469,1435732.4800650706,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0426,319800,795071.4082299214,1435734.5864190226,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0427,319801,795012.8314907071,1435737.6373929405,New roadside,,,0.0,tertiary,Desktop plausible,Field check required,255.19977254330172
+C0428,319802,794997.5834865456,1435738.0062273375,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0429,319803,794910.290312256,1435742.921192496,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0430,319804,794869.35442422,1435745.2194556047,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0431,320464,794870.9871584653,1435760.1164564106,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0432,320465,794874.658479848,1435819.0650749435,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0433,320466,794875.7113338918,1435837.4322332214,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0434,320467,794876.543157768,1435851.0696627863,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0435,320468,794876.9040191618,1435856.9412091274,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0436,375619,794732.8510149941,1433818.6538346263,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0437,375620,794733.9016837158,1433808.6899480906,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0438,375628,794549.0070333305,1433811.6724672401,New roadside,,,0.0,tertiary,Rejected,No confirmed pedestrian demand,0.0
+C0439,375631,794807.0676925979,1433808.4498288643,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0440,375632,794797.6875049637,1433808.3168077592,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0441,375633,794791.5643321469,1433808.229515014,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0442,375634,794735.1488373473,1433808.8360683331,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0443,375637,794735.2303681422,1433818.524150489,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0444,375638,794772.3836731705,1433816.849113,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0445,375639,794786.3534448924,1433816.2891936996,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0446,375642,794710.5690908363,1433809.5267180915,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0447,375643,794573.8328648971,1433817.4498082942,New roadside,,,0.0,primary,Rejected,No eligible directed path within limits,0.0
+C0448,376031,795130.6395951351,1432724.0563501457,New roadside,,,0.0,tertiary,Desktop plausible,Field check required,481.7738443530177
+C0449,376033,795165.2687715888,1432742.3712586076,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0450,378436,795510.765123073,1436135.79010536,New roadside,,,0.0,secondary,Rejected,No nearby gap demand,0.0
+C0451,378437,795473.9328527048,1436139.1829697893,New roadside,,,0.0,secondary,Rejected,No nearby gap demand,0.0
+C0452,378439,795380.7373300192,1436149.8898085451,New roadside,,,0.0,secondary,Rejected,No nearby gap demand,0.0
+C0453,378441,795257.3276773356,1436159.3887066068,New roadside,,,0.0,secondary,Rejected,No confirmed pedestrian demand,0.0
+C0454,378442,795241.6270865479,1436160.472152958,New roadside,,,0.0,secondary,Rejected,No confirmed pedestrian demand,0.0
+C0455,378443,795139.2788297797,1436169.1667607364,New roadside,,,0.0,secondary,Rejected,No confirmed pedestrian demand,0.0
+C0456,378444,795082.9866422929,1436173.913515468,New roadside,,,0.0,secondary,Rejected,No confirmed pedestrian demand,0.0
+C0457,378445,795017.3635955423,1436179.0701263372,New roadside,,,0.0,secondary,Rejected,No confirmed pedestrian demand,0.0
+C0458,378446,795006.4210182348,1436179.927673243,New roadside,,,0.0,secondary,Rejected,No confirmed pedestrian demand,0.0
+C0459,378447,795000.2109157606,1436180.9131967558,New roadside,,,0.0,secondary,Rejected,No confirmed pedestrian demand,0.0
+C0460,378448,794974.8552009244,1436184.3073221426,New roadside,,,0.0,secondary,Rejected,No nearby gap demand,0.0
+C0461,378449,794969.0590538306,1436185.164413199,New roadside,,,0.0,secondary,Rejected,No nearby gap demand,0.0
+C0462,385398,794564.2127533628,1433672.382707146,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0463,385399,794559.7191095471,1433677.3279972184,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0464,385401,794544.6039622496,1433801.9716704187,New roadside,,,0.0,tertiary,Rejected,No confirmed pedestrian demand,0.0
+C0465,414468,795103.4738981412,1432712.5521687062,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0466,415360,795739.1578593303,1436118.0372490422,New roadside,,,0.0,secondary,Rejected,No nearby gap demand,0.0
+C0467,415362,795596.6691941188,1436129.7331602124,New roadside,,,0.0,secondary,Rejected,No nearby gap demand,0.0
+C0468,415363,795852.9383671316,1436113.5523274848,New roadside,,,0.0,secondary,Rejected,No nearby gap demand,0.0
+C0469,415364,795808.0813128882,1436114.9989686022,New roadside,,,0.0,secondary,Rejected,No nearby gap demand,0.0
+C0470,417339,795831.1984711743,1435536.077829093,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0471,417342,795835.4656851073,1435588.877770165,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0472,417343,795840.0143181613,1435588.9485434215,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0473,417346,795834.6085992228,1435536.0035737278,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0474,418998,795317.0090211043,1433899.0951888587,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0475,418999,795316.2690592522,1433877.8528303949,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0476,419000,795315.5768900422,1433858.2384413655,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0477,419001,795313.3552693138,1433834.4007127546,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0478,419002,795326.0943481859,1434160.1280812032,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0479,419003,795325.8691940035,1434151.711602248,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0480,419004,795324.9344558303,1434127.3561652058,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0481,419005,795321.0224343011,1434024.7734225153,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0482,428297,794883.3508917582,1432637.428890711,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0483,428298,794832.9680553118,1432610.687859572,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0484,428299,794811.5434525387,1432598.4479353153,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0485,428301,795237.3582349203,1432797.6308898393,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0486,428302,795213.610043934,1432777.2396312114,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0487,428303,795092.500559265,1432705.9698486726,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0488,428304,795042.4599947289,1432684.8450673427,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0489,428306,794991.8294273147,1432680.38721465,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0490,428307,794948.1113319906,1432670.2349346578,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0491,431430,794584.5946920658,1433656.9891529162,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0492,460398,796362.9187409846,1434055.7067599273,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0493,462971,795746.3710424763,1436117.6825949445,New roadside,,,0.0,secondary,Rejected,No nearby gap demand,0.0
+C0494,464549,795852.9534077726,1435561.8406285795,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0495,464554,795854.1023303748,1435968.1775568966,New roadside,,,0.0,tertiary,Rejected,No nearby gap demand,0.0
+C0496,464555,795856.034554617,1436010.855619382,New roadside,,,0.0,tertiary,Rejected,No nearby gap demand,0.0
+C0497,473567,794791.7517867264,1432580.711984312,New roadside,,,0.0,primary,Rejected,Spacing,0.0
+C0498,473758,794545.9109653269,1433806.701847979,New roadside,,,0.0,tertiary,Rejected,No confirmed pedestrian demand,0.0
+C0499,482515,794956.6177404209,1436186.0613513233,New roadside,,,0.0,secondary,Rejected,No nearby gap demand,0.0
+C0500,482516,794903.2292543116,1436190.3744344926,New roadside,,,0.0,secondary,Rejected,No nearby gap demand,0.0
+C0501,512738,795245.1118488444,1435681.3493709287,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0502,512739,795244.4836551656,1435630.3267545705,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0503,512740,795244.4737958247,1435625.145345804,New roadside,,,0.0,tertiary,Rejected,Spacing,0.0
+C0504,520272,794573.8328648971,1433817.4498082942,New roadside,,,0.0,primary,Rejected,No eligible directed path within limits,0.0
+C0505,520739,794574.3765688909,1433826.5670953488,New roadside,,,0.0,primary,Rejected,No eligible directed path within limits,0.0

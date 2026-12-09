@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "valid_layers": 58,
+  "demand": 446,
+  "covered_cells": 37,
+  "matrix_links": 323,
+  "paths": 555,
+  "candidates": 36,
+  "audit": 505,
+  "new_population": 2381.338276663715,
+  "budgets_verified": [
+    0,
+    1,
+    2,
+    3
+  ]
+}

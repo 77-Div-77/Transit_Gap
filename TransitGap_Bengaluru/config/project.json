@@ -39,5 +39,13 @@
     "long_transfer_m": 200,
     "cluster_min_population": 1000,
     "population_tolerance": 0.001
+  },
+  "stage5": {
+    "radius": 5000,
+    "offset": 35,
+    "spacing": 200,
+    "length": 7500,
+    "ratio": 1.8,
+    "near": 400
   }
 }

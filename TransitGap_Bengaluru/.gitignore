@@ -24,3 +24,4 @@ __pycache__/
 /results/Stage4_Atlas*.pdf
 /results/tables/stage4_*.csv
 /results/tables/underserved_demand.csv
+/maps/stage5/*.png
