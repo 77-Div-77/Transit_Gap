@@ -1,0 +1,210 @@
+{
+  "qgis": "3.40.6-Bratislava",
+  "layouts": [
+    "01_Priority_Ranking_Map",
+    "02_Bus_Accessibility_Map",
+    "03_Uncovered_Population_Map"
+  ],
+  "layers": 78,
+  "invalid": [
+    "ind_pop_2025_CN_100m_R2025A_v1",
+    "planet_77.126,12.636_78.149,13.340 — lines",
+    "planet_77.126,12.636_78.149,13.340 — multilinestrings",
+    "routes",
+    "stops",
+    "wards"
+  ],
+  "repairs": [
+    "GBA25-01-024",
+    "GBA25-05-020",
+    "GBA25-04-007",
+    "GBA25-03-002",
+    "GBA25-04-043",
+    "GBA25-04-042",
+    "GBA25-01-063",
+    "GBA25-02-005",
+    "GBA25-01-017",
+    "GBA25-05-079",
+    "GBA25-01-062",
+    "GBA25-04-070",
+    "GBA25-04-032",
+    "GBA25-01-027",
+    "GBA25-04-031",
+    "GBA25-04-061",
+    "GBA25-02-030",
+    "GBA25-04-024",
+    "GBA25-04-020",
+    "GBA25-05-093",
+    "GBA25-05-054",
+    "GBA25-03-013",
+    "GBA25-01-046",
+    "GBA25-01-042",
+    "GBA25-05-056",
+    "GBA25-01-021",
+    "GBA25-05-096",
+    "GBA25-05-104",
+    "GBA25-05-008"
+  ],
+  "counts": {
+    "West": 112,
+    "North": 72,
+    "East": 50,
+    "Central": 63,
+    "South": 72
+  },
+  "wards": 369,
+  "corporations": 5,
+  "area_km2": 717.2095771547893,
+  "overlap_m2": 0.05486011505126953,
+  "city": 1,
+  "buffer_2km": 1,
+  "legacy_symmetric_difference_km2": 0.04044266278819623,
+  "metro_tables": {
+    "agency": [
+      1,
+      [
+        "agency_id",
+        "agency_name",
+        "agency_url",
+        "agency_timezone",
+        "agency_lang",
+        "agency_phone",
+        "agency_fare_url"
+      ]
+    ],
+    "feed_info": [
+      1,
+      [
+        "feed_publisher_name",
+        "feed_publisher_url",
+        "feed_lang",
+        "feed_start_date",
+        "feed_end_date",
+        "feed_version",
+        "feed_contact_url"
+      ]
+    ],
+    "stops": [
+      505,
+      [
+        "stop_name",
+        "parent_station",
+        "stop_code",
+        "zone_id",
+        "stop_id",
+        "stop_lat",
+        "stop_lon",
+        "location_type",
+        "wheelchair_boarding",
+        "level_id",
+        "platform_code"
+      ]
+    ],
+    "shapes": [
+      4641,
+      [
+        "shape_id",
+        "shape_pt_lat",
+        "shape_pt_lon",
+        "shape_pt_sequence",
+        "shape_dist_traveled"
+      ]
+    ],
+    "routes": [
+      4,
+      [
+        "route_long_name",
+        "route_short_name",
+        "agency_id",
+        "route_desc",
+        "route_type",
+        "route_id",
+        "route_color",
+        "route_text_color"
+      ]
+    ],
+    "trips": [
+      4168,
+      [
+        "route_id",
+        "service_id",
+        "trip_headsign",
+        "direction_id",
+        "shape_id",
+        "trip_id",
+        "wheelchair_accessible"
+      ]
+    ],
+    "stop_times": [
+      94510,
+      [
+        "trip_id",
+        "arrival_time",
+        "departure_time",
+        "stop_id",
+        "stop_sequence",
+        "stop_headsign",
+        "shape_dist_traveled",
+        "timepoint"
+      ]
+    ],
+    "calendar": [
+      4,
+      [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday",
+        "start_date",
+        "end_date",
+        "service_id"
+      ]
+    ],
+    "calendar_dates": [
+      50,
+      [
+        "service_id",
+        "date",
+        "exception_type"
+      ]
+    ]
+  },
+  "metro_feed": [
+    {
+      "feed_publisher_name": "Bengaluru Metro Rail Corporation Limited (BMRCL)",
+      "feed_publisher_url": "https://www.bmrc.co.in",
+      "feed_lang": "en",
+      "feed_start_date": "20261205",
+      "feed_end_date": "20271205",
+      "feed_version": "20261205",
+      "feed_contact_url": "https://www.bmrc.co.in/"
+    }
+  ],
+  "stations": 88,
+  "entrances": 235,
+  "interchanges": [
+    "Jayadeva Hospital",
+    "Rashtreeya Vidyalaya Road",
+    "Nadaprabhu Kempegowda Station, Majestic"
+  ],
+  "proxy": [
+    "S.G. Palya (Suddagunte Palya)",
+    "N.S. Palya - J.P. Nagar 4th Phase",
+    "Bilekahalli-I.I.M.B",
+    "Hulimavu",
+    "Kalena Agrahara",
+    "Manjunathanagara",
+    "Chikkabidarakallu"
+  ],
+  "per_line": {
+    "PINK": 6,
+    "YELLOW": 16,
+    "GREEN": 32,
+    "PURPLE": 37
+  },
+  "bus_inside": 4649,
+  "bus_stops": 5342
+}

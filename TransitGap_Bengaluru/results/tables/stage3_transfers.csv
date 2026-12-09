@@ -1,0 +1,1604 @@
+station_id,station_name,gate_id,stop_id,stop_name,euclidean_m,walk_m,status
+SGRC,S.G. Palya (Suddagunte Palya),,2h91tMdf,Ananda Ashrama (BGT Rd),379.1951,,station_point_proxy
+SGRC,S.G. Palya (Suddagunte Palya),,A97OExbs,Tavarekere Metro Station Arrival,69.7876,,station_point_proxy
+SGRC,S.G. Palya (Suddagunte Palya),,CPIv759B,Tavarekere Metro Station(Bannerughatta Road),40.3849,,station_point_proxy
+SGRC,S.G. Palya (Suddagunte Palya),,GwXRY3fT,Sagar Hospital,182.1143,,station_point_proxy
+SGRC,S.G. Palya (Suddagunte Palya),,IFU8tFyD,Ananda Ashrama (BGT Rd),261.6432,,station_point_proxy
+SGRC,S.G. Palya (Suddagunte Palya),,Tq9wFs7E,Tavarekere Metro Station(Bannerughatta Road),36.3241,,station_point_proxy
+SGRC,S.G. Palya (Suddagunte Palya),,WbtxW6T0,Sagar Hospital,212.7767,,station_point_proxy
+JDHP,Jayadeva Hospital,JDHP_E,0t0L7pGe,East End Jayanagara,123.6203,194.5633,connected
+JDHP,Jayadeva Hospital,JDHP_E,4OGlNtEA,Gurappanapalya (Jayadeva Hospital),376.8516,1021.3043,over_limit
+JDHP,Jayadeva Hospital,JDHP_E,6CDPqS4S,Jayadeva Metro Station Arrival,61.2487,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E,FwSeLdk8,Jayadeva Metro Station,88.5173,714.5808,over_limit
+JDHP,Jayadeva Hospital,JDHP_E,QJPqi1xl,East End Jayanagara,185.2449,466.3472,over_limit
+JDHP,Jayadeva Hospital,JDHP_E,auCqN5zm,Jayadeva Metro Station,20.7599,121.3346,connected
+JDHP,Jayadeva Hospital,JDHP_E,lQniqOIu,CS-East End Jayanagara,316.8276,373.1246,connected
+JDHP,Jayadeva Hospital,JDHP_E,mAOVwUaW,Jayadeva Metro Station,48.7652,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E,mPMLUMbn,MICO Layout Checkpost Gopalan Mall,266.3173,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E,pboClhzL,MICO Layout Checkpost Gopalan mall,329.463,457.0721,over_limit
+JDHP,Jayadeva Hospital,JDHP_E,qCNubm2N,Gurappanapalya (Jayadeva Hospital),288.2282,916.9368,over_limit
+JDHP,Jayadeva Hospital,JDHP_E,vyx0Kq0v,East End Jayanagara,315.9647,379.7108,connected
+JDHP,Jayadeva Hospital,JDHP_E_10,0t0L7pGe,East End Jayanagara,203.8917,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_10,4OGlNtEA,Gurappanapalya (Jayadeva Hospital),367.1093,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_10,6CDPqS4S,Jayadeva Metro Station Arrival,84.5063,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_10,FwSeLdk8,Jayadeva Metro Station,103.4412,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_10,HiKKdO94,MICO Layout,396.6407,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_10,QJPqi1xl,East End Jayanagara,263.7797,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_10,auCqN5zm,Jayadeva Metro Station,68.684,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_10,lQniqOIu,CS-East End Jayanagara,395.914,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_10,mAOVwUaW,Jayadeva Metro Station,37.056,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_10,mPMLUMbn,MICO Layout Checkpost Gopalan Mall,273.955,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_10,pboClhzL,MICO Layout Checkpost Gopalan mall,342.3314,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_10,qCNubm2N,Gurappanapalya (Jayadeva Hospital),283.9213,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_10,vyx0Kq0v,East End Jayanagara,394.6722,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_11,0t0L7pGe,East End Jayanagara,176.5308,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_11,4OGlNtEA,Gurappanapalya (Jayadeva Hospital),372.3906,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_11,6CDPqS4S,Jayadeva Metro Station Arrival,70.274,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_11,FwSeLdk8,Jayadeva Metro Station,94.3108,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_11,QJPqi1xl,East End Jayanagara,237.2942,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_11,auCqN5zm,Jayadeva Metro Station,43.2228,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_11,lQniqOIu,CS-East End Jayanagara,369.2525,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_11,mAOVwUaW,Jayadeva Metro Station,18.6647,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_11,mPMLUMbn,MICO Layout Checkpost Gopalan Mall,264.6878,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_11,pboClhzL,MICO Layout Checkpost Gopalan mall,331.8676,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_11,qCNubm2N,Gurappanapalya (Jayadeva Hospital),286.7016,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_11,vyx0Kq0v,East End Jayanagara,368.1947,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_12,0t0L7pGe,East End Jayanagara,185.1817,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_12,6CDPqS4S,Jayadeva Metro Station Arrival,100.0102,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_12,FwSeLdk8,Jayadeva Metro Station,125.3861,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_12,QJPqi1xl,East End Jayanagara,248.1597,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_12,auCqN5zm,Jayadeva Metro Station,64.6826,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_12,lQniqOIu,CS-East End Jayanagara,378.6805,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_12,mAOVwUaW,Jayadeva Metro Station,50.2255,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_12,mPMLUMbn,MICO Layout Checkpost Gopalan Mall,233.0413,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_12,pboClhzL,MICO Layout Checkpost Gopalan mall,300.5906,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_12,qCNubm2N,Gurappanapalya (Jayadeva Hospital),318.8417,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_12,vyx0Kq0v,East End Jayanagara,378.1926,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_2,0t0L7pGe,East End Jayanagara,128.705,230.8305,connected
+JDHP,Jayadeva Hospital,JDHP_E_2,6CDPqS4S,Jayadeva Metro Station Arrival,84.51,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_2,FwSeLdk8,Jayadeva Metro Station,111.9958,750.848,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_2,QJPqi1xl,East End Jayanagara,192.1351,502.6144,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_2,auCqN5zm,Jayadeva Metro Station,42.0314,157.6018,connected
+JDHP,Jayadeva Hospital,JDHP_E_2,lQniqOIu,CS-East End Jayanagara,321.9705,409.3918,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_2,mAOVwUaW,Jayadeva Metro Station,61.3711,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_2,mPMLUMbn,MICO Layout Checkpost Gopalan Mall,242.7555,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_2,pboClhzL,MICO Layout Checkpost Gopalan mall,305.6838,316.382,connected
+JDHP,Jayadeva Hospital,JDHP_E_2,qCNubm2N,Gurappanapalya (Jayadeva Hospital),311.8771,953.204,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_2,vyx0Kq0v,East End Jayanagara,321.6133,415.9779,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_3,0t0L7pGe,East End Jayanagara,90.5589,162.6219,connected
+JDHP,Jayadeva Hospital,JDHP_E_3,4OGlNtEA,Gurappanapalya (Jayadeva Hospital),377.0622,989.3629,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_3,6CDPqS4S,Jayadeva Metro Station Arrival,71.4549,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_3,FwSeLdk8,Jayadeva Metro Station,94.4317,682.6394,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_3,QJPqi1xl,East End Jayanagara,152.1254,434.4058,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_3,auCqN5zm,Jayadeva Metro Station,46.6809,89.3932,connected
+JDHP,Jayadeva Hospital,JDHP_E_3,lQniqOIu,CS-East End Jayanagara,283.6686,341.1832,connected
+JDHP,Jayadeva Hospital,JDHP_E_3,mAOVwUaW,Jayadeva Metro Station,78.9605,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_3,mPMLUMbn,MICO Layout Checkpost Gopalan Mall,278.6229,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_3,pboClhzL,MICO Layout Checkpost Gopalan mall,338.4905,425.1306,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_3,qCNubm2N,Gurappanapalya (Jayadeva Hospital),287.7831,884.9954,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_3,vyx0Kq0v,East End Jayanagara,282.8091,347.7694,connected
+JDHP,Jayadeva Hospital,JDHP_E_4,0t0L7pGe,East End Jayanagara,101.9384,588.0442,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_4,4OGlNtEA,Gurappanapalya (Jayadeva Hospital),338.484,428.5127,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_4,6CDPqS4S,Jayadeva Metro Station Arrival,42.9822,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_4,FwSeLdk8,Jayadeva Metro Station,59.5584,91.1835,connected
+JDHP,Jayadeva Hospital,JDHP_E_4,QJPqi1xl,East End Jayanagara,155.2809,265.8126,connected
+JDHP,Jayadeva Hospital,JDHP_E_4,auCqN5zm,Jayadeva Metro Station,47.1431,714.8802,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_4,lQniqOIu,CS-East End Jayanagara,286.9592,420.8984,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_4,mAOVwUaW,Jayadeva Metro Station,75.4924,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_4,mPMLUMbn,MICO Layout Checkpost Gopalan Mall,313.898,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_4,pboClhzL,MICO Layout Checkpost Gopalan mall,375.1914,1067.3804,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_4,qCNubm2N,Gurappanapalya (Jayadeva Hospital),249.1961,324.1452,connected
+JDHP,Jayadeva Hospital,JDHP_E_4,vyx0Kq0v,East End Jayanagara,285.1716,427.4846,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_5,0t0L7pGe,East End Jayanagara,136.0339,547.3878,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_5,4OGlNtEA,Gurappanapalya (Jayadeva Hospital),322.1947,387.8563,connected
+JDHP,Jayadeva Hospital,JDHP_E_5,6CDPqS4S,Jayadeva Metro Station Arrival,9.2109,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_5,FwSeLdk8,Jayadeva Metro Station,34.0045,50.5271,connected
+JDHP,Jayadeva Hospital,JDHP_E_5,QJPqi1xl,East End Jayanagara,188.1962,225.1563,connected
+JDHP,Jayadeva Hospital,JDHP_E_5,auCqN5zm,Jayadeva Metro Station,38.3544,674.2239,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_5,lQniqOIu,CS-East End Jayanagara,319.251,380.2421,connected
+JDHP,Jayadeva Hospital,JDHP_E_5,mAOVwUaW,Jayadeva Metro Station,52.9442,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_5,mPMLUMbn,MICO Layout Checkpost Gopalan Mall,319.2758,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_5,pboClhzL,MICO Layout Checkpost Gopalan mall,383.3733,1026.7241,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_5,qCNubm2N,Gurappanapalya (Jayadeva Hospital),233.5846,283.4889,connected
+JDHP,Jayadeva Hospital,JDHP_E_5,vyx0Kq0v,East End Jayanagara,317.2115,386.8282,connected
+JDHP,Jayadeva Hospital,JDHP_E_6,0t0L7pGe,East End Jayanagara,144.6293,570.8581,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_6,4OGlNtEA,Gurappanapalya (Jayadeva Hospital),298.8017,411.3266,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_6,6CDPqS4S,Jayadeva Metro Station Arrival,19.9876,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_6,FwSeLdk8,Jayadeva Metro Station,12.644,21.6779,connected
+JDHP,Jayadeva Hospital,JDHP_E_6,QJPqi1xl,East End Jayanagara,191.0997,248.6266,connected
+JDHP,Jayadeva Hospital,JDHP_E_6,auCqN5zm,Jayadeva Metro Station,61.8954,697.6941,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_6,lQniqOIu,CS-East End Jayanagara,319.9073,403.7123,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_6,mAOVwUaW,Jayadeva Metro Station,71.4886,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_6,mPMLUMbn,MICO Layout Checkpost Gopalan Mall,342.8781,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_6,qCNubm2N,Gurappanapalya (Jayadeva Hospital),210.0605,306.9591,connected
+JDHP,Jayadeva Hospital,JDHP_E_6,vyx0Kq0v,East End Jayanagara,317.3766,410.2985,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_7,0t0L7pGe,East End Jayanagara,181.8531,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_7,4OGlNtEA,Gurappanapalya (Jayadeva Hospital),320.6838,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_7,6CDPqS4S,Jayadeva Metro Station Arrival,40.8549,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_7,FwSeLdk8,Jayadeva Metro Station,52.5297,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_7,QJPqi1xl,East End Jayanagara,235.8066,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_7,auCqN5zm,Jayadeva Metro Station,55.423,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_7,lQniqOIu,CS-East End Jayanagara,367.0509,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_7,mAOVwUaW,Jayadeva Metro Station,35.9992,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_7,mPMLUMbn,MICO Layout Checkpost Gopalan Mall,316.4156,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_7,pboClhzL,MICO Layout Checkpost Gopalan mall,383.4666,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_7,qCNubm2N,Gurappanapalya (Jayadeva Hospital),235.3444,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_7,vyx0Kq0v,East End Jayanagara,365.0345,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_8,0t0L7pGe,East End Jayanagara,191.5069,661.0636,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_8,4OGlNtEA,Gurappanapalya (Jayadeva Hospital),333.9205,501.5321,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_8,6CDPqS4S,Jayadeva Metro Station Arrival,55.9992,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_8,FwSeLdk8,Jayadeva Metro Station,70.1652,164.2029,connected
+JDHP,Jayadeva Hospital,JDHP_E_8,QJPqi1xl,East End Jayanagara,247.6021,338.8321,connected
+JDHP,Jayadeva Hospital,JDHP_E_8,auCqN5zm,Jayadeva Metro Station,58.8437,787.8997,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_8,lQniqOIu,CS-East End Jayanagara,379.3983,493.9179,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_8,mAOVwUaW,Jayadeva Metro Station,30.6195,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_8,mPMLUMbn,MICO Layout Checkpost Gopalan Mall,304.3826,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_8,pboClhzL,MICO Layout Checkpost Gopalan mall,372.0419,1140.3999,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_8,qCNubm2N,Gurappanapalya (Jayadeva Hospital),249.6816,397.1647,connected
+JDHP,Jayadeva Hospital,JDHP_E_8,vyx0Kq0v,East End Jayanagara,377.6089,500.504,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_9,0t0L7pGe,East End Jayanagara,184.2018,585.2436,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_9,4OGlNtEA,Gurappanapalya (Jayadeva Hospital),306.5208,378.7082,connected
+JDHP,Jayadeva Hospital,JDHP_E_9,6CDPqS4S,Jayadeva Metro Station Arrival,39.6692,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_9,FwSeLdk8,Jayadeva Metro Station,43.3824,118.9886,connected
+JDHP,Jayadeva Hospital,JDHP_E_9,QJPqi1xl,East End Jayanagara,235.7017,265.0212,connected
+JDHP,Jayadeva Hospital,JDHP_E_9,auCqN5zm,Jayadeva Metro Station,64.7679,712.0796,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_9,lQniqOIu,CS-East End Jayanagara,366.0379,418.0978,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_9,mAOVwUaW,Jayadeva Metro Station,49.5831,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_9,mPMLUMbn,MICO Layout Checkpost Gopalan Mall,330.4962,,no_path_within_search
+JDHP,Jayadeva Hospital,JDHP_E_9,pboClhzL,MICO Layout Checkpost Gopalan mall,397.4377,1064.5798,over_limit
+JDHP,Jayadeva Hospital,JDHP_E_9,qCNubm2N,Gurappanapalya (Jayadeva Hospital),221.1358,304.223,connected
+JDHP,Jayadeva Hospital,JDHP_E_9,vyx0Kq0v,East End Jayanagara,363.7638,424.684,over_limit
+NSPL,N.S. Palya - J.P. Nagar 4th Phase,,8ZMYDkcl,JP Nagara 3rd Phase (GD Mara),291.6178,,station_point_proxy
+NSPL,N.S. Palya - J.P. Nagar 4th Phase,,FvLQYqzD,Nayanappa Shetty Palya,394.6359,,station_point_proxy
+NSPL,N.S. Palya - J.P. Nagar 4th Phase,,HpE789kG,JP Nagara 4th Phase Metro Station Arrival,91.108,,station_point_proxy
+NSPL,N.S. Palya - J.P. Nagar 4th Phase,,NnUw3yBT,JP Nagara 4th Phase Metro Station(Departure),40.5472,,station_point_proxy
+NSPL,N.S. Palya - J.P. Nagar 4th Phase,,Pk1Gbgqq,JP Nagara 3rd Phase (GD Mara),244.6164,,station_point_proxy
+NSPL,N.S. Palya - J.P. Nagar 4th Phase,,RJX8CNm1,JP Nagara 3rd Phase (GD Mara),345.2088,,station_point_proxy
+NSPL,N.S. Palya - J.P. Nagar 4th Phase,,bNLvilGN,JP Nagara 3rd Phase (GD Mara),203.6665,,station_point_proxy
+NSPL,N.S. Palya - J.P. Nagar 4th Phase,,nI61pwUY,JP Nagara 3rd Phase (GD Mara),354.5958,,station_point_proxy
+NSPL,N.S. Palya - J.P. Nagar 4th Phase,,pboClhzL,MICO Layout Checkpost Gopalan mall,363.103,,station_point_proxy
+IIMB,Bilekahalli-I.I.M.B,,8uh2ljNi,HSBC,388.3032,,station_point_proxy
+IIMB,Bilekahalli-I.I.M.B,,Dm2Jopbb,Apollo Hospital (Bannerughatta Road),78.0239,,station_point_proxy
+IIMB,Bilekahalli-I.I.M.B,,hh0EQ1gZ,HSBC,370.5981,,station_point_proxy
+IIMB,Bilekahalli-I.I.M.B,,hs6k3398,Apollo Hospital (Bannerughatta Road),38.6257,,station_point_proxy
+IIMB,Bilekahalli-I.I.M.B,,sL63mquM,HSBC,366.9556,,station_point_proxy
+HIMU,Hulimavu,,7SeEuArv,Hulimavu Gate,98.3259,,station_point_proxy
+HIMU,Hulimavu,,Bvmd5RaU,Hulimavu Gate 80 Feet Road,343.0362,,station_point_proxy
+HIMU,Hulimavu,,HKzLP1j9,Hulimavu Gate 80 Feet Road,327.1626,,station_point_proxy
+HIMU,Hulimavu,,YMyvZ09J,Hulimavu Gate,34.073,,station_point_proxy
+GTGR,Kalena Agrahara,,36QCvN7m,CS-Meenakshi Temple,313.2274,,station_point_proxy
+GTGR,Kalena Agrahara,,Bf5c6xyE,Meenakshi Temple,311.4365,,station_point_proxy
+GTGR,Kalena Agrahara,,CKjliRzI,Loyola School Bannerughatta Road,140.0265,,station_point_proxy
+GTGR,Kalena Agrahara,,Ry3dJwr5,Meenakshi Temple,323.1464,,station_point_proxy
+GTGR,Kalena Agrahara,,dcYjogIN,Loyola School Bannerughatta Road,103.4737,,station_point_proxy
+GTGR,Kalena Agrahara,,tlIpPsce,Loyola School Bannerughatta Road,107.1108,,station_point_proxy
+APTS,Silk Institute,APTS_A,2vmK3E8J,Silk Institute Metro Station,26.1201,42.3617,connected
+APTS,Silk Institute,APTS_A,4vK6Su8H,Jyothi Farm,233.7718,,no_path_within_search
+APTS,Silk Institute,APTS_A,Btl8txDn,Jyothi Farm,252.1351,,no_path_within_search
+APTS,Silk Institute,APTS_A,Dr8PoHbk,Silk Institute Metro Station,37.5873,,no_path_within_search
+APTS,Silk Institute,APTS_A,HcGNozgL,Jyothi Farm,233.7649,,no_path_within_search
+APTS,Silk Institute,APTS_A,pbwF8HHq,Jyothi Farm,237.2036,,no_path_within_search
+APTS,Silk Institute,APTS_B,2vmK3E8J,Silk Institute Metro Station,27.4415,,no_path_within_search
+APTS,Silk Institute,APTS_B,4vK6Su8H,Jyothi Farm,194.418,1405.0902,over_limit
+APTS,Silk Institute,APTS_B,Btl8txDn,Jyothi Farm,214.8973,1431.5108,over_limit
+APTS,Silk Institute,APTS_B,Dr8PoHbk,Silk Institute Metro Station,33.8201,45.4939,connected
+APTS,Silk Institute,APTS_B,HcGNozgL,Jyothi Farm,199.4667,1432.3574,over_limit
+APTS,Silk Institute,APTS_B,hSy1iztf,NICE Road Kanakapura Road Junction,397.8369,1615.0104,over_limit
+APTS,Silk Institute,APTS_B,pbwF8HHq,Jyothi Farm,198.2718,1406.6102,over_limit
+TGTP,Thalaghattapura,TGTP_A,CT38H0Wk,Manjunatha Kalyana Mantapa,383.623,,no_path_within_search
+TGTP,Thalaghattapura,TGTP_A,FYjpPVgm,Thalaghattapura Metro Station,26.054,,no_path_within_search
+TGTP,Thalaghattapura,TGTP_A,H5jjpBBy,Manjunatha Kalyana Mantapa,366.7486,,no_path_within_search
+TGTP,Thalaghattapura,TGTP_A,b0X0EXAh,Thalagattapura,263.6916,,no_path_within_search
+TGTP,Thalaghattapura,TGTP_A,djZndlLq,Thalagattapura,249.1577,,no_path_within_search
+TGTP,Thalaghattapura,TGTP_A,qXJeCiSS,Thalagattapura Metro Station,2.4658,9.3354,connected
+TGTP,Thalaghattapura,TGTP_B,CT38H0Wk,Manjunatha Kalyana Mantapa,356.7674,,no_path_within_search
+TGTP,Thalaghattapura,TGTP_B,FYjpPVgm,Thalaghattapura Metro Station,15.4839,20.4918,connected
+TGTP,Thalaghattapura,TGTP_B,H5jjpBBy,Manjunatha Kalyana Mantapa,340.0665,,no_path_within_search
+TGTP,Thalaghattapura,TGTP_B,b0X0EXAh,Thalagattapura,261.1513,,no_path_within_search
+TGTP,Thalaghattapura,TGTP_B,djZndlLq,Thalagattapura,249.4169,,no_path_within_search
+TGTP,Thalaghattapura,TGTP_B,qXJeCiSS,Thalagattapura Metro Station,43.6752,,no_path_within_search
+VJRH,Vajarahalli,VJRH_A,9FL5hEDQ,Vajarahalli Metro Station,27.0063,40.1793,connected
+VJRH,Vajarahalli,VJRH_A,HFJvqjFm,Raghuvanahalli Cross,381.7658,,no_path_within_search
+VJRH,Vajarahalli,VJRH_A,IJSnDEcg,Raghuvanahalli Cross,383.4954,,no_path_within_search
+VJRH,Vajarahalli,VJRH_A,MAtQUBDX,Bayyanapalya,243.1743,781.4825,over_limit
+VJRH,Vajarahalli,VJRH_A,sbjs2nsu,Bayyanapalya,258.3334,789.4542,over_limit
+VJRH,Vajarahalli,VJRH_A,tKACbfQa,Vajarahalli Metro Station,40.086,,no_path_within_search
+VJRH,Vajarahalli,VJRH_B,9FL5hEDQ,Vajarahalli Metro Station,44.6674,,no_path_within_search
+VJRH,Vajarahalli,VJRH_B,HFJvqjFm,Raghuvanahalli Cross,380.519,,no_path_within_search
+VJRH,Vajarahalli,VJRH_B,IJSnDEcg,Raghuvanahalli Cross,384.5315,,no_path_within_search
+VJRH,Vajarahalli,VJRH_B,MAtQUBDX,Bayyanapalya,240.0512,,no_path_within_search
+VJRH,Vajarahalli,VJRH_B,sbjs2nsu,Bayyanapalya,252.5877,,no_path_within_search
+VJRH,Vajarahalli,VJRH_B,tKACbfQa,Vajarahalli Metro Station,31.6758,46.6241,connected
+KLPK,Doddakallasandra,KLPK_A,8TVaaL4d,Gubbalala Gate,143.5693,,no_path_within_search
+KLPK,Doddakallasandra,KLPK_A,CyiQygzC,Doddakallasandra Metro Station,39.2342,,no_path_within_search
+KLPK,Doddakallasandra,KLPK_A,Seu41Odd,Doddakallasandra Metro Station,38.7513,53.2684,connected
+KLPK,Doddakallasandra,KLPK_A,qMRPX5ig,Gubbalala Gate,162.7244,,no_path_within_search
+KLPK,Doddakallasandra,KLPK_B,3rJoxAbs,City Engineering College Vasantha Vallabha Nagara,386.0438,567.3371,over_limit
+KLPK,Doddakallasandra,KLPK_B,8TVaaL4d,Gubbalala Gate,141.6887,1881.3433,over_limit
+KLPK,Doddakallasandra,KLPK_B,CyiQygzC,Doddakallasandra Metro Station,20.6314,37.9529,connected
+KLPK,Doddakallasandra,KLPK_B,Seu41Odd,Doddakallasandra Metro Station,49.413,,no_path_within_search
+KLPK,Doddakallasandra,KLPK_B,YuweRnAQ,City Engineering College Vasantha Vallabha Nagara,384.7537,575.0714,over_limit
+KLPK,Doddakallasandra,KLPK_B,qMRPX5ig,Gubbalala Gate,156.9371,1862.4235,over_limit
+APRC,Konanakunte Cross,APRC_A,24JoIgPf,Konanakunte Cross,159.5145,,no_path_within_search
+APRC,Konanakunte Cross,APRC_A,4E3Xr7CL,Konanakunte Cross,358.3269,,no_path_within_search
+APRC,Konanakunte Cross,APRC_A,55bKH2Gw,Konanakunte Cross Metro Station,35.9602,,no_path_within_search
+APRC,Konanakunte Cross,APRC_A,ITQhkrKz,Konanakunte Cross,108.9685,,no_path_within_search
+APRC,Konanakunte Cross,APRC_A,irx2ZK5A,Cura Hospital,180.8134,,no_path_within_search
+APRC,Konanakunte Cross,APRC_A,jcldF5VQ,Cura Hospital,178.7459,,no_path_within_search
+APRC,Konanakunte Cross,APRC_A,nPR3Zpbg,Konanakunte Cross,194.1356,,no_path_within_search
+APRC,Konanakunte Cross,APRC_A,nYMsa6d0,Konanakunte Cross,259.4641,,no_path_within_search
+APRC,Konanakunte Cross,APRC_A,nnUrMlFx,Konanakunte Cross,90.351,,no_path_within_search
+APRC,Konanakunte Cross,APRC_A,t7DVM2tA,Konanakunte Cross Metro Station,27.8818,106.9507,connected
+APRC,Konanakunte Cross,APRC_B,0ylMqiEe,Ragi Machine,367.1503,507.3181,over_limit
+APRC,Konanakunte Cross,APRC_B,24JoIgPf,Konanakunte Cross,170.028,244.9375,connected
+APRC,Konanakunte Cross,APRC_B,4E3Xr7CL,Konanakunte Cross,364.9734,462.8204,over_limit
+APRC,Konanakunte Cross,APRC_B,55bKH2Gw,Konanakunte Cross Metro Station,23.1844,33.8186,connected
+APRC,Konanakunte Cross,APRC_B,ITQhkrKz,Konanakunte Cross,126.9308,185.4295,connected
+APRC,Konanakunte Cross,APRC_B,irx2ZK5A,Cura Hospital,170.0101,,no_path_within_search
+APRC,Konanakunte Cross,APRC_B,jcldF5VQ,Cura Hospital,173.1946,,no_path_within_search
+APRC,Konanakunte Cross,APRC_B,nPR3Zpbg,Konanakunte Cross,199.9753,303.2394,connected
+APRC,Konanakunte Cross,APRC_B,nYMsa6d0,Konanakunte Cross,268.6894,347.1339,connected
+APRC,Konanakunte Cross,APRC_B,nnUrMlFx,Konanakunte Cross,109.8539,174.046,connected
+APRC,Konanakunte Cross,APRC_B,oekEbGFc,Ragi Machine,375.8338,510.6037,over_limit
+APRC,Konanakunte Cross,APRC_B,t7DVM2tA,Konanakunte Cross Metro Station,51.8703,,no_path_within_search
+PUTH,Yelachenahalli,PUTH_A,57JrpqVr,Yelachenahalli Metro Station,83.6863,,no_path_within_search
+PUTH,Yelachenahalli,PUTH_A,5ADqEI3w,Yelachenahalli Metro Station,65.1737,82.4406,connected
+PUTH,Yelachenahalli,PUTH_A,5eFK6p62,Ganapathipura,353.6914,669.7004,over_limit
+PUTH,Yelachenahalli,PUTH_A,JDkiGM5y,Ganapathipura,363.7515,663.5816,over_limit
+PUTH,Yelachenahalli,PUTH_A,d8ujCsZU,Yelachenahalli,49.4644,,no_path_within_search
+PUTH,Yelachenahalli,PUTH_A,gc7RDKKw,Yelachenahalli,167.4824,699.2251,over_limit
+PUTH,Yelachenahalli,PUTH_B,57JrpqVr,Yelachenahalli Metro Station,55.3853,,no_path_within_search
+PUTH,Yelachenahalli,PUTH_B,5ADqEI3w,Yelachenahalli Metro Station,34.7554,48.9253,connected
+PUTH,Yelachenahalli,PUTH_B,5eFK6p62,Ganapathipura,331.3962,636.1851,over_limit
+PUTH,Yelachenahalli,PUTH_B,JDkiGM5y,Ganapathipura,340.6518,630.0663,over_limit
+PUTH,Yelachenahalli,PUTH_B,d8ujCsZU,Yelachenahalli,66.8793,,no_path_within_search
+PUTH,Yelachenahalli,PUTH_B,gc7RDKKw,Yelachenahalli,207.159,665.7099,over_limit
+PUTH,Yelachenahalli,PUTH_C,57JrpqVr,Yelachenahalli Metro Station,39.9506,,no_path_within_search
+PUTH,Yelachenahalli,PUTH_C,5ADqEI3w,Yelachenahalli Metro Station,35.2429,49.4449,connected
+PUTH,Yelachenahalli,PUTH_C,5eFK6p62,Ganapathipura,319.4595,588.8138,over_limit
+PUTH,Yelachenahalli,PUTH_C,8hGtFiIY,Metro,384.9695,,no_path_within_search
+PUTH,Yelachenahalli,PUTH_C,JDkiGM5y,Ganapathipura,327.2867,582.695,over_limit
+PUTH,Yelachenahalli,PUTH_C,d8ujCsZU,Yelachenahalli,101.4326,,no_path_within_search
+PUTH,Yelachenahalli,PUTH_C,gc7RDKKw,Yelachenahalli,256.3886,618.3386,over_limit
+PUTH,Yelachenahalli,PUTH_D,57JrpqVr,Yelachenahalli Metro Station,85.9702,,unsupported_snap
+PUTH,Yelachenahalli,PUTH_D,5ADqEI3w,Yelachenahalli Metro Station,101.8367,,unsupported_snap
+PUTH,Yelachenahalli,PUTH_D,5eFK6p62,Ganapathipura,353.7056,,unsupported_snap
+PUTH,Yelachenahalli,PUTH_D,8hGtFiIY,Metro,312.1709,,unsupported_snap
+PUTH,Yelachenahalli,PUTH_D,EvJ2XXFy,Metro,370.8531,,unsupported_snap
+PUTH,Yelachenahalli,PUTH_D,JDkiGM5y,Ganapathipura,358.9878,,unsupported_snap
+PUTH,Yelachenahalli,PUTH_D,d8ujCsZU,Yelachenahalli,159.8161,,unsupported_snap
+PUTH,Yelachenahalli,PUTH_D,gc7RDKKw,Yelachenahalli,327.8293,,unsupported_snap
+PUTH,Yelachenahalli,PUTH_E,57JrpqVr,Yelachenahalli Metro Station,14.1858,50.8496,connected
+PUTH,Yelachenahalli,PUTH_E,5ADqEI3w,Yelachenahalli Metro Station,28.393,,no_path_within_search
+PUTH,Yelachenahalli,PUTH_E,5eFK6p62,Ganapathipura,372.9146,,no_path_within_search
+PUTH,Yelachenahalli,PUTH_E,JDkiGM5y,Ganapathipura,380.9352,,no_path_within_search
+PUTH,Yelachenahalli,PUTH_E,d8ujCsZU,Yelachenahalli,66.7599,75.4011,connected
+PUTH,Yelachenahalli,PUTH_E,gc7RDKKw,Yelachenahalli,235.6931,,no_path_within_search
+JPN,Jaya Prakash Nagar,JPN_B,183sYVui,Sarakki Signal,128.0934,170.8758,connected
+JPN,Jaya Prakash Nagar,JPN_B,3dVP9AYt,JP Nagara Metro Station,62.4414,75.8285,connected
+JPN,Jaya Prakash Nagar,JPN_B,8ireVtZj,Sarakki Signal,87.7287,169.9872,connected
+JPN,Jaya Prakash Nagar,JPN_B,Jsq4Y3rk,Sarakki Signal,107.1311,134.4475,connected
+JPN,Jaya Prakash Nagar,JPN_B,UZJGdMnW,CS-JP Nagara Metro Station,35.4188,885.8076,over_limit
+JPN,Jaya Prakash Nagar,JPN_B,m1r4pYaN,Iliyas Nagara Junction,344.5045,991.2875,over_limit
+JPN,Jaya Prakash Nagar,JPN_B,qRTbeBAM,JP Nagara Metro Station,65.3666,826.5845,over_limit
+JPN,Jaya Prakash Nagar,JPN_B,spVYLbRI,Iliyas Nagara Junction,337.1467,1355.5216,over_limit
+JPN,Jaya Prakash Nagar,JPN_B,z6EUP76X,Sarakki,245.8082,636.7784,over_limit
+JPN,Jaya Prakash Nagar,JPN_B,z6mVmtwM,Sarakki,247.867,263.7926,connected
+JPN,Jaya Prakash Nagar,JPN_C,183sYVui,Sarakki Signal,89.6101,129.2094,connected
+JPN,Jaya Prakash Nagar,JPN_C,3dVP9AYt,JP Nagara Metro Station,100.7766,113.7074,connected
+JPN,Jaya Prakash Nagar,JPN_C,8ireVtZj,Sarakki Signal,48.2608,207.8661,connected
+JPN,Jaya Prakash Nagar,JPN_C,Jsq4Y3rk,Sarakki Signal,68.7715,92.7811,connected
+JPN,Jaya Prakash Nagar,JPN_C,UZJGdMnW,CS-JP Nagara Metro Station,50.3238,923.6865,over_limit
+JPN,Jaya Prakash Nagar,JPN_C,m1r4pYaN,Iliyas Nagara Junction,363.0594,1029.1665,over_limit
+JPN,Jaya Prakash Nagar,JPN_C,qRTbeBAM,JP Nagara Metro Station,100.8993,864.4634,over_limit
+JPN,Jaya Prakash Nagar,JPN_C,spVYLbRI,Iliyas Nagara Junction,353.8385,1393.4005,over_limit
+JPN,Jaya Prakash Nagar,JPN_C,z6EUP76X,Sarakki,285.4697,674.6573,over_limit
+JPN,Jaya Prakash Nagar,JPN_C,z6mVmtwM,Sarakki,287.7227,301.6716,connected
+JPN,Jaya Prakash Nagar,JPN_D,183sYVui,Sarakki Signal,84.0203,1619.7711,over_limit
+JPN,Jaya Prakash Nagar,JPN_D,3dVP9AYt,JP Nagara Metro Station,147.925,1387.9853,over_limit
+JPN,Jaya Prakash Nagar,JPN_D,8ireVtZj,Sarakki Signal,36.0082,1533.036,over_limit
+JPN,Jaya Prakash Nagar,JPN_D,Jsq4Y3rk,Sarakki Signal,72.4834,1583.3428,over_limit
+JPN,Jaya Prakash Nagar,JPN_D,UZJGdMnW,CS-JP Nagara Metro Station,84.4592,889.731,over_limit
+JPN,Jaya Prakash Nagar,JPN_D,m1r4pYaN,Iliyas Nagara Junction,353.2677,620.4026,over_limit
+JPN,Jaya Prakash Nagar,JPN_D,qRTbeBAM,JP Nagara Metro Station,141.924,830.5079,over_limit
+JPN,Jaya Prakash Nagar,JPN_D,spVYLbRI,Iliyas Nagara Junction,340.9295,735.5105,over_limit
+JPN,Jaya Prakash Nagar,JPN_D,z6EUP76X,Sarakki,331.4916,845.114,over_limit
+JPN,Jaya Prakash Nagar,JPN_D,z6mVmtwM,Sarakki,335.6257,1198.7291,over_limit
+BSNK,Banashankari,BSNK_A,3GQJEct5,Banashankari Bus Station,224.0142,,no_path_within_search
+BSNK,Banashankari,BSNK_A,7JSuppaE,Banashankari Temple,78.5962,308.5363,connected
+BSNK,Banashankari,BSNK_A,89T2Xs7c,Banashankari Bus Station,29.7688,74.4417,connected
+BSNK,Banashankari,BSNK_A,DnXWMeZG,Depot-20 Banashankari,397.8882,610.7699,over_limit
+BSNK,Banashankari,BSNK_A,L5OBP0f6,Banashankari Bus Station,189.9394,,no_path_within_search
+BSNK,Banashankari,BSNK_A,QCBt2wyR,Banashankari Hunasemara,385.6008,474.4162,over_limit
+BSNK,Banashankari,BSNK_A,YMHyW8pv,Banashankari Hunasemara,386.2424,497.1169,over_limit
+BSNK,Banashankari,BSNK_A,dc6KDcMw,Depot-20 Banashankari,396.698,608.2575,over_limit
+BSNK,Banashankari,BSNK_A,gNOruF98,CS-Banashankari,159.2405,277.1461,connected
+BSNK,Banashankari,BSNK_A,iUAY3Nk7,Sangam Circle,398.5812,517.2967,over_limit
+BSNK,Banashankari,BSNK_A,tdiVhzqg,CS-Depot-20 Gate,398.7451,611.8485,over_limit
+BSNK,Banashankari,BSNK_B,3GQJEct5,Banashankari Bus Station,272.051,,no_path_within_search
+BSNK,Banashankari,BSNK_B,7JSuppaE,Banashankari Temple,40.8628,328.1861,connected
+BSNK,Banashankari,BSNK_B,89T2Xs7c,Banashankari Bus Station,79.1765,94.0915,connected
+BSNK,Banashankari,BSNK_B,L5OBP0f6,Banashankari Bus Station,232.0446,,no_path_within_search
+BSNK,Banashankari,BSNK_B,gNOruF98,CS-Banashankari,221.6077,296.7959,connected
+BSNK,Banashankari,BSNK_D,3GQJEct5,Banashankari Bus Station,168.1488,,no_path_within_search
+BSNK,Banashankari,BSNK_D,5LHqrVAR,Depot-20 Banashankari,375.5114,562.252,over_limit
+BSNK,Banashankari,BSNK_D,7JSuppaE,Banashankari Temple,88.8794,113.0333,connected
+BSNK,Banashankari,BSNK_D,89T2Xs7c,Banashankari Bus Station,35.6115,154.416,connected
+BSNK,Banashankari,BSNK_D,DnXWMeZG,Depot-20 Banashankari,334.2175,531.2951,over_limit
+BSNK,Banashankari,BSNK_D,L5OBP0f6,Banashankari Bus Station,129.0491,,no_path_within_search
+BSNK,Banashankari,BSNK_D,QCBt2wyR,Banashankari Hunasemara,364.4432,394.9415,connected
+BSNK,Banashankari,BSNK_D,YMHyW8pv,Banashankari Hunasemara,366.8615,417.6421,over_limit
+BSNK,Banashankari,BSNK_D,dc6KDcMw,Depot-20 Banashankari,333.1818,528.7827,over_limit
+BSNK,Banashankari,BSNK_D,gNOruF98,CS-Banashankari,135.9239,210.5472,connected
+BSNK,Banashankari,BSNK_D,tdiVhzqg,CS-Depot-20 Gate,335.0472,532.3737,over_limit
+RVR,Rashtreeya Vidyalaya Road,RVR_A,L15h45CO,Jayanagara 38th Cross,356.2328,492.206,over_limit
+RVR,Rashtreeya Vidyalaya Road,RVR_A,UpaWEGgK,Jayanagara 38th Cross,363.799,556.4455,over_limit
+RVR,Rashtreeya Vidyalaya Road,RVR_A,X9Q1hNGv,Jayanagara 8th Block,320.8772,419.5936,over_limit
+RVR,Rashtreeya Vidyalaya Road,RVR_A,ZsSPT8N2,Jayanagara 40th Cross,121.3711,169.726,connected
+RVR,Rashtreeya Vidyalaya Road,RVR_A,aAKqeb5s,Jayanagara 40th Cross,117.7914,174.722,connected
+RVR,Rashtreeya Vidyalaya Road,RVR_A,fjnP7wRO,Jayanagara 8th Block,321.624,430.4393,over_limit
+RVR,Rashtreeya Vidyalaya Road,RVR_A,g9KIWsVN,R V Metro Station,95.8498,422.1903,over_limit
+RVR,Rashtreeya Vidyalaya Road,RVR_A,x6TcXToN,R V Metro Station,92.2091,192.1591,connected
+RVR,Rashtreeya Vidyalaya Road,RVR_B,L15h45CO,Jayanagara 38th Cross,391.1137,648.239,over_limit
+RVR,Rashtreeya Vidyalaya Road,RVR_B,UpaWEGgK,Jayanagara 38th Cross,396.9571,614.9987,over_limit
+RVR,Rashtreeya Vidyalaya Road,RVR_B,X9Q1hNGv,Jayanagara 8th Block,337.3438,353.2892,connected
+RVR,Rashtreeya Vidyalaya Road,RVR_B,ZsSPT8N2,Jayanagara 40th Cross,118.8859,156.678,connected
+RVR,Rashtreeya Vidyalaya Road,RVR_B,aAKqeb5s,Jayanagara 40th Cross,113.6897,148.3275,connected
+RVR,Rashtreeya Vidyalaya Road,RVR_B,fjnP7wRO,Jayanagara 8th Block,336.9014,341.5524,connected
+RVR,Rashtreeya Vidyalaya Road,RVR_B,g9KIWsVN,R V Metro Station,109.0762,125.7792,connected
+RVR,Rashtreeya Vidyalaya Road,RVR_B,x6TcXToN,R V Metro Station,109.6622,303.9926,connected
+RVR,Rashtreeya Vidyalaya Road,RVR_C,D5UFTWZD,National College Jayanagara,343.306,,no_path_within_search
+RVR,Rashtreeya Vidyalaya Road,RVR_C,X9Q1hNGv,Jayanagara 8th Block,184.5934,,no_path_within_search
+RVR,Rashtreeya Vidyalaya Road,RVR_C,ZsSPT8N2,Jayanagara 40th Cross,265.7662,,no_path_within_search
+RVR,Rashtreeya Vidyalaya Road,RVR_C,aAKqeb5s,Jayanagara 40th Cross,261.9391,,no_path_within_search
+RVR,Rashtreeya Vidyalaya Road,RVR_C,fjnP7wRO,Jayanagara 8th Block,183.1475,,no_path_within_search
+RVR,Rashtreeya Vidyalaya Road,RVR_C,g9KIWsVN,R V Metro Station,48.8024,,no_path_within_search
+RVR,Rashtreeya Vidyalaya Road,RVR_C,lWFt3P0e,National College Jayanagara,349.6621,,no_path_within_search
+RVR,Rashtreeya Vidyalaya Road,RVR_C,x6TcXToN,R V Metro Station,55.7347,,no_path_within_search
+JYN,Jayanagar,JYN_A,818BXVu4,Jayanagar 6 block,248.1659,423.7149,over_limit
+JYN,Jayanagar,JYN_A,Ebc9iNZE,Jayanagara Bus Stand,376.3338,473.0836,over_limit
+JYN,Jayanagar,JYN_A,J76DlWNh,Jayanagara Bus Stand,381.2266,538.721,over_limit
+JYN,Jayanagar,JYN_A,PUKJICTR,Jayanagara Metro Station,47.0525,138.3621,connected
+JYN,Jayanagar,JYN_A,TYybnZ3o,Jayanagar 6 block,286.0218,483.0457,over_limit
+JYN,Jayanagar,JYN_A,UZqG5Vht,Jayanagar 6 block,287.94,506.6983,over_limit
+JYN,Jayanagar,JYN_A,cPnnjFsu,Jayanagara Metro Station,59.1973,71.7038,connected
+JYN,Jayanagar,JYN_A,e77d2DR6,Jayanagara Metro Station,70.1656,106.5615,connected
+JYN,Jayanagar,JYN_A,nbgH2735,Jayanagar 6 block,330.9345,523.7695,over_limit
+JYN,Jayanagar,JYN_A,pAuWKf6P,Jayanagara Metro Station,21.0278,138.2318,connected
+JYN,Jayanagar,JYN_A,s4kJ3E1H,Nanda Talkies,323.8004,414.4699,over_limit
+JYN,Jayanagar,JYN_B,818BXVu4,Jayanagar 6 block,267.9059,386.0904,connected
+JYN,Jayanagar,JYN_B,Ebc9iNZE,Jayanagara Bus Stand,379.5753,435.4591,over_limit
+JYN,Jayanagar,JYN_B,J76DlWNh,Jayanagara Bus Stand,376.7349,501.0966,over_limit
+JYN,Jayanagar,JYN_B,PUKJICTR,Jayanagara Metro Station,76.3222,100.7377,connected
+JYN,Jayanagar,JYN_B,TYybnZ3o,Jayanagar 6 block,299.3765,445.4213,over_limit
+JYN,Jayanagar,JYN_B,UZqG5Vht,Jayanagar 6 block,300.7615,469.0738,over_limit
+JYN,Jayanagar,JYN_B,cPnnjFsu,Jayanagara Metro Station,26.5446,34.0793,connected
+JYN,Jayanagar,JYN_B,e77d2DR6,Jayanagara Metro Station,40.4868,68.937,connected
+JYN,Jayanagar,JYN_B,nbgH2735,Jayanagar 6 block,342.9406,486.1451,over_limit
+JYN,Jayanagar,JYN_B,pAuWKf6P,Jayanagara Metro Station,43.8326,100.6073,connected
+JYN,Jayanagar,JYN_B,s4kJ3E1H,Nanda Talkies,355.6008,376.8455,connected
+JYN,Jayanagar,JYN_C,6dbmyBSy,Nanda Talkies,364.5522,374.4025,connected
+JYN,Jayanagar,JYN_C,818BXVu4,Jayanagar 6 block,169.0124,239.9019,connected
+JYN,Jayanagar,JYN_C,PUKJICTR,Jayanagara Metro Station,37.8793,218.6481,connected
+JYN,Jayanagar,JYN_C,TYybnZ3o,Jayanagar 6 block,216.8268,298.6344,connected
+JYN,Jayanagar,JYN_C,Tdc5THQE,Yediyuru,398.4291,482.4895,over_limit
+JYN,Jayanagar,JYN_C,UZqG5Vht,Jayanagar 6 block,219.7129,322.7792,connected
+JYN,Jayanagar,JYN_C,cPnnjFsu,Jayanagara Metro Station,137.0216,327.1062,connected
+JYN,Jayanagar,JYN_C,e77d2DR6,Jayanagara Metro Station,152.3594,361.9638,connected
+JYN,Jayanagar,JYN_C,nbgH2735,Jayanagar 6 block,263.1522,339.8505,connected
+JYN,Jayanagar,JYN_C,pAuWKf6P,Jayanagara Metro Station,68.173,252.3715,connected
+JYN,Jayanagar,JYN_C,s4kJ3E1H,Nanda Talkies,249.232,273.1857,connected
+SECE,South End Circle,SECE_A,3YD5oFNe,South End Circle,103.5813,207.8315,connected
+SECE,South End Circle,SECE_A,CQ2YmwkU,South End Circle,185.3962,202.0996,connected
+SECE,South End Circle,SECE_A,Ghquwy15,Vijaya College,185.3866,211.1128,connected
+SECE,South End Circle,SECE_A,GrFFSG6J,Shanthi Talkies,343.809,450.587,over_limit
+SECE,South End Circle,SECE_A,H0uzT4j2,Madhavan Park,337.1184,460.2156,over_limit
+SECE,South End Circle,SECE_A,LotZAYs0,Vijaya College,311.7913,327.656,connected
+SECE,South End Circle,SECE_A,XEjFHhPQ,South End Circle (VEIT College),209.2933,312.9851,connected
+SECE,South End Circle,SECE_A,YCiMYmud,South End Circle,101.2877,185.4371,connected
+SECE,South End Circle,SECE_A,ewDueoEA,Shanthi Talkies,190.6514,273.1747,connected
+SECE,South End Circle,SECE_A,wSSWy6Fb,South End Circle Metro Station,38.3958,62.8618,connected
+SECE,South End Circle,SECE_B,3YD5oFNe,South End Circle,84.9282,190.966,connected
+SECE,South End Circle,SECE_B,CQ2YmwkU,South End Circle,184.4839,201.9182,connected
+SECE,South End Circle,SECE_B,Ghquwy15,Vijaya College,186.4101,193.9895,connected
+SECE,South End Circle,SECE_B,GrFFSG6J,Shanthi Talkies,310.7815,433.7216,over_limit
+SECE,South End Circle,SECE_B,H0uzT4j2,Madhavan Park,367.8694,460.6209,over_limit
+SECE,South End Circle,SECE_B,LotZAYs0,Vijaya College,315.8685,343.1101,connected
+SECE,South End Circle,SECE_B,XEjFHhPQ,South End Circle (VEIT College),233.7549,313.3904,connected
+SECE,South End Circle,SECE_B,YCiMYmud,South End Circle,91.5688,168.5716,connected
+SECE,South End Circle,SECE_B,ewDueoEA,Shanthi Talkies,166.1701,258.9391,connected
+SECE,South End Circle,SECE_B,wSSWy6Fb,South End Circle Metro Station,55.3846,144.0904,connected
+SECE,South End Circle,SECE_C,3YD5oFNe,South End Circle,114.1226,318.5192,connected
+SECE,South End Circle,SECE_C,CQ2YmwkU,South End Circle,216.8812,329.4713,connected
+SECE,South End Circle,SECE_C,Ghquwy15,Vijaya College,155.0757,173.6832,connected
+SECE,South End Circle,SECE_C,GrFFSG6J,Shanthi Talkies,318.0681,523.5813,over_limit
+SECE,South End Circle,SECE_C,H0uzT4j2,Madhavan Park,385.9338,588.174,over_limit
+SECE,South End Circle,SECE_C,LotZAYs0,Vijaya College,284.9262,322.8037,connected
+SECE,South End Circle,SECE_C,XEjFHhPQ,South End Circle (VEIT College),258.8069,440.9435,over_limit
+SECE,South End Circle,SECE_C,YCiMYmud,South End Circle,123.3884,296.1248,connected
+SECE,South End Circle,SECE_C,ewDueoEA,Shanthi Talkies,189.3831,386.4922,connected
+SECE,South End Circle,SECE_C,wSSWy6Fb,South End Circle Metro Station,44.4604,123.7841,connected
+LBGH,Lalbagh,LBGH_A,BhOAQt03,Lalbagh West Gate (Lalbagh Metro Station),249.0404,342.9493,connected
+LBGH,Lalbagh,LBGH_A,lanP5QZB,Lalbagh West Gate (Lalbagh Metro Station),148.7255,266.2169,connected
+LBGH,Lalbagh,LBGH_A,nlrpAoVB,RV Teachers College,216.0725,630.6244,over_limit
+LBGH,Lalbagh,LBGH_A,oDEBO3F7,Lalbagh West Gate (Lalbagh Metro Station),243.7717,299.4713,connected
+LBGH,Lalbagh,LBGH_A,s2c2wuIH,Lalbagh West Gate (Lalbagh Metro Station),376.3097,415.7721,over_limit
+LBGH,Lalbagh,LBGH_A,s4oSzpv5,Lalbagh West Gate (Lalbagh Metro Station),130.3892,306.3338,connected
+LBGH,Lalbagh,LBGH_A,zDEyBCW7,RV Teachers College,199.5334,629.7884,over_limit
+LBGH,Lalbagh,LBGH_B,BhOAQt03,Lalbagh West Gate (Lalbagh Metro Station),284.5164,368.9202,connected
+LBGH,Lalbagh,LBGH_B,iZOV3QEh,MN Krishna Rao Park,371.6659,490.9488,over_limit
+LBGH,Lalbagh,LBGH_B,lanP5QZB,Lalbagh West Gate (Lalbagh Metro Station),202.3332,232.8924,connected
+LBGH,Lalbagh,LBGH_B,nlrpAoVB,RV Teachers College,166.4276,307.3244,connected
+LBGH,Lalbagh,LBGH_B,oDEBO3F7,Lalbagh West Gate (Lalbagh Metro Station),289.4977,325.4422,connected
+LBGH,Lalbagh,LBGH_B,s4oSzpv5,Lalbagh West Gate (Lalbagh Metro Station),179.6511,195.0478,connected
+LBGH,Lalbagh,LBGH_B,zDEyBCW7,RV Teachers College,145.2069,159.0214,connected
+LBGH,Lalbagh,LBGH_C,BhOAQt03,Lalbagh West Gate (Lalbagh Metro Station),245.2468,314.4734,connected
+LBGH,Lalbagh,LBGH_C,lanP5QZB,Lalbagh West Gate (Lalbagh Metro Station),158.5319,178.4456,connected
+LBGH,Lalbagh,LBGH_C,nlrpAoVB,RV Teachers College,208.1317,346.6859,connected
+LBGH,Lalbagh,LBGH_C,oDEBO3F7,Lalbagh West Gate (Lalbagh Metro Station),247.1161,270.9954,connected
+LBGH,Lalbagh,LBGH_C,s2c2wuIH,Lalbagh West Gate (Lalbagh Metro Station),384.1186,398.6925,connected
+LBGH,Lalbagh,LBGH_C,s4oSzpv5,Lalbagh West Gate (Lalbagh Metro Station),136.1914,140.601,connected
+LBGH,Lalbagh,LBGH_C,zDEyBCW7,RV Teachers College,188.1781,198.3829,connected
+NLC,National College,NLC_A,Aq5SNtpS,National College,335.4402,561.5925,over_limit
+NLC,National College,NLC_A,DZtttNTn,Mahila Seva Samaja,276.9039,293.8799,connected
+NLC,National College,NLC_A,VDJcqkKv,National College,207.1466,299.8884,connected
+NLC,National College,NLC_A,j6uSIKVQ,Mahila Seva Samaja,247.6106,280.8695,connected
+NLC,National College,NLC_A,pE9R6ViS,Sajjan Rao Circle,332.1773,485.9933,over_limit
+NLC,National College,NLC_A,sIErhHEz,National College,188.4308,213.6547,connected
+NLC,National College,NLC_A,ydz9Yx2x,Sajjan Rao Circle,377.4092,598.9786,over_limit
+NLC,National College,NLC_B,Aq5SNtpS,National College,310.8698,520.3868,over_limit
+NLC,National College,NLC_B,DZtttNTn,Mahila Seva Samaja,307.6591,323.9388,connected
+NLC,National College,NLC_B,VDJcqkKv,National College,176.5935,258.6827,connected
+NLC,National College,NLC_B,j6uSIKVQ,Mahila Seva Samaja,278.176,310.9284,connected
+NLC,National College,NLC_B,pE9R6ViS,Sajjan Rao Circle,348.5795,444.7876,over_limit
+NLC,National College,NLC_B,sIErhHEz,National College,157.7078,172.449,connected
+NLC,National College,NLC_B,ydz9Yx2x,Sajjan Rao Circle,389.3944,557.7729,over_limit
+NLC,National College,NLC_C,6wIyhGnB,North Road,394.2459,556.8789,over_limit
+NLC,National College,NLC_C,Aq5SNtpS,National College,279.4141,455.3052,over_limit
+NLC,National College,NLC_C,DZtttNTn,Mahila Seva Samaja,387.7627,419.044,over_limit
+NLC,National College,NLC_C,TWy1J1D0,North Road,376.9869,520.8624,over_limit
+NLC,National College,NLC_C,VDJcqkKv,National College,96.0261,103.9293,connected
+NLC,National College,NLC_C,j6uSIKVQ,Mahila Seva Samaja,356.1045,368.9275,connected
+NLC,National College,NLC_C,sIErhHEz,National College,81.088,194.7514,connected
+KRMT,Krishna Rajendra Market,KRMT_E_2,1PnCIipL,Makkala Koota,284.0341,324.0323,connected
+KRMT,Krishna Rajendra Market,KRMT_E_2,2fBAvg3P,KR Market,331.8484,610.3048,over_limit
+KRMT,Krishna Rajendra Market,KRMT_E_2,2v5k9JPc,KR Market,322.1507,499.506,over_limit
+KRMT,Krishna Rajendra Market,KRMT_E_2,8yWCKEO6,Makkala Koota,396.5981,462.4564,over_limit
+KRMT,Krishna Rajendra Market,KRMT_E_2,fupTsBht,Makkala Koota,304.7962,354.7324,connected
+KRMT,Krishna Rajendra Market,KRMT_E_2,sRKrgQh0,KR Market,104.7586,189.3366,connected
+KRMT,Krishna Rajendra Market,KRMT_E_2,z3QUa7X4,KR Market,210.0043,389.1277,connected
+KRMT,Krishna Rajendra Market,KRMT_E_3,1PnCIipL,Makkala Koota,396.2232,422.0074,over_limit
+KRMT,Krishna Rajendra Market,KRMT_E_3,2fBAvg3P,KR Market,245.8912,708.2798,over_limit
+KRMT,Krishna Rajendra Market,KRMT_E_3,2v5k9JPc,KR Market,329.7168,597.4811,over_limit
+KRMT,Krishna Rajendra Market,KRMT_E_3,CqajNBzz,KR Market,364.9605,551.4513,over_limit
+KRMT,Krishna Rajendra Market,KRMT_E_3,Ei3gQ8uO,KR Market,385.3146,488.1914,over_limit
+KRMT,Krishna Rajendra Market,KRMT_E_3,H7wzEzIa,KR Market,370.495,591.8659,over_limit
+KRMT,Krishna Rajendra Market,KRMT_E_3,RYdNkjXF,KR Market,348.1586,383.7538,connected
+KRMT,Krishna Rajendra Market,KRMT_E_3,Stp6sKfY,KR Market,357.1039,487.2669,over_limit
+KRMT,Krishna Rajendra Market,KRMT_E_3,g2gxh6F4,KR Market,341.3182,448.5435,over_limit
+KRMT,Krishna Rajendra Market,KRMT_E_3,sRKrgQh0,KR Market,218.8873,287.3117,connected
+KRMT,Krishna Rajendra Market,KRMT_E_3,z3QUa7X4,KR Market,92.5328,487.1027,over_limit
+KRMT,Krishna Rajendra Market,KRMT_A,2fBAvg3P,KR Market,186.3045,238.7688,connected
+KRMT,Krishna Rajendra Market,KRMT_A,2v5k9JPc,KR Market,337.3792,592.7686,over_limit
+KRMT,Krishna Rajendra Market,KRMT_A,Afqg410p,KR Market,332.222,419.3543,over_limit
+KRMT,Krishna Rajendra Market,KRMT_A,CqajNBzz,KR Market,318.5881,496.2722,over_limit
+KRMT,Krishna Rajendra Market,KRMT_A,Ei3gQ8uO,KR Market,312.5167,408.542,over_limit
+KRMT,Krishna Rajendra Market,KRMT_A,H7wzEzIa,KR Market,324.8611,525.5986,over_limit
+KRMT,Krishna Rajendra Market,KRMT_A,RYdNkjXF,KR Market,271.9898,292.1227,connected
+KRMT,Krishna Rajendra Market,KRMT_A,Stp6sKfY,KR Market,276.1435,387.9123,connected
+KRMT,Krishna Rajendra Market,KRMT_A,g2gxh6F4,KR Market,260.8852,329.5313,connected
+KRMT,Krishna Rajendra Market,KRMT_A,sRKrgQh0,KR Market,299.9551,381.6467,connected
+KRMT,Krishna Rajendra Market,KRMT_A,z3QUa7X4,KR Market,24.2495,107.267,connected
+KRMT,Krishna Rajendra Market,KRMT_B,1PnCIipL,Makkala Koota,320.4969,349.0241,connected
+KRMT,Krishna Rajendra Market,KRMT_B,2fBAvg3P,KR Market,267.5828,395.6642,connected
+KRMT,Krishna Rajendra Market,KRMT_B,2v5k9JPc,KR Market,278.3985,493.7639,over_limit
+KRMT,Krishna Rajendra Market,KRMT_B,fupTsBht,Makkala Koota,338.5904,362.7021,connected
+KRMT,Krishna Rajendra Market,KRMT_B,sRKrgQh0,KR Market,166.7946,232.3542,connected
+KRMT,Krishna Rajendra Market,KRMT_B,z3QUa7X4,KR Market,165.5842,189.7314,connected
+KRMT,Krishna Rajendra Market,KRMT_C,1PnCIipL,Makkala Koota,224.0335,252.8046,connected
+KRMT,Krishna Rajendra Market,KRMT_C,2fBAvg3P,KR Market,372.2699,539.0771,over_limit
+KRMT,Krishna Rajendra Market,KRMT_C,2v5k9JPc,KR Market,317.9786,428.2784,over_limit
+KRMT,Krishna Rajendra Market,KRMT_C,8yWCKEO6,Makkala Koota,336.512,391.2288,connected
+KRMT,Krishna Rajendra Market,KRMT_C,SIa7nzOf,Makkala Koota,375.889,416.8872,over_limit
+KRMT,Krishna Rajendra Market,KRMT_C,fupTsBht,Makkala Koota,245.1383,283.5048,connected
+KRMT,Krishna Rajendra Market,KRMT_C,sRKrgQh0,KR Market,66.3243,118.1089,connected
+KRMT,Krishna Rajendra Market,KRMT_C,z3QUa7X4,KR Market,268.2597,317.9,connected
+KRMT,Krishna Rajendra Market,KRMT_D,1PnCIipL,Makkala Koota,312.7933,347.4718,connected
+KRMT,Krishna Rajendra Market,KRMT_D,2fBAvg3P,KR Market,309.9567,633.7443,over_limit
+KRMT,Krishna Rajendra Market,KRMT_D,2v5k9JPc,KR Market,322.751,522.9456,over_limit
+KRMT,Krishna Rajendra Market,KRMT_D,fupTsBht,Makkala Koota,333.1914,378.172,connected
+KRMT,Krishna Rajendra Market,KRMT_D,sRKrgQh0,KR Market,132.2412,212.7762,connected
+KRMT,Krishna Rajendra Market,KRMT_D,z3QUa7X4,KR Market,180.4762,412.5672,over_limit
+KRMT,Krishna Rajendra Market,KRMT_E,2fBAvg3P,KR Market,224.283,692.2824,over_limit
+KRMT,Krishna Rajendra Market,KRMT_E,2v5k9JPc,KR Market,356.4929,658.0127,over_limit
+KRMT,Krishna Rajendra Market,KRMT_E,Afqg410p,KR Market,355.3057,446.4485,over_limit
+KRMT,Krishna Rajendra Market,KRMT_E,CqajNBzz,KR Market,314.0121,498.8961,over_limit
+KRMT,Krishna Rajendra Market,KRMT_E,Ei3gQ8uO,KR Market,328.3975,435.6362,over_limit
+KRMT,Krishna Rajendra Market,KRMT_E,H7wzEzIa,KR Market,319.8581,539.3107,over_limit
+KRMT,Krishna Rajendra Market,KRMT_E,RYdNkjXF,KR Market,291.7526,331.1985,connected
+KRMT,Krishna Rajendra Market,KRMT_E,Stp6sKfY,KR Market,304.2398,434.7116,over_limit
+KRMT,Krishna Rajendra Market,KRMT_E,g2gxh6F4,KR Market,287.556,395.9882,connected
+KRMT,Krishna Rajendra Market,KRMT_E,sRKrgQh0,KR Market,273.3121,347.8432,connected
+KRMT,Krishna Rajendra Market,KRMT_E,z3QUa7X4,KR Market,38.267,547.6343,over_limit
+CKPE,Chickpete,CKPE_A,CqajNBzz,KR Market,332.8047,545.6852,over_limit
+CKPE,Chickpete,CKPE_A,H7wzEzIa,KR Market,326.7276,491.3325,over_limit
+CKPE,Chickpete,CKPE_B,Afqg410p,KR Market,320.7862,460.0851,over_limit
+CKPE,Chickpete,CKPE_B,CqajNBzz,KR Market,140.6817,474.4967,over_limit
+CKPE,Chickpete,CKPE_B,Ei3gQ8uO,KR Market,251.7609,335.8198,connected
+CKPE,Chickpete,CKPE_B,H7wzEzIa,KR Market,134.4644,263.8477,connected
+CKPE,Chickpete,CKPE_B,RYdNkjXF,KR Market,294.7668,410.963,over_limit
+CKPE,Chickpete,CKPE_B,Stp6sKfY,KR Market,372.5692,514.4761,over_limit
+CKPE,Chickpete,CKPE_B,g2gxh6F4,KR Market,357.5417,475.7526,over_limit
+CKPE,Chickpete,CKPE_C,CqajNBzz,KR Market,238.0807,422.6539,over_limit
+CKPE,Chickpete,CKPE_C,Ei3gQ8uO,KR Market,360.4682,444.6329,over_limit
+CKPE,Chickpete,CKPE_C,H7wzEzIa,KR Market,231.2008,367.6106,connected
+CKPE,Chickpete,CKPE_D,CqajNBzz,KR Market,310.6589,533.3685,over_limit
+CKPE,Chickpete,CKPE_D,Ei3gQ8uO,KR Market,393.345,556.0381,over_limit
+CKPE,Chickpete,CKPE_D,H7wzEzIa,KR Market,304.5172,479.0158,over_limit
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_E,5zunAhWl,Kempegowda Bus Station(Majestic/KBS),288.2467,,no_path_within_search
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_E,CFnZTeMy,KSR Railway Station,300.5823,,no_path_within_search
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_E,Cll0MdXv,CS-Kempegowda Bus Station,261.6499,,no_path_within_search
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_E,DOEqYXEY,Kempegowda Bus Station (Samparka),182.6372,,no_path_within_search
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_E,FJS0iYks,KSR Railway Station,326.3763,,no_path_within_search
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_E,GsAtnuNM,Kempegowda Bus Station (Samparka),202.3643,,no_path_within_search
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_E,UEf00oOy,KSR Railway Station,229.3213,,no_path_within_search
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_E,WGDg9Vyo,Kempegowda Bus Station(Majestic/KBS),371.2335,,no_path_within_search
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_E,ZL5yEBlN,Kempegowda Bus Station(Majestic/KBS),184.7626,,no_path_within_search
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_A,5zunAhWl,Kempegowda Bus Station(Majestic/KBS),297.1871,,no_path_within_search
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_A,CFnZTeMy,KSR Railway Station,311.9224,500.4654,over_limit
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_A,Cll0MdXv,CS-Kempegowda Bus Station,274.5172,419.7316,over_limit
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_A,DOEqYXEY,Kempegowda Bus Station (Samparka),195.0523,,no_path_within_search
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_A,FJS0iYks,KSR Railway Station,338.0744,530.0178,over_limit
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_A,GsAtnuNM,Kempegowda Bus Station (Samparka),213.8674,326.3628,connected
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_A,UEf00oOy,KSR Railway Station,242.301,374.1964,connected
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_A,WGDg9Vyo,Kempegowda Bus Station(Majestic/KBS),380.0201,617.9387,over_limit
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_A,ZL5yEBlN,Kempegowda Bus Station(Majestic/KBS),198.0173,250.2432,connected
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_B,5zunAhWl,Kempegowda Bus Station(Majestic/KBS),366.5799,,no_path_within_search
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_B,DOEqYXEY,Kempegowda Bus Station (Samparka),372.8588,,no_path_within_search
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_B,GsAtnuNM,Kempegowda Bus Station (Samparka),364.3227,689.6281,over_limit
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_C,5zunAhWl,Kempegowda Bus Station(Majestic/KBS),319.1509,,no_path_within_search
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_C,DOEqYXEY,Kempegowda Bus Station (Samparka),322.1957,,no_path_within_search
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_C,GsAtnuNM,Kempegowda Bus Station (Samparka),313.5451,626.7513,over_limit
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_C,WGDg9Vyo,Kempegowda Bus Station(Majestic/KBS),380.5538,592.4324,over_limit
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_C,ZL5yEBlN,Kempegowda Bus Station(Majestic/KBS),358.3684,550.6318,over_limit
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_D,5zunAhWl,Kempegowda Bus Station(Majestic/KBS),154.6339,,no_path_within_search
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_D,Cll0MdXv,CS-Kempegowda Bus Station,352.1255,688.3795,over_limit
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_D,DOEqYXEY,Kempegowda Bus Station (Samparka),195.508,,no_path_within_search
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_D,GsAtnuNM,Kempegowda Bus Station (Samparka),173.5287,499.7856,over_limit
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_D,UEf00oOy,KSR Railway Station,321.4394,642.8442,over_limit
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_D,WGDg9Vyo,Kempegowda Bus Station(Majestic/KBS),218.1205,791.3615,over_limit
+KGWA,"Nadaprabhu Kempegowda Station, Majestic",KGWA_D,ZL5yEBlN,Kempegowda Bus Station(Majestic/KBS),245.1683,423.666,over_limit
+SPGD,Mantri Square Sampige Road,SPGD_A,33bDIgvr,Central,80.342,378.3116,connected
+SPGD,Mantri Square Sampige Road,SPGD_A,6Wrc3Rmu,MD Block,399.3165,591.067,over_limit
+SPGD,Mantri Square Sampige Road,SPGD_A,A4Gnx1EG,Central,64.9242,370.874,connected
+SPGD,Mantri Square Sampige Road,SPGD_A,APo9Fnt5,Sampangi Talkies,361.9525,389.2475,connected
+SPGD,Mantri Square Sampige Road,SPGD_A,FHPPJJkk,Swastik Sheshadripuram college,330.7563,514.6522,over_limit
+SPGD,Mantri Square Sampige Road,SPGD_A,Mlj738uF,Swastik Sheshadripuram college,395.2702,613.649,over_limit
+SPGD,Mantri Square Sampige Road,SPGD_A,SpCkXju0,Central,89.9742,348.4037,connected
+SPGD,Mantri Square Sampige Road,SPGD_A,T6bBIFwY,Swastik Sheshadripuram college,356.8233,553.3592,over_limit
+SPGD,Mantri Square Sampige Road,SPGD_A,qRsQxq26,7th Cross Srirampura,370.4761,1982.3882,over_limit
+SPGD,Mantri Square Sampige Road,SPGD_A,rqvLZHIb,Mantri Mall,166.862,190.9136,connected
+SPGD,Mantri Square Sampige Road,SPGD_B,33bDIgvr,Central,110.4855,436.6932,over_limit
+SPGD,Mantri Square Sampige Road,SPGD_B,A4Gnx1EG,Central,89.0907,429.2556,over_limit
+SPGD,Mantri Square Sampige Road,SPGD_B,APo9Fnt5,Sampangi Talkies,383.6036,447.6291,over_limit
+SPGD,Mantri Square Sampige Road,SPGD_B,FHPPJJkk,Swastik Sheshadripuram college,353.0647,573.0338,over_limit
+SPGD,Mantri Square Sampige Road,SPGD_B,SpCkXju0,Central,114.2717,406.7853,over_limit
+SPGD,Mantri Square Sampige Road,SPGD_B,T6bBIFwY,Swastik Sheshadripuram college,373.7854,611.7408,over_limit
+SPGD,Mantri Square Sampige Road,SPGD_B,qRsQxq26,7th Cross Srirampura,345.9154,,no_path_within_search
+SPGD,Mantri Square Sampige Road,SPGD_B,rqvLZHIb,Mantri Mall,192.1232,249.2952,connected
+SPGD,Mantri Square Sampige Road,SPGD_B,u9Dexbvs,Gandhi School,386.6214,1809.2907,over_limit
+SPGD,Mantri Square Sampige Road,SPGD_C,33bDIgvr,Central,183.9091,,no_path_within_search
+SPGD,Mantri Square Sampige Road,SPGD_C,6Wrc3Rmu,MD Block,276.5103,,no_path_within_search
+SPGD,Mantri Square Sampige Road,SPGD_C,A4Gnx1EG,Central,183.1258,,no_path_within_search
+SPGD,Mantri Square Sampige Road,SPGD_C,APo9Fnt5,Sampangi Talkies,278.4223,,no_path_within_search
+SPGD,Mantri Square Sampige Road,SPGD_C,SpCkXju0,Central,205.0422,,no_path_within_search
+SPGD,Mantri Square Sampige Road,SPGD_C,aFByyfVN,MD Block,281.8741,,no_path_within_search
+SPGD,Mantri Square Sampige Road,SPGD_C,qRsQxq26,7th Cross Srirampura,296.0508,,no_path_within_search
+SPGD,Mantri Square Sampige Road,SPGD_C,rqvLZHIb,Mantri Mall,122.3392,,no_path_within_search
+SPRU,Srirampura,SPRU_A,730r2eqz,Devaiah Park,84.5113,,no_path_within_search
+SPRU,Srirampura,SPRU_A,eezCBNCE,Chowdeshwari Temple Okalipuram,366.7924,,no_path_within_search
+SPRU,Srirampura,SPRU_A,n86N0OeX,Devaiah Park,72.4201,,no_path_within_search
+SPRU,Srirampura,SPRU_A,saHVPCCY,Harishchandra Ghat,293.4596,,no_path_within_search
+SPRU,Srirampura,SPRU_A,xbmpnAX4,Harishchandra Ghat,344.1576,,no_path_within_search
+SPRU,Srirampura,SPRU_B,730r2eqz,Devaiah Park,42.9411,133.6145,connected
+SPRU,Srirampura,SPRU_B,eezCBNCE,Chowdeshwari Temple Okalipuram,325.209,440.2825,over_limit
+SPRU,Srirampura,SPRU_B,n86N0OeX,Devaiah Park,30.3559,42.9982,connected
+SPRU,Srirampura,SPRU_B,saHVPCCY,Harishchandra Ghat,333.3807,380.421,connected
+SPRU,Srirampura,SPRU_B,xbmpnAX4,Harishchandra Ghat,385.0961,419.1451,over_limit
+SPRU,Srirampura,SPRU_C,730r2eqz,Devaiah Park,59.873,,no_path_within_search
+SPRU,Srirampura,SPRU_C,eezCBNCE,Chowdeshwari Temple Okalipuram,331.0355,,no_path_within_search
+SPRU,Srirampura,SPRU_C,n86N0OeX,Devaiah Park,57.8534,,no_path_within_search
+SPRU,Srirampura,SPRU_C,saHVPCCY,Harishchandra Ghat,313.9548,,no_path_within_search
+SPRU,Srirampura,SPRU_C,xbmpnAX4,Harishchandra Ghat,368.3724,,no_path_within_search
+KVPR,Mahakavi Kuvempu Road,KVPR_A,20ukLAXF,Mariyappana Palya,162.3874,255.3294,connected
+KVPR,Mahakavi Kuvempu Road,KVPR_A,8mt8kT0w,Gayathri Nagara,298.2051,359.8645,connected
+KVPR,Mahakavi Kuvempu Road,KVPR_A,AjmLu2B1,Gayathri Nagara,292.2718,352.3057,connected
+KVPR,Mahakavi Kuvempu Road,KVPR_A,w3aOo2AH,SBM Gayathri Nagara,373.2262,515.624,over_limit
+KVPR,Mahakavi Kuvempu Road,KVPR_A,xbmpnAX4,Harishchandra Ghat,379.386,392.6171,connected
+KVPR,Mahakavi Kuvempu Road,KVPR_A,xkBVIfCt,Mariyappana Palya,77.7893,89.0894,connected
+KVPR,Mahakavi Kuvempu Road,KVPR_A,zc7qaQfp,SBM Gayathri Nagara,369.1222,514.8285,over_limit
+KVPR,Mahakavi Kuvempu Road,KVPR_B,20ukLAXF,Mariyappana Palya,174.0314,210.2306,connected
+KVPR,Mahakavi Kuvempu Road,KVPR_B,8mt8kT0w,Gayathri Nagara,288.2977,356.6128,connected
+KVPR,Mahakavi Kuvempu Road,KVPR_B,AjmLu2B1,Gayathri Nagara,282.9154,349.054,connected
+KVPR,Mahakavi Kuvempu Road,KVPR_B,w3aOo2AH,SBM Gayathri Nagara,383.8632,540.8333,over_limit
+KVPR,Mahakavi Kuvempu Road,KVPR_B,xbmpnAX4,Harishchandra Ghat,359.1909,389.3653,connected
+KVPR,Mahakavi Kuvempu Road,KVPR_B,xkBVIfCt,Mariyappana Palya,95.2235,370.5454,connected
+KVPR,Mahakavi Kuvempu Road,KVPR_B,zc7qaQfp,SBM Gayathri Nagara,380.2091,540.0379,over_limit
+KVPR,Mahakavi Kuvempu Road,KVPR_C,20ukLAXF,Mariyappana Palya,108.4766,126.7419,connected
+KVPR,Mahakavi Kuvempu Road,KVPR_C,8mt8kT0w,Gayathri Nagara,352.0687,417.7802,over_limit
+KVPR,Mahakavi Kuvempu Road,KVPR_C,AjmLu2B1,Gayathri Nagara,346.4663,410.2214,over_limit
+KVPR,Mahakavi Kuvempu Road,KVPR_C,xkBVIfCt,Mariyappana Palya,33.6269,287.0567,connected
+RJNR,Rajajinagar,RJNR_A,65mWIdbe,Navarang Theatre,267.1296,362.2071,connected
+RJNR,Rajajinagar,RJNR_A,6RJTOOWl,Rajajinagara Metro Station,33.1713,61.3769,connected
+RJNR,Rajajinagar,RJNR_A,FWip74l6,Navarang Theatre,281.1161,398.0511,connected
+RJNR,Rajajinagar,RJNR_A,VWo0fzFT,Rajajinagara Metro Station,57.2033,181.387,connected
+RJNR,Rajajinagar,RJNR_A,ZzDV40RU,Rajajinagara 1st Block Canara Bank,185.818,280.4098,connected
+RJNR,Rajajinagar,RJNR_A,hjYiiD87,Navarang Theatre,384.8495,600.8508,over_limit
+RJNR,Rajajinagar,RJNR_A,jqhAZ3FW,Navarang Theatre,204.3411,387.9617,connected
+RJNR,Rajajinagar,RJNR_A,kmGIDXSs,Navarang Theatre,380.1102,572.5336,over_limit
+RJNR,Rajajinagar,RJNR_A,ljQJp5Ft,Navarang Theatre,232.1741,330.9631,connected
+RJNR,Rajajinagar,RJNR_A_2,65mWIdbe,Navarang Theatre,266.4629,374.7288,connected
+RJNR,Rajajinagar,RJNR_A_2,6RJTOOWl,Rajajinagara Metro Station,22.6717,73.8987,connected
+RJNR,Rajajinagar,RJNR_A_2,FWip74l6,Navarang Theatre,278.2182,410.5728,over_limit
+RJNR,Rajajinagar,RJNR_A_2,VWo0fzFT,Rajajinagara Metro Station,46.7286,193.9087,connected
+RJNR,Rajajinagar,RJNR_A_2,ZzDV40RU,Rajajinagara 1st Block Canara Bank,176.0283,292.9315,connected
+RJNR,Rajajinagar,RJNR_A_2,hjYiiD87,Navarang Theatre,378.0128,613.3725,over_limit
+RJNR,Rajajinagar,RJNR_A_2,jqhAZ3FW,Navarang Theatre,202.1274,400.4834,over_limit
+RJNR,Rajajinagar,RJNR_A_2,kmGIDXSs,Navarang Theatre,373.788,585.0553,over_limit
+RJNR,Rajajinagar,RJNR_A_2,ljQJp5Ft,Navarang Theatre,240.9525,343.4848,connected
+RJNR,Rajajinagar,RJNR_B,3wwEgcG3,Diacon Hospital,398.4138,480.5585,over_limit
+RJNR,Rajajinagar,RJNR_B,65mWIdbe,Navarang Theatre,306.5601,393.8568,connected
+RJNR,Rajajinagar,RJNR_B,6RJTOOWl,Rajajinagara Metro Station,67.3223,112.2521,connected
+RJNR,Rajajinagar,RJNR_B,FWip74l6,Navarang Theatre,301.0203,429.7008,over_limit
+RJNR,Rajajinagar,RJNR_B,VWo0fzFT,Rajajinagara Metro Station,44.0142,89.7158,connected
+RJNR,Rajajinagar,RJNR_B,ZzDV40RU,Rajajinagara 1st Block Canara Bank,86.6804,161.2263,connected
+RJNR,Rajajinagar,RJNR_B,hjYiiD87,Navarang Theatre,359.6185,598.0144,over_limit
+RJNR,Rajajinagar,RJNR_B,jqhAZ3FW,Navarang Theatre,235.1275,360.9279,connected
+RJNR,Rajajinagar,RJNR_B,kmGIDXSs,Navarang Theatre,361.0632,604.1833,over_limit
+RJNR,Rajajinagar,RJNR_B,ljQJp5Ft,Navarang Theatre,328.8855,480.062,over_limit
+MHLI,Mahalakshmi,MHLI_A,4CitansI,1st Block Rajajinagara,350.4197,373.2575,connected
+MHLI,Mahalakshmi,MHLI_A,4D4Xixyf,Srinivasa Temple Mahalakshmi Layout,392.3111,414.4155,over_limit
+MHLI,Mahalakshmi,MHLI_A,4nBTkU8m,Srinivasa Temple Mahalakshmi Layout,386.1134,415.3859,over_limit
+MHLI,Mahalakshmi,MHLI_A,9mHKOgIb,Mahalakshmi Layout Entrance,56.3937,74.2858,connected
+MHLI,Mahalakshmi,MHLI_A,NH3vCsms,1st Block Rajajinagara,211.2029,219.0966,connected
+MHLI,Mahalakshmi,MHLI_A,U4J8iHEk,1st Block Rajajinagara,297.8766,309.0693,connected
+MHLI,Mahalakshmi,MHLI_A,VR2V9Fa3,Rajajinagara 1st Block,346.6341,373.5819,connected
+MHLI,Mahalakshmi,MHLI_A,aCzwIsPN,Mahalakshmi Layout Entrance,63.0795,90.3434,connected
+MHLI,Mahalakshmi,MHLI_A,mgUgEkYn,Mahalakshmi Layout Entrance,9.7912,11.4386,connected
+MHLI,Mahalakshmi,MHLI_A_2,4CitansI,1st Block Rajajinagara,369.1316,393.5792,connected
+MHLI,Mahalakshmi,MHLI_A_2,4D4Xixyf,Srinivasa Temple Mahalakshmi Layout,391.9231,434.7371,over_limit
+MHLI,Mahalakshmi,MHLI_A_2,4nBTkU8m,Srinivasa Temple Mahalakshmi Layout,385.9649,435.7075,over_limit
+MHLI,Mahalakshmi,MHLI_A_2,9mHKOgIb,Mahalakshmi Layout Entrance,73.7829,94.6075,connected
+MHLI,Mahalakshmi,MHLI_A_2,NH3vCsms,1st Block Rajajinagara,230.3624,239.4182,connected
+MHLI,Mahalakshmi,MHLI_A_2,U4J8iHEk,1st Block Rajajinagara,316.8274,329.3909,connected
+MHLI,Mahalakshmi,MHLI_A_2,VR2V9Fa3,Rajajinagara 1st Block,365.0994,393.9035,connected
+MHLI,Mahalakshmi,MHLI_A_2,aCzwIsPN,Mahalakshmi Layout Entrance,69.1484,110.665,connected
+MHLI,Mahalakshmi,MHLI_A_2,mgUgEkYn,Mahalakshmi Layout Entrance,21.3239,28.6214,connected
+MHLI,Mahalakshmi,MHLI_B,4CitansI,1st Block Rajajinagara,391.6103,418.1354,over_limit
+MHLI,Mahalakshmi,MHLI_B,4D4Xixyf,Srinivasa Temple Mahalakshmi Layout,393.3711,459.2934,over_limit
+MHLI,Mahalakshmi,MHLI_B,4nBTkU8m,Srinivasa Temple Mahalakshmi Layout,387.7199,460.2638,over_limit
+MHLI,Mahalakshmi,MHLI_B,9mHKOgIb,Mahalakshmi Layout Entrance,95.5677,119.1637,connected
+MHLI,Mahalakshmi,MHLI_B,NH3vCsms,1st Block Rajajinagara,253.4087,263.9745,connected
+MHLI,Mahalakshmi,MHLI_B,U4J8iHEk,1st Block Rajajinagara,339.6041,353.9472,connected
+MHLI,Mahalakshmi,MHLI_B,VR2V9Fa3,Rajajinagara 1st Block,387.2878,418.4598,over_limit
+MHLI,Mahalakshmi,MHLI_B,aCzwIsPN,Mahalakshmi Layout Entrance,82.6253,135.2212,connected
+MHLI,Mahalakshmi,MHLI_B,mgUgEkYn,Mahalakshmi Layout Entrance,43.2771,53.1777,connected
+MHLI,Mahalakshmi,MHLI_C,4CitansI,1st Block Rajajinagara,356.2436,391.1442,connected
+MHLI,Mahalakshmi,MHLI_C,9mHKOgIb,Mahalakshmi Layout Entrance,63.5543,92.1725,connected
+MHLI,Mahalakshmi,MHLI_C,NH3vCsms,1st Block Rajajinagara,222.7645,274.4214,connected
+MHLI,Mahalakshmi,MHLI_C,U4J8iHEk,1st Block Rajajinagara,306.1547,364.3941,connected
+MHLI,Mahalakshmi,MHLI_C,VR2V9Fa3,Rajajinagara 1st Block,350.6456,391.4686,connected
+MHLI,Mahalakshmi,MHLI_C,aCzwIsPN,Mahalakshmi Layout Entrance,102.962,147.0905,connected
+MHLI,Mahalakshmi,MHLI_C,mgUgEkYn,Mahalakshmi Layout Entrance,31.1355,94.8911,connected
+SSFY,Sandal Soap Factory,SSFY_A,ECV3lkCH,Iskcon Temple,337.5671,427.2297,over_limit
+SSFY,Sandal Soap Factory,SSFY_A,ELLN72k3,Govt Soap Factory,29.8916,38.0422,connected
+SSFY,Sandal Soap Factory,SSFY_A,U6ZFJa0a,Govt Soap Factory,59.6716,97.383,connected
+SSFY,Sandal Soap Factory,SSFY_A,kPFJdLmA,Orion Mall Malleshwaram,292.5925,299.1035,connected
+SSFY,Sandal Soap Factory,SSFY_B,ECV3lkCH,Iskcon Temple,348.1832,409.4167,over_limit
+SSFY,Sandal Soap Factory,SSFY_B,ELLN72k3,Govt Soap Factory,113.0287,149.4596,connected
+SSFY,Sandal Soap Factory,SSFY_B,U6ZFJa0a,Govt Soap Factory,56.3999,68.6001,connected
+SSFY,Sandal Soap Factory,SSFY_B,kPFJdLmA,Orion Mall Malleshwaram,370.3041,410.5209,over_limit
+YPM,Yeshwantpur,YPM_A,7bqIT6eP,RMC Yard,222.2938,233.9669,connected
+YPM,Yeshwantpur,YPM_A,R4TARL4G,Govardhan Talkies,375.4741,400.676,over_limit
+YPM,Yeshwantpur,YPM_A,V3vSScD5,Yeshawanthapura New Railway Station,101.6695,,no_path_within_search
+YPM,Yeshwantpur,YPM_A,dkAPz7uf,RMC Yard,373.0639,,no_path_within_search
+YPM,Yeshwantpur,YPM_A,ldSBh5BV,Yeshawanthapura Railway Station,323.8856,,no_path_within_search
+YPM,Yeshwantpur,YPM_B,7bqIT6eP,RMC Yard,125.3772,142.9264,connected
+YPM,Yeshwantpur,YPM_B,V3vSScD5,Yeshawanthapura New Railway Station,119.721,,no_path_within_search
+YPM,Yeshwantpur,YPM_B,dkAPz7uf,RMC Yard,277.5485,,no_path_within_search
+YPM,Yeshwantpur,YPM_C,7bqIT6eP,RMC Yard,32.7121,44.6479,connected
+YPM,Yeshwantpur,YPM_C,V3vSScD5,Yeshawanthapura New Railway Station,181.2861,,no_path_within_search
+YPM,Yeshwantpur,YPM_C,dkAPz7uf,RMC Yard,185.3782,,no_path_within_search
+YPM,Yeshwantpur,YPM_D,7bqIT6eP,RMC Yard,155.2753,,no_path_within_search
+YPM,Yeshwantpur,YPM_D,V3vSScD5,Yeshawanthapura New Railway Station,59.6152,,no_path_within_search
+YPM,Yeshwantpur,YPM_D,dkAPz7uf,RMC Yard,298.2605,,no_path_within_search
+YPM,Yeshwantpur,YPM_D,ldSBh5BV,Yeshawanthapura Railway Station,390.6688,,no_path_within_search
+YPM,Yeshwantpur,YPM_E,7bqIT6eP,RMC Yard,170.4526,,no_path_within_search
+YPM,Yeshwantpur,YPM_E,V3vSScD5,Yeshawanthapura New Railway Station,37.6364,,no_path_within_search
+YPM,Yeshwantpur,YPM_E,dkAPz7uf,RMC Yard,301.0601,,no_path_within_search
+YPM,Yeshwantpur,YPM_E,ldSBh5BV,Yeshawanthapura Railway Station,392.3678,,no_path_within_search
+YPM,Yeshwantpur,YPM_G,7bqIT6eP,RMC Yard,192.9829,,no_path_within_search
+YPM,Yeshwantpur,YPM_G,V3vSScD5,Yeshawanthapura New Railway Station,43.0114,,no_path_within_search
+YPM,Yeshwantpur,YPM_G,dkAPz7uf,RMC Yard,336.1883,,no_path_within_search
+YPM,Yeshwantpur,YPM_G,ldSBh5BV,Yeshawanthapura Railway Station,352.7171,,no_path_within_search
+YPI,Goraguntepalya,YPI_A,4KYcaHNO,CS-Goraguntepalya,86.8158,,no_path_within_search
+YPI,Goraguntepalya,YPI_A,H1bsZYeE,Goraguntepalya,210.8393,,no_path_within_search
+YPI,Goraguntepalya,YPI_A,HtXXeQmJ,Goraguntepalya,51.1071,,no_path_within_search
+YPI,Goraguntepalya,YPI_A,KOL14ata,MEI Factory,383.1672,,no_path_within_search
+YPI,Goraguntepalya,YPI_A,LVxjjAkV,Goraguntepalya,213.7882,,no_path_within_search
+YPI,Goraguntepalya,YPI_A,UKNJxoeK,MEI Factory,352.7149,,no_path_within_search
+YPI,Goraguntepalya,YPI_B,4KYcaHNO,CS-Goraguntepalya,57.6492,,no_path_within_search
+YPI,Goraguntepalya,YPI_B,H1bsZYeE,Goraguntepalya,180.9539,240.1453,connected
+YPI,Goraguntepalya,YPI_B,HtXXeQmJ,Goraguntepalya,48.9088,356.3733,connected
+YPI,Goraguntepalya,YPI_B,LVxjjAkV,Goraguntepalya,180.1754,195.0641,connected
+YPI,Goraguntepalya,YPI_B,UKNJxoeK,MEI Factory,386.2142,412.3792,over_limit
+YPI,Goraguntepalya,YPI_C,4KYcaHNO,CS-Goraguntepalya,47.2882,,no_path_within_search
+YPI,Goraguntepalya,YPI_C,H1bsZYeE,Goraguntepalya,125.606,166.7121,connected
+YPI,Goraguntepalya,YPI_C,HtXXeQmJ,Goraguntepalya,100.3803,282.9401,connected
+YPI,Goraguntepalya,YPI_C,LVxjjAkV,Goraguntepalya,107.2117,121.6309,connected
+YPI,Goraguntepalya,YPI_E,4KYcaHNO,CS-Goraguntepalya,82.6298,,no_path_within_search
+YPI,Goraguntepalya,YPI_E,H1bsZYeE,Goraguntepalya,193.2699,,no_path_within_search
+YPI,Goraguntepalya,YPI_E,HtXXeQmJ,Goraguntepalya,22.8302,,no_path_within_search
+YPI,Goraguntepalya,YPI_E,KOL14ata,MEI Factory,378.1577,,no_path_within_search
+YPI,Goraguntepalya,YPI_E,LVxjjAkV,Goraguntepalya,221.1792,,no_path_within_search
+YPI,Goraguntepalya,YPI_E,UKNJxoeK,MEI Factory,352.7386,,no_path_within_search
+PEYA,Peenya,PEYA_B,8ABgOOpF,CMTI,273.3447,,no_path_within_search
+PEYA,Peenya,PEYA_B,MYlZH3dS,SRS Peenya,386.146,,no_path_within_search
+PEYA,Peenya,PEYA_B,UmdwXHO7,GG Palya Toll,322.3788,,no_path_within_search
+PEYA,Peenya,PEYA_B,dCP3dd48,CMTI,391.4569,,no_path_within_search
+PEYA,Peenya,PEYA_B,jj1vk87B,Peenya Metro Station,67.9422,,no_path_within_search
+PEYA,Peenya,PEYA_B,pGBLyA8U,GGP Toll (Vajra),349.4383,,no_path_within_search
+PYID,Peenya Industry,PYID_A,GhEbwrtJ,Peenya Industry Metro Station,162.4864,986.7541,over_limit
+PYID,Peenya Industry,PYID_A,pJ8vzqmj,Peenya Industry Metro Station,102.8227,122.8967,connected
+PYID,Peenya Industry,PYID_B,GhEbwrtJ,Peenya Industry Metro Station,55.4553,860.7892,over_limit
+PYID,Peenya Industry,PYID_B,pJ8vzqmj,Peenya Industry Metro Station,37.7266,53.2652,connected
+JLHL,Jalahalli,JLHL_A,7ijkd6ca,Jalahalli Cross (Jalahalli Metro Station),121.7664,686.9813,over_limit
+JLHL,Jalahalli,JLHL_A,BQnMsHpM,Jalahalli Cross (Jalahalli Metro Station),114.9965,187.8538,connected
+JLHL,Jalahalli,JLHL_A,RLdK3IkY,Jalahalli Cross (Jalahalli Metro Station),66.7321,95.6946,connected
+JLHL,Jalahalli,JLHL_A,RdgWU2Pv,Jalahalli Cross (Jalahalli Metro Station),112.0187,134.544,connected
+JLHL,Jalahalli,JLHL_A,W188dP1b,Jalahalli Cross (Jalahalli Metro Station),118.3587,174.1626,connected
+JLHL,Jalahalli,JLHL_A,WtIRWImo,Jalahalli Cross,120.5603,174.2353,connected
+JLHL,Jalahalli,JLHL_A,ZwhAYUIQ,Jalahalli Cross (Jalahalli Metro Station),34.9171,58.0138,connected
+JLHL,Jalahalli,JLHL_A,alA77yJt,Jalahalli Cross (Jalahalli Metro Station),94.6815,180.4226,connected
+JLHL,Jalahalli,JLHL_A,el9PiOWs,CS-Jalahalli Cross,119.3785,169.0557,connected
+JLHL,Jalahalli,JLHL_A,kFjAcWyk,Jalahalli Cross Metro Station Departure,25.932,82.4448,connected
+JLHL,Jalahalli,JLHL_B,7ijkd6ca,Jalahalli Cross (Jalahalli Metro Station),232.9969,802.5506,over_limit
+JLHL,Jalahalli,JLHL_B,BQnMsHpM,Jalahalli Cross (Jalahalli Metro Station),216.0758,303.4231,connected
+JLHL,Jalahalli,JLHL_B,RLdK3IkY,Jalahalli Cross (Jalahalli Metro Station),180.9709,211.2639,connected
+JLHL,Jalahalli,JLHL_B,RdgWU2Pv,Jalahalli Cross (Jalahalli Metro Station),228.6989,250.1132,connected
+JLHL,Jalahalli,JLHL_B,W188dP1b,Jalahalli Cross (Jalahalli Metro Station),231.6684,289.7319,connected
+JLHL,Jalahalli,JLHL_B,WtIRWImo,Jalahalli Cross,228.8086,289.8046,connected
+JLHL,Jalahalli,JLHL_B,ZwhAYUIQ,Jalahalli Cross (Jalahalli Metro Station),142.1231,173.583,connected
+JLHL,Jalahalli,JLHL_B,alA77yJt,Jalahalli Cross (Jalahalli Metro Station),203.0045,295.9918,connected
+JLHL,Jalahalli,JLHL_B,el9PiOWs,CS-Jalahalli Cross,229.1158,284.6249,connected
+JLHL,Jalahalli,JLHL_B,kFjAcWyk,Jalahalli Cross Metro Station Departure,114.626,196.0447,connected
+DSH,Dasarahalli,DSH_A,1FGYofg2,T Dasarahalli,100.4728,143.8916,connected
+DSH,Dasarahalli,DSH_A,gLafHFv0,T Dasarahalli,110.1235,963.8898,over_limit
+DSH,Dasarahalli,DSH_B,1FGYofg2,T Dasarahalli,28.5576,55.8483,connected
+DSH,Dasarahalli,DSH_B,gLafHFv0,T Dasarahalli,58.7968,875.8465,over_limit
+NGSA,Nagasandra,NGSA_E,5s2RCAJG,Nagasandra Metro Station,85.7678,,no_path_within_search
+NGSA,Nagasandra,NGSA_E,FWaODv5j,Widia Factory,381.5198,,no_path_within_search
+NGSA,Nagasandra,NGSA_E,U2NOWuxC,Deepak Factory,129.1632,,no_path_within_search
+NGSA,Nagasandra,NGSA_E,fTPGV0L6,Nagasandra Metro Station,110.3412,,no_path_within_search
+NGSA,Nagasandra,NGSA_E,wiSIF38S,Deepak Factory,181.5603,,no_path_within_search
+NGSA,Nagasandra,NGSA_E_2,5s2RCAJG,Nagasandra Metro Station,133.2412,,no_path_within_search
+NGSA,Nagasandra,NGSA_E_2,U2NOWuxC,Deepak Factory,71.5038,,no_path_within_search
+NGSA,Nagasandra,NGSA_E_2,fTPGV0L6,Nagasandra Metro Station,142.8609,,no_path_within_search
+NGSA,Nagasandra,NGSA_E_2,wiSIF38S,Deepak Factory,123.0572,,no_path_within_search
+NGSA,Nagasandra,NGSA_E_3,5s2RCAJG,Nagasandra Metro Station,21.0542,71.367,connected
+NGSA,Nagasandra,NGSA_E_3,FWaODv5j,Widia Factory,305.1902,348.6902,connected
+NGSA,Nagasandra,NGSA_E_3,U2NOWuxC,Deepak Factory,200.949,274.7883,connected
+NGSA,Nagasandra,NGSA_E_3,WRcQARP9,Widia Factory,336.6457,,no_path_within_search
+NGSA,Nagasandra,NGSA_E_3,fTPGV0L6,Nagasandra Metro Station,65.5035,1877.1441,over_limit
+NGSA,Nagasandra,NGSA_E_3,wiSIF38S,Deepak Factory,249.21,1630.8913,over_limit
+MNJN,Manjunathanagara,,Aho9OYz6,Manjunathanagara Metro Station,28.8408,,station_point_proxy
+MNJN,Manjunathanagara,,FWaODv5j,Widia Factory,299.2684,,station_point_proxy
+MNJN,Manjunathanagara,,WRcQARP9,Widia Factory,279.3447,,station_point_proxy
+MNJN,Manjunathanagara,,bjgL6Ie2,Marison Factory,209.3594,,station_point_proxy
+MNJN,Manjunathanagara,,rDDycwzK,Marison Factory,178.7637,,station_point_proxy
+JIDL,Chikkabidarakallu,,B4T7vKSq,Chikkabidarakallu,46.8455,,station_point_proxy
+JIDL,Chikkabidarakallu,,LIpkH2uq,Chikkabidarakallu Metrto Station,37.5662,,station_point_proxy
+JIDL,Chikkabidarakallu,,PMK7B79D,CS-Chikkabidarakallu,64.0119,,station_point_proxy
+JIDL,Chikkabidarakallu,,cAcXtuLm,Chikkabidarakallu,52.2632,,station_point_proxy
+JIDL,Chikkabidarakallu,,qsnV2GeL,Chikkabidarakallu,19.0367,,station_point_proxy
+BIET,Madavara,BIET_E,LrVToDWi,Madavara,62.7679,266.8967,connected
+BIET,Madavara,BIET_E,S41mdLhH,Madavara,144.3557,180.0993,connected
+BIET,Madavara,BIET_E,o0nUzXdA,Madavara,85.8575,101.6292,connected
+BIET,Madavara,BIET_A,LrVToDWi,Madavara,49.8246,184.0887,connected
+BIET,Madavara,BIET_A,S41mdLhH,Madavara,190.6254,214.0457,connected
+BIET,Madavara,BIET_A,o0nUzXdA,Madavara,158.925,233.3437,connected
+BIET,Madavara,BIET_B,LrVToDWi,Madavara,100.0381,154.0623,connected
+BIET,Madavara,BIET_B,S41mdLhH,Madavara,61.8438,77.6527,connected
+BIET,Madavara,BIET_B,o0nUzXdA,Madavara,75.0756,96.9507,connected
+RGDT,Ragigudda,RGDT_A,GUCZbaEe,Marenahalli Jayanagara,332.6078,481.3961,over_limit
+RGDT,Ragigudda,RGDT_A,VFj6Snj2,Marenahalli(Marenahalli Metro Station),143.9343,182.6946,connected
+RGDT,Ragigudda,RGDT_A,iG6w5t0F,Marenahalli(Marenahalli Metro Station),41.3097,46.6164,connected
+RGDT,Ragigudda,RGDT_A,irw4IkdY,Marenahalli,304.6948,430.8889,over_limit
+RGDT,Ragigudda,RGDT_B,BreXDH7z,MP Office Bangalore South,379.9316,540.8949,over_limit
+RGDT,Ragigudda,RGDT_B,GUCZbaEe,Marenahalli Jayanagara,369.3201,516.9275,over_limit
+RGDT,Ragigudda,RGDT_B,VFj6Snj2,Marenahalli(Marenahalli Metro Station),136.2939,158.3397,connected
+RGDT,Ragigudda,RGDT_B,iG6w5t0F,Marenahalli(Marenahalli Metro Station),61.0821,279.3334,connected
+RGDT,Ragigudda,RGDT_B,irw4IkdY,Marenahalli,334.4593,449.584,over_limit
+BTML,BTM Layout,BTML_A,4ecFBfeF,BTM Layout 16th Main,117.55,,no_path_within_search
+BTML,BTM Layout,BTML_A,ElTUoa1h,BTM Layout Water Tank,119.8969,,no_path_within_search
+BTML,BTM Layout,BTML_A,GgRLb9fX,BTM Layout 16th Main,221.6575,641.3613,over_limit
+BTML,BTM Layout,BTML_A,OAkbLs9F,BTM Layout 16th Main,106.104,683.9214,over_limit
+BTML,BTM Layout,BTML_A,QyFNR1hB,BTM Layout 16th Main,236.4532,643.2451,over_limit
+BTML,BTM Layout,BTML_A,Yz3chd1F,BTM Layout 16th Main,210.9288,577.5234,over_limit
+BTML,BTM Layout,BTML_A,eXjfJRhk,12th Main 7th Cross BTM Layout,337.6451,650.5485,over_limit
+BTML,BTM Layout,BTML_A,fvTN14p1,BTM Layout Water Tank,122.9382,,no_path_within_search
+BTML,BTM Layout,BTML_A,q2iaHsjf,13th Main 7th Cross BTM Layout,328.1893,638.698,over_limit
+BTML,BTM Layout,BTML_B,4ecFBfeF,BTM Layout 16th Main,122.031,,no_path_within_search
+BTML,BTM Layout,BTML_B,ElTUoa1h,BTM Layout Water Tank,123.1863,,no_path_within_search
+BTML,BTM Layout,BTML_B,GgRLb9fX,BTM Layout 16th Main,205.7252,244.8691,connected
+BTML,BTM Layout,BTML_B,OAkbLs9F,BTM Layout 16th Main,98.9159,103.2054,connected
+BTML,BTM Layout,BTML_B,QyFNR1hB,BTM Layout 16th Main,222.1639,264.806,connected
+BTML,BTM Layout,BTML_B,Yz3chd1F,BTM Layout 16th Main,216.866,258.2781,connected
+BTML,BTM Layout,BTML_B,eXjfJRhk,12th Main 7th Cross BTM Layout,375.4211,510.8626,over_limit
+BTML,BTM Layout,BTML_B,fvTN14p1,BTM Layout Water Tank,118.0143,,no_path_within_search
+BTML,BTM Layout,BTML_B,q2iaHsjf,13th Main 7th Cross BTM Layout,365.9694,502.6241,over_limit
+BTML,BTM Layout,BTML_B,qPwVlOau,17th Main Hopcoms BTM Layout,377.0111,514.7366,over_limit
+BTML,BTM Layout,BTML_B,sXOMI5p8,16th Main Hopcoms BTM Layout,398.2253,641.4517,over_limit
+SBJT,Central Silk Board,SBJT_A,58cclAcl,Central Silk Board,304.6032,1815.2551,over_limit
+SBJT,Central Silk Board,SBJT_A,Mzuvo4eN,Central Silk Board,340.7851,,no_path_within_search
+SBJT,Central Silk Board,SBJT_A,lBIC04me,Central Silk Board,169.7585,212.8339,connected
+SBJT,Central Silk Board,SBJT_A,qih5mR2N,Central Silk Board,170.2294,1723.7412,over_limit
+SBJT,Central Silk Board,SBJT_B,58cclAcl,Central Silk Board,191.243,1957.3196,over_limit
+SBJT,Central Silk Board,SBJT_B,Mzuvo4eN,Central Silk Board,224.8575,,no_path_within_search
+SBJT,Central Silk Board,SBJT_B,htafGlrW,Central Silk Board,305.5241,,no_path_within_search
+SBJT,Central Silk Board,SBJT_B,lBIC04me,Central Silk Board,39.1021,197.66,connected
+SBJT,Central Silk Board,SBJT_B,p4PwnGUN,Central Silk Board,310.6503,,no_path_within_search
+SBJT,Central Silk Board,SBJT_B,qg3wD8Qt,Central Silk Board,309.8915,,no_path_within_search
+SBJT,Central Silk Board,SBJT_B,qih5mR2N,Central Silk Board,45.69,1865.8058,over_limit
+SBJT,Central Silk Board,SBJT_C,58cclAcl,Central Silk Board,173.7143,489.4215,over_limit
+SBJT,Central Silk Board,SBJT_C,Mzuvo4eN,Central Silk Board,208.566,,no_path_within_search
+SBJT,Central Silk Board,SBJT_C,htafGlrW,Central Silk Board,316.6113,,no_path_within_search
+SBJT,Central Silk Board,SBJT_C,lBIC04me,Central Silk Board,39.7082,1901.4703,over_limit
+SBJT,Central Silk Board,SBJT_C,p4PwnGUN,Central Silk Board,307.0111,,no_path_within_search
+SBJT,Central Silk Board,SBJT_C,qg3wD8Qt,Central Silk Board,301.6072,,no_path_within_search
+SBJT,Central Silk Board,SBJT_C,qih5mR2N,Central Silk Board,33.6438,44.9892,connected
+SBJT,Central Silk Board,SBJT_C,sxeel7cJ,Madivala,381.9595,,no_path_within_search
+HSRL,Bommanahalli,HSRL_A,9XBe7tti,Roopena Agrahara,118.2637,140.5791,connected
+HSRL,Bommanahalli,HSRL_A,eTgKvMcu,Roopena Agrahara,115.5253,,no_path_within_search
+HSRL,Bommanahalli,HSRL_A,lBmam8mR,Roopena Agrahara,170.9879,,no_path_within_search
+HSRL,Bommanahalli,HSRL_A,p7bZdeDT,Roopena Agrahara,139.1695,,no_path_within_search
+HSRL,Bommanahalli,HSRL_A,qCY0dlDO,Roopena Agrahara,111.2127,,no_path_within_search
+HSRL,Bommanahalli,HSRL_A,vTBAAfUC,Roopena Agrahara,150.1016,1128.4438,over_limit
+OFDC,Hongasandra,OFDC_E,1AIn9bVM,Hongasandra Metro Station,81.6589,,no_path_within_search
+OFDC,Hongasandra,OFDC_E,9MDaqwNs,CS-Bommanahalli Bosch,104.0683,,no_path_within_search
+OFDC,Hongasandra,OFDC_E,IieNGQyu,Hongasandra Metro Station,77.4662,,no_path_within_search
+OFDC,Hongasandra,OFDC_E,ce7KjMVI,Bommanahalli Hosur Road,337.533,,no_path_within_search
+OFDC,Hongasandra,OFDC_E,nEOerMDF,Bommanahalli Hosur Road,336.0004,,no_path_within_search
+OFDC,Hongasandra,OFDC_E_2,1AIn9bVM,Hongasandra Metro Station,54.745,1452.1924,over_limit
+OFDC,Hongasandra,OFDC_E_2,9MDaqwNs,CS-Bommanahalli Bosch,79.23,,no_path_within_search
+OFDC,Hongasandra,OFDC_E_2,IieNGQyu,Hongasandra Metro Station,15.2035,178.644,connected
+MSRN,Kudlu Gate,MSRN_E,Ap6GSzdt,Kudlu Gate,143.7968,,no_path_within_search
+MSRN,Kudlu Gate,MSRN_E,IL1ELkUm,Kudlu Gate,55.1489,217.4509,connected
+MSRN,Kudlu Gate,MSRN_E,IS09yJgJ,Kudlu Gate,17.6987,23.2949,connected
+MSRN,Kudlu Gate,MSRN_E,QuTs49QA,Kudlu Gate,69.9485,,no_path_within_search
+MSRN,Kudlu Gate,MSRN_E,YmJhN7oE,Kudlu Gate,45.2762,209.4533,connected
+MSRN,Kudlu Gate,MSRN_E,kFYowhOF,Kudlu Gate,165.2296,,no_path_within_search
+MSRN,Kudlu Gate,MSRN_E_2,Ap6GSzdt,Kudlu Gate,92.4498,,no_path_within_search
+MSRN,Kudlu Gate,MSRN_E_2,IL1ELkUm,Kudlu Gate,52.1332,,no_path_within_search
+MSRN,Kudlu Gate,MSRN_E_2,IS09yJgJ,Kudlu Gate,54.4143,,no_path_within_search
+MSRN,Kudlu Gate,MSRN_E_2,QuTs49QA,Kudlu Gate,62.7273,,no_path_within_search
+MSRN,Kudlu Gate,MSRN_E_2,YmJhN7oE,Kudlu Gate,46.1014,,no_path_within_search
+MSRN,Kudlu Gate,MSRN_E_2,kFYowhOF,Kudlu Gate,111.9207,,no_path_within_search
+CKBR,Singasandra,CKBR_E,GdsOUoU9,Singasandra Metro Station,74.7599,,no_path_within_search
+CKBR,Singasandra,CKBR_E,H8HJEODi,Singasandra Metro Station Arrival,147.2866,,no_path_within_search
+CKBR,Singasandra,CKBR_E,cjbM4hJD,Singasandra,339.9145,,no_path_within_search
+CKBR,Singasandra,CKBR_E,nwFiVnZT,Singasandra Metro Station,80.2491,,no_path_within_search
+CKBR,Singasandra,CKBR_E,oAFmUg9S,Singasandra,346.3761,,no_path_within_search
+CKBR,Singasandra,CKBR_E,pwrIEHuf,Singasandra Metro Station Departure,141.7985,,no_path_within_search
+CKBR,Singasandra,CKBR_E_2,GdsOUoU9,Singasandra Metro Station,57.4382,,no_path_within_search
+CKBR,Singasandra,CKBR_E_2,H8HJEODi,Singasandra Metro Station Arrival,77.9482,95.6402,connected
+CKBR,Singasandra,CKBR_E_2,cjbM4hJD,Singasandra,271.204,319.9463,connected
+CKBR,Singasandra,CKBR_E_2,nwFiVnZT,Singasandra Metro Station,14.5295,20.9816,connected
+CKBR,Singasandra,CKBR_E_2,oAFmUg9S,Singasandra,278.4971,,no_path_within_search
+CKBR,Singasandra,CKBR_E_2,pwrIEHuf,Singasandra Metro Station Departure,72.451,98.5064,connected
+BSRD,Hosa Road,BSRD_E,06KyC38b,Hosa Road Metro Station Arrival (MF-22EA),59.089,,no_path_within_search
+BSRD,Hosa Road,BSRD_E,8j5HtmfV,CS-Hosa Road,69.5998,,no_path_within_search
+BSRD,Hosa Road,BSRD_E,8lSdHRb6,Ambedkar Circle CK Nagara,158.8517,,no_path_within_search
+BSRD,Hosa Road,BSRD_E,BI0tB9ZI,Hosa Road FLY,41.0401,,no_path_within_search
+BSRD,Hosa Road,BSRD_E,GSqOVs1y,Hosa Road,104.8273,,no_path_within_search
+BSRD,Hosa Road,BSRD_E,K7KRCTAH,Ambedkar Circle CK Nagara,153.5974,,no_path_within_search
+BSRD,Hosa Road,BSRD_E,Lado2CCc,Hosa Road Metro Station,10.6415,,no_path_within_search
+BSRD,Hosa Road,BSRD_E,R4DTZDq7,Hosa Road Metro Station Arrival (MF-22E),103.5517,,no_path_within_search
+BSRD,Hosa Road,BSRD_E,coHw3alQ,Hosa Road FLY,155.2386,,no_path_within_search
+BSRD,Hosa Road,BSRD_E,gLMVi9ln,Hosa Road,143.6354,,no_path_within_search
+BSRD,Hosa Road,BSRD_E,u7EMFJGE,Hosa Road Metro Station,62.9266,,no_path_within_search
+BSRD,Hosa Road,BSRD_E_2,06KyC38b,Hosa Road Metro Station Arrival (MF-22EA),128.277,146.6639,connected
+BSRD,Hosa Road,BSRD_E_2,8j5HtmfV,CS-Hosa Road,128.9546,,no_path_within_search
+BSRD,Hosa Road,BSRD_E_2,8lSdHRb6,Ambedkar Circle CK Nagara,195.6764,,no_path_within_search
+BSRD,Hosa Road,BSRD_E_2,BI0tB9ZI,Hosa Road FLY,77.3757,,no_path_within_search
+BSRD,Hosa Road,BSRD_E_2,GSqOVs1y,Hosa Road,157.0207,,no_path_within_search
+BSRD,Hosa Road,BSRD_E_2,K7KRCTAH,Ambedkar Circle CK Nagara,191.2189,,no_path_within_search
+BSRD,Hosa Road,BSRD_E_2,Lado2CCc,Hosa Road Metro Station,73.5783,262.765,connected
+BSRD,Hosa Road,BSRD_E_2,R4DTZDq7,Hosa Road Metro Station Arrival (MF-22E),63.122,,no_path_within_search
+BSRD,Hosa Road,BSRD_E_2,coHw3alQ,Hosa Road FLY,224.3628,252.0668,connected
+BSRD,Hosa Road,BSRD_E_2,gLMVi9ln,Hosa Road,192.4701,,no_path_within_search
+BSRD,Hosa Road,BSRD_E_2,u7EMFJGE,Hosa Road Metro Station,76.2783,,no_path_within_search
+HOSR,Beratena Agrahara,HOSR_E,PEqfZPCI,Beratena Agrahara Metro Station,70.2636,,no_path_within_search
+HOSR,Beratena Agrahara,HOSR_E,cArpdDC2,Beratena Agrahara Metro Station,44.4972,,no_path_within_search
+HOSR,Beratena Agrahara,HOSR_E_2,PEqfZPCI,Beratena Agrahara Metro Station,57.857,,no_path_within_search
+HOSR,Beratena Agrahara,HOSR_E_2,cArpdDC2,Beratena Agrahara Metro Station,28.1246,36.0885,connected
+ETCT,Electronic City,ETCT_A,BOfJzUhd,PESCE College Electronic City,288.6698,,no_path_within_search
+ETCT,Electronic City,ETCT_A,BjUwN5Yg,PESCE College Electronic City,334.8982,445.1412,over_limit
+ETCT,Electronic City,ETCT_A,TcVhr8Aj,Konappana Agarhara,109.5347,156.286,connected
+ETCT,Electronic City,ETCT_A,ZzOQEW8E,Konappana Agarhara,70.3075,133.6072,connected
+ETCT,Electronic City,ETCT_A,cPOwYSRK,Konappana Agarhara,102.5252,117.2566,connected
+ETCT,Electronic City,ETCT_A,dOse30UX,Konappana Agarhara,125.8709,,no_path_within_search
+ETCT,Electronic City,ETCT_A,kdUjAtLH,Konappana Agarhara,172.5409,,no_path_within_search
+ETCT,Electronic City,ETCT_B,BOfJzUhd,PESCE College Electronic City,392.9635,,no_path_within_search
+ETCT,Electronic City,ETCT_B,TcVhr8Aj,Konappana Agarhara,44.9996,,no_path_within_search
+ETCT,Electronic City,ETCT_B,ZzOQEW8E,Konappana Agarhara,48.5892,,no_path_within_search
+ETCT,Electronic City,ETCT_B,cPOwYSRK,Konappana Agarhara,8.9945,,no_path_within_search
+ETCT,Electronic City,ETCT_B,dOse30UX,Konappana Agarhara,59.4706,,no_path_within_search
+ETCT,Electronic City,ETCT_B,kdUjAtLH,Konappana Agarhara,69.057,,no_path_within_search
+ETCT,Electronic City,ETCT_B_2,BOfJzUhd,PESCE College Electronic City,351.2468,,no_path_within_search
+ETCT,Electronic City,ETCT_B_2,TcVhr8Aj,Konappana Agarhara,51.6509,,no_path_within_search
+ETCT,Electronic City,ETCT_B_2,ZzOQEW8E,Konappana Agarhara,17.245,,no_path_within_search
+ETCT,Electronic City,ETCT_B_2,cPOwYSRK,Konappana Agarhara,34.1013,,no_path_within_search
+ETCT,Electronic City,ETCT_B_2,dOse30UX,Konappana Agarhara,70.5918,,no_path_within_search
+ETCT,Electronic City,ETCT_B_2,kdUjAtLH,Konappana Agarhara,105.9456,,no_path_within_search
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_A,2JFlOXfa,Electronic City,148.8398,242.6815,connected
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_A,5X5TGqzP,Electronic City,160.1174,,no_path_within_search
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_A,5mXUmlwg,Electronic City,56.6828,87.7474,connected
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_A,CIsLdsFm,Electronic City,29.0491,54.6815,connected
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_A,F8Ad3SAa,Electronic City,94.3304,130.6518,connected
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_A,HVoUk1wn,Electronic City,163.0574,328.3204,connected
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_A,JARYKzwG,ELC Toll Point (Volvo),108.8517,207.3641,connected
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_A,K3VN7rxP,DEPOT-19 Gate,132.784,,no_path_within_search
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_A,Nmv7z4wk,CS-Electronic City,175.4311,,no_path_within_search
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_A,dXvOFtBC,Electronic City Toll,314.65,410.0255,over_limit
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_A,kDjlBrih,ELC Toll Point,134.058,239.0021,connected
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_A,nxCqxa0g,Default Stage,136.6945,,no_path_within_search
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_A,pTBJM3v1,Electronic City,162.172,,no_path_within_search
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_B,2JFlOXfa,Electronic City,54.4331,156.8113,connected
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_B,5X5TGqzP,Electronic City,255.4673,,no_path_within_search
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_B,5mXUmlwg,Electronic City,165.7592,181.2916,connected
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_B,CIsLdsFm,Electronic City,135.3249,146.5482,connected
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_B,F8Ad3SAa,Electronic City,195.6961,224.196,connected
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_B,HVoUk1wn,Electronic City,82.1702,158.1094,connected
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_B,JARYKzwG,ELC Toll Point (Volvo),72.7405,236.1202,connected
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_B,K3VN7rxP,DEPOT-19 Gate,133.8283,,no_path_within_search
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_B,Nmv7z4wk,CS-Electronic City,271.0991,,no_path_within_search
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_B,dXvOFtBC,Electronic City Toll,358.566,503.5696,over_limit
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_B,kDjlBrih,ELC Toll Point,71.7195,210.4035,connected
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_B,nxCqxa0g,Default Stage,233.3625,,no_path_within_search
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_B,pTBJM3v1,Electronic City,262.8313,,no_path_within_search
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_C,2JFlOXfa,Electronic City,159.7037,,no_path_within_search
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_C,5X5TGqzP,Electronic City,126.0953,,no_path_within_search
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_C,5mXUmlwg,Electronic City,47.8055,,no_path_within_search
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_C,CIsLdsFm,Electronic City,22.2395,,no_path_within_search
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_C,F8Ad3SAa,Electronic City,64.3318,,no_path_within_search
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_C,HVoUk1wn,Electronic City,166.9628,,no_path_within_search
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_C,JARYKzwG,ELC Toll Point (Volvo),107.0099,,no_path_within_search
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_C,K3VN7rxP,DEPOT-19 Gate,111.3779,,no_path_within_search
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_C,Nmv7z4wk,CS-Electronic City,141.7015,,no_path_within_search
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_C,dXvOFtBC,Electronic City Toll,345.4256,,no_path_within_search
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_C,kDjlBrih,ELC Toll Point,135.3768,,no_path_within_search
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_C,nxCqxa0g,Default Stage,103.1921,,no_path_within_search
+ECTN,Infosys Foundation Konappana Agrahara,ECTN_C,pTBJM3v1,Electronic City,131.6413,,no_path_within_search
+HSKR,Huskur Road,HSKR_A,Ow96zQKr,Veerasandra Hosur Road,199.3927,,no_path_within_search
+HSKR,Huskur Road,HSKR_A,U3uily6K,Huskur Gate (Hosur Road),287.9269,,no_path_within_search
+HSKR,Huskur Road,HSKR_A,gTXGY94B,Huskur Gate (Hosur Road),301.2724,,no_path_within_search
+HSKR,Huskur Road,HSKR_A,hJXilkKA,Huskur Gate (Hosur Road),292.3572,320.2418,connected
+HSKR,Huskur Road,HSKR_A,iHOZZEol,Huskur Gate (Hosur Road),297.6894,,no_path_within_search
+HSKR,Huskur Road,HSKR_A,yAzsql1G,Veerasandra Hosur Road,231.1909,263.479,connected
+HSKR,Huskur Road,HSKR_B,Ow96zQKr,Veerasandra Hosur Road,129.557,147.8882,connected
+HSKR,Huskur Road,HSKR_B,U3uily6K,Huskur Gate (Hosur Road),356.1467,408.9551,over_limit
+HSKR,Huskur Road,HSKR_B,gTXGY94B,Huskur Gate (Hosur Road),373.8572,385.5337,connected
+HSKR,Huskur Road,HSKR_B,hJXilkKA,Huskur Gate (Hosur Road),369.8339,,no_path_within_search
+HSKR,Huskur Road,HSKR_B,iHOZZEol,Huskur Gate (Hosur Road),369.8644,382.3173,connected
+HSKR,Huskur Road,HSKR_B,yAzsql1G,Veerasandra Hosur Road,168.9525,,no_path_within_search
+HBGI,Biocon Hebbagodi,HBGI_E,HnH2XdEb,Hebbagodi,378.88,395.6468,connected
+HBGI,Biocon Hebbagodi,HBGI_E,LGrTZ14n,Hebbagodi,191.2249,,no_path_within_search
+HBGI,Biocon Hebbagodi,HBGI_E,NjDC1NGW,Biocon Hebbagodi Metro Station,30.813,223.362,connected
+BMSD,Delta Electronics Bommasandra,BMSD_A,2NsuivxR,Bommasandra,149.8639,192.2943,connected
+BMSD,Delta Electronics Bommasandra,BMSD_A,CHohRW4a,Bommasandra,29.2909,34.7656,connected
+BMSD,Delta Electronics Bommasandra,BMSD_A,CXv2jOgc,Bommasandra,44.9846,62.9014,connected
+BMSD,Delta Electronics Bommasandra,BMSD_A,NwaaqDRQ,Bommasandra,92.1534,128.6208,connected
+BMSD,Delta Electronics Bommasandra,BMSD_A,S2rofLFo,Bommasandra,137.5645,169.0345,connected
+BMSD,Delta Electronics Bommasandra,BMSD_A,TYb1v63o,CS-Bommasandra Canara Bank,265.4628,453.9179,over_limit
+BMSD,Delta Electronics Bommasandra,BMSD_A,WG28VS5K,Bommasandra,236.1487,422.5077,over_limit
+BMSD,Delta Electronics Bommasandra,BMSD_A,YbTOkXqz,Bommasandra,235.9079,254.2508,connected
+BMSD,Delta Electronics Bommasandra,BMSD_A_2,2NsuivxR,Bommasandra,142.8619,174.7246,connected
+BMSD,Delta Electronics Bommasandra,BMSD_A_2,CHohRW4a,Bommasandra,3.6531,8.1233,connected
+BMSD,Delta Electronics Bommasandra,BMSD_A_2,CXv2jOgc,Bommasandra,27.6513,36.2592,connected
+BMSD,Delta Electronics Bommasandra,BMSD_A_2,NwaaqDRQ,Bommasandra,99.965,144.4777,connected
+BMSD,Delta Electronics Bommasandra,BMSD_A_2,S2rofLFo,Bommasandra,125.6635,149.9729,connected
+BMSD,Delta Electronics Bommasandra,BMSD_A_2,TYb1v63o,CS-Bommasandra Canara Bank,252.2303,427.2756,over_limit
+BMSD,Delta Electronics Bommasandra,BMSD_A_2,WG28VS5K,Bommasandra,223.6094,395.8655,connected
+BMSD,Delta Electronics Bommasandra,BMSD_A_2,YbTOkXqz,Bommasandra,234.5763,239.9669,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_E,2ijQrQQM,Mysore Bank,277.313,390.2487,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_E,BSySKM8k,Maharani College,306.3754,561.9706,over_limit
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_E,N6xavFd9,KR Circle,161.3778,206.792,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_E,UKpOoHxt,KR Circle,211.4258,533.7499,over_limit
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_E,WLHx2HyI,KR Circle,213.2009,342.8194,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_E,dNdptEHm,Mysore Bank,368.6787,538.1359,over_limit
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_E,lhDK6A3Z,Mysore Bank,285.0725,397.7645,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_E,pUMA9k1M,Maharani College,295.1936,525.7255,over_limit
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_E,tmR5kbqc,Mysore Bank,281.5438,391.0804,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_E,vDrxvgQv,Mysore Bank,355.7797,597.1736,over_limit
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_E,wCCCZLG1,Mysore Bank,318.1888,694.839,over_limit
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_A,2ijQrQQM,Mysore Bank,293.9934,317.3069,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_A,BSySKM8k,Maharani College,262.6631,499.5298,over_limit
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_A,N6xavFd9,KR Circle,148.5283,228.5138,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_A,UKpOoHxt,KR Circle,242.9499,499.7645,over_limit
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_A,WLHx2HyI,KR Circle,198.0294,210.4161,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_A,dNdptEHm,Mysore Bank,393.7044,484.5159,over_limit
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_A,lhDK6A3Z,Mysore Bank,301.8692,324.8227,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_A,pUMA9k1M,Maharani College,250.3292,448.5545,over_limit
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_A,tmR5kbqc,Mysore Bank,299.7585,330.305,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_A,vDrxvgQv,Mysore Bank,361.4837,514.6292,over_limit
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_A,wCCCZLG1,Mysore Bank,313.3444,612.2945,over_limit
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_C,2ijQrQQM,Mysore Bank,57.4871,70.8158,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_C,N6xavFd9,KR Circle,383.3419,418.4138,over_limit
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_C,UKpOoHxt,KR Circle,398.8299,745.3717,over_limit
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_C,dNdptEHm,Mysore Bank,150.3321,217.2523,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_C,lhDK6A3Z,Mysore Bank,64.6634,78.3316,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_C,tmR5kbqc,Mysore Bank,59.7448,71.4814,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_C,vDrxvgQv,Mysore Bank,152.1177,277.7408,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_C,wCCCZLG1,Mysore Bank,155.7881,375.4061,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_D,2ijQrQQM,Mysore Bank,57.2998,72.159,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_D,N6xavFd9,KR Circle,384.9227,418.1191,over_limit
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_D,dNdptEHm,Mysore Bank,166.8009,240.6492,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_D,lhDK6A3Z,Mysore Bank,64.8691,79.6748,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_D,tmR5kbqc,Mysore Bank,65.3724,85.1849,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_D,vDrxvgQv,Mysore Bank,129.799,269.4557,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_D,wCCCZLG1,Mysore Bank,117.667,367.121,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_E_2,2ijQrQQM,Mysore Bank,113.3466,130.4428,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_E_2,N6xavFd9,KR Circle,326.8424,353.1859,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_E_2,UKpOoHxt,KR Circle,367.7937,679.8475,over_limit
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_E_2,WLHx2HyI,KR Circle,377.8138,394.5737,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_E_2,dNdptEHm,Mysore Bank,218.7763,298.9329,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_E_2,lhDK6A3Z,Mysore Bank,121.1851,137.9586,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_E_2,tmR5kbqc,Mysore Bank,119.9914,143.4687,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_E_2,vDrxvgQv,Mysore Bank,184.753,327.765,connected
+VSWA,"Sir M. Visvesvaraya Stn., Central College",VSWA_E_2,wCCCZLG1,Mysore Bank,155.3801,425.4304,over_limit
+VDSA,"Dr. B. R. Ambedkar Station, Vidhana Soudha",VDSA_A,1YoosDHS,Vidhana Soudha Karnataka High Court,321.8462,383.2027,connected
+VDSA,"Dr. B. R. Ambedkar Station, Vidhana Soudha",VDSA_A,8QJ417QS,Vidhana Soudha Karnataka High Court,233.2082,389.4974,connected
+VDSA,"Dr. B. R. Ambedkar Station, Vidhana Soudha",VDSA_A,BqJzspw7,Raj Bhavan,355.8775,757.254,over_limit
+VDSA,"Dr. B. R. Ambedkar Station, Vidhana Soudha",VDSA_A,CDxEyP2m,Raj Bhavan,333.2419,608.882,over_limit
+VDSA,"Dr. B. R. Ambedkar Station, Vidhana Soudha",VDSA_A,Y4am137a,Vidhana Soudha Karnataka High Court,208.8684,370.8489,connected
+VDSA,"Dr. B. R. Ambedkar Station, Vidhana Soudha",VDSA_A,ozdNYB8l,Vidhana Soudha Karnataka High Court,252.7116,484.1806,over_limit
+VDSA,"Dr. B. R. Ambedkar Station, Vidhana Soudha",VDSA_A,yLyfxB8x,Vidhana Soudha Karnataka High Court,36.4668,547.7815,over_limit
+VDSA,"Dr. B. R. Ambedkar Station, Vidhana Soudha",VDSA_B,1YoosDHS,Vidhana Soudha Karnataka High Court,374.555,966.8788,over_limit
+VDSA,"Dr. B. R. Ambedkar Station, Vidhana Soudha",VDSA_B,8QJ417QS,Vidhana Soudha Karnataka High Court,289.7411,865.3584,over_limit
+VDSA,"Dr. B. R. Ambedkar Station, Vidhana Soudha",VDSA_B,Y4am137a,Vidhana Soudha Karnataka High Court,269.478,851.3382,over_limit
+VDSA,"Dr. B. R. Ambedkar Station, Vidhana Soudha",VDSA_B,ozdNYB8l,Vidhana Soudha Karnataka High Court,189.0581,208.1393,connected
+VDSA,"Dr. B. R. Ambedkar Station, Vidhana Soudha",VDSA_B,yLyfxB8x,Vidhana Soudha Karnataka High Court,95.5268,674.6712,over_limit
+VDSA,"Dr. B. R. Ambedkar Station, Vidhana Soudha",VDSA_C,8QJ417QS,Vidhana Soudha Karnataka High Court,325.7454,831.0163,over_limit
+VDSA,"Dr. B. R. Ambedkar Station, Vidhana Soudha",VDSA_C,Y4am137a,Vidhana Soudha Karnataka High Court,305.3443,816.9962,over_limit
+VDSA,"Dr. B. R. Ambedkar Station, Vidhana Soudha",VDSA_C,ozdNYB8l,Vidhana Soudha Karnataka High Court,153.0777,173.7972,connected
+VDSA,"Dr. B. R. Ambedkar Station, Vidhana Soudha",VDSA_C,yLyfxB8x,Vidhana Soudha Karnataka High Court,130.417,640.3291,over_limit
+VDSA,"Dr. B. R. Ambedkar Station, Vidhana Soudha",VDSA_D,E4tEna88,MS Building,215.2624,243.1622,connected
+VDSA,"Dr. B. R. Ambedkar Station, Vidhana Soudha",VDSA_D,ozdNYB8l,Vidhana Soudha Karnataka High Court,74.8889,98.5321,connected
+VDSA,"Dr. B. R. Ambedkar Station, Vidhana Soudha",VDSA_D,yLyfxB8x,Vidhana Soudha Karnataka High Court,355.5164,412.1799,over_limit
+VDSA,"Dr. B. R. Ambedkar Station, Vidhana Soudha",VDSA_E,E4tEna88,MS Building,151.4827,227.7014,connected
+VDSA,"Dr. B. R. Ambedkar Station, Vidhana Soudha",VDSA_E,ozdNYB8l,Vidhana Soudha Karnataka High Court,131.1442,185.8805,connected
+CBPK,Cubbon Park,CBPK_A,1YoosDHS,Vidhana Soudha Karnataka High Court,370.4144,411.636,over_limit
+CBPK,Cubbon Park,CBPK_A,2OVv3WNB,Cubbon Park Metro Station,10.8328,30.4415,connected
+CBPK,Cubbon Park,CBPK_A,2lKVuu9j,Cubbon Park Metro Station,9.133,26.1347,connected
+CBPK,Cubbon Park,CBPK_A,A2p1HMab,Indian Express,383.775,465.1707,over_limit
+CBPK,Cubbon Park,CBPK_A,AF3TJDXS,Indian Express,397.3981,467.3128,over_limit
+CBPK,Cubbon Park,CBPK_A,DA288itm,Indian Express,378.1108,524.846,over_limit
+CBPK,Cubbon Park,CBPK_A,QKnCa8fq,MG Statue,373.5451,556.2966,over_limit
+CBPK,Cubbon Park,CBPK_A,RykV34ZA,Indian Express,367.5439,565.6845,over_limit
+CBPK,Cubbon Park,CBPK_A,o7DnMsaJ,Cubbon Park Metro Station,133.5597,156.3466,connected
+CBPK,Cubbon Park,CBPK_A,sGRP19iw,Indian Express,366.1305,452.6831,over_limit
+CBPK,Cubbon Park,CBPK_A,x4l8ZWho,Cubbon Park Metro Station,124.6398,194.7563,connected
+CBPK,Cubbon Park,CBPK_B,1YoosDHS,Vidhana Soudha Karnataka High Court,349.7219,,no_path_within_search
+CBPK,Cubbon Park,CBPK_B,2OVv3WNB,Cubbon Park Metro Station,60.9898,,no_path_within_search
+CBPK,Cubbon Park,CBPK_B,2lKVuu9j,Cubbon Park Metro Station,63.8592,,no_path_within_search
+CBPK,Cubbon Park,CBPK_B,QKnCa8fq,MG Statue,328.8882,,no_path_within_search
+CBPK,Cubbon Park,CBPK_B,kqFVlZGq,MG Statue,377.3412,,no_path_within_search
+CBPK,Cubbon Park,CBPK_B,o7DnMsaJ,Cubbon Park Metro Station,131.058,,no_path_within_search
+CBPK,Cubbon Park,CBPK_B,x4l8ZWho,Cubbon Park Metro Station,101.5041,,no_path_within_search
+CBPK,Cubbon Park,CBPK_C,1YoosDHS,Vidhana Soudha Karnataka High Court,217.9949,238.157,connected
+CBPK,Cubbon Park,CBPK_C,2OVv3WNB,Cubbon Park Metro Station,150.9465,190.9452,connected
+CBPK,Cubbon Park,CBPK_C,2lKVuu9j,Cubbon Park Metro Station,155.1962,194.6307,connected
+CBPK,Cubbon Park,CBPK_C,8QJ417QS,Vidhana Soudha Karnataka High Court,284.7292,330.1432,connected
+CBPK,Cubbon Park,CBPK_C,A2p1HMab,Indian Express,339.0503,425.8584,over_limit
+CBPK,Cubbon Park,CBPK_C,AF3TJDXS,Indian Express,361.9293,481.0243,over_limit
+CBPK,Cubbon Park,CBPK_C,DA288itm,Indian Express,298.7782,485.5337,over_limit
+CBPK,Cubbon Park,CBPK_C,Dj1kiVyI,Indian Express,326.2259,528.7814,over_limit
+CBPK,Cubbon Park,CBPK_C,RykV34ZA,Indian Express,373.5053,592.6667,over_limit
+CBPK,Cubbon Park,CBPK_C,Y4am137a,Vidhana Soudha Karnataka High Court,314.6242,368.5225,connected
+CBPK,Cubbon Park,CBPK_C,o7DnMsaJ,Cubbon Park Metro Station,39.2625,107.4882,connected
+CBPK,Cubbon Park,CBPK_C,sGRP19iw,Indian Express,331.9348,424.331,over_limit
+CBPK,Cubbon Park,CBPK_C,x4l8ZWho,Cubbon Park Metro Station,32.8498,57.2631,connected
+CBPK,Cubbon Park,CBPK_D,1YoosDHS,Vidhana Soudha Karnataka High Court,174.4624,,no_path_within_search
+CBPK,Cubbon Park,CBPK_D,2OVv3WNB,Cubbon Park Metro Station,194.5871,,no_path_within_search
+CBPK,Cubbon Park,CBPK_D,2lKVuu9j,Cubbon Park Metro Station,198.8168,,no_path_within_search
+CBPK,Cubbon Park,CBPK_D,8QJ417QS,Vidhana Soudha Karnataka High Court,241.4795,,no_path_within_search
+CBPK,Cubbon Park,CBPK_D,A2p1HMab,Indian Express,331.573,,no_path_within_search
+CBPK,Cubbon Park,CBPK_D,AF3TJDXS,Indian Express,356.5852,,no_path_within_search
+CBPK,Cubbon Park,CBPK_D,DA288itm,Indian Express,281.1742,,no_path_within_search
+CBPK,Cubbon Park,CBPK_D,Dj1kiVyI,Indian Express,308.8692,,no_path_within_search
+CBPK,Cubbon Park,CBPK_D,RykV34ZA,Indian Express,379.9871,,no_path_within_search
+CBPK,Cubbon Park,CBPK_D,Y4am137a,Vidhana Soudha Karnataka High Court,271.511,,no_path_within_search
+CBPK,Cubbon Park,CBPK_D,o7DnMsaJ,Cubbon Park Metro Station,72.294,,no_path_within_search
+CBPK,Cubbon Park,CBPK_D,sGRP19iw,Indian Express,328.0309,,no_path_within_search
+CBPK,Cubbon Park,CBPK_D,x4l8ZWho,Cubbon Park Metro Station,76.3803,,no_path_within_search
+CBPK,Cubbon Park,CBPK_E,1YoosDHS,Vidhana Soudha Karnataka High Court,145.0491,,no_path_within_search
+CBPK,Cubbon Park,CBPK_E,2OVv3WNB,Cubbon Park Metro Station,235.4581,,no_path_within_search
+CBPK,Cubbon Park,CBPK_E,2lKVuu9j,Cubbon Park Metro Station,239.2197,,no_path_within_search
+CBPK,Cubbon Park,CBPK_E,8QJ417QS,Vidhana Soudha Karnataka High Court,229.2741,,no_path_within_search
+CBPK,Cubbon Park,CBPK_E,A2p1HMab,Indian Express,263.1759,,no_path_within_search
+CBPK,Cubbon Park,CBPK_E,AF3TJDXS,Indian Express,289.7179,,no_path_within_search
+CBPK,Cubbon Park,CBPK_E,DA288itm,Indian Express,206.9048,,no_path_within_search
+CBPK,Cubbon Park,CBPK_E,Dj1kiVyI,Indian Express,234.567,,no_path_within_search
+CBPK,Cubbon Park,CBPK_E,RykV34ZA,Indian Express,325.7331,,no_path_within_search
+CBPK,Cubbon Park,CBPK_E,Y4am137a,Vidhana Soudha Karnataka High Court,259.3938,,no_path_within_search
+CBPK,Cubbon Park,CBPK_E,o7DnMsaJ,Cubbon Park Metro Station,104.7066,,no_path_within_search
+CBPK,Cubbon Park,CBPK_E,sGRP19iw,Indian Express,262.9265,,no_path_within_search
+CBPK,Cubbon Park,CBPK_E,x4l8ZWho,Cubbon Park Metro Station,132.8048,,no_path_within_search
+CBPK,Cubbon Park,CBPK_F,1YoosDHS,Vidhana Soudha Karnataka High Court,138.1451,143.0684,connected
+CBPK,Cubbon Park,CBPK_F,2OVv3WNB,Cubbon Park Metro Station,229.3169,261.9706,connected
+CBPK,Cubbon Park,CBPK_F,2lKVuu9j,Cubbon Park Metro Station,233.412,265.6561,connected
+CBPK,Cubbon Park,CBPK_F,8QJ417QS,Vidhana Soudha Karnataka High Court,212.7702,247.4134,connected
+CBPK,Cubbon Park,CBPK_F,A2p1HMab,Indian Express,306.6586,345.0531,connected
+CBPK,Cubbon Park,CBPK_F,AF3TJDXS,Indian Express,333.1435,400.219,over_limit
+CBPK,Cubbon Park,CBPK_F,DA288itm,Indian Express,248.9738,404.7284,over_limit
+CBPK,Cubbon Park,CBPK_F,Dj1kiVyI,Indian Express,276.5435,447.9761,over_limit
+CBPK,Cubbon Park,CBPK_F,RykV34ZA,Indian Express,366.6983,511.8614,over_limit
+CBPK,Cubbon Park,CBPK_F,Y4am137a,Vidhana Soudha Karnataka High Court,243.1708,282.2673,connected
+CBPK,Cubbon Park,CBPK_F,o7DnMsaJ,Cubbon Park Metro Station,99.6023,173.0853,connected
+CBPK,Cubbon Park,CBPK_F,sGRP19iw,Indian Express,306.162,343.5257,connected
+CBPK,Cubbon Park,CBPK_F,x4l8ZWho,Cubbon Park Metro Station,114.8256,128.2885,connected
+CBPK,Cubbon Park,CBPK_F,yLyfxB8x,Vidhana Soudha Karnataka High Court,387.2448,459.1999,over_limit
+CBPK,Cubbon Park,CBPK_G,1YoosDHS,Vidhana Soudha Karnataka High Court,236.9388,289.0855,connected
+CBPK,Cubbon Park,CBPK_G,2OVv3WNB,Cubbon Park Metro Station,136.2074,162.7974,connected
+CBPK,Cubbon Park,CBPK_G,2lKVuu9j,Cubbon Park Metro Station,139.9153,166.483,connected
+CBPK,Cubbon Park,CBPK_G,8QJ417QS,Vidhana Soudha Karnataka High Court,313.1081,393.4305,connected
+CBPK,Cubbon Park,CBPK_G,A2p1HMab,Indian Express,298.0191,311.8014,connected
+CBPK,Cubbon Park,CBPK_G,AF3TJDXS,Indian Express,319.1191,366.9673,connected
+CBPK,Cubbon Park,CBPK_G,DA288itm,Indian Express,267.5015,371.4767,connected
+CBPK,Cubbon Park,CBPK_G,Dj1kiVyI,Indian Express,294.1853,414.7244,over_limit
+CBPK,Cubbon Park,CBPK_G,RykV34ZA,Indian Express,324.2504,478.6097,over_limit
+CBPK,Cubbon Park,CBPK_G,Y4am137a,Vidhana Soudha Karnataka High Court,343.488,428.2844,over_limit
+CBPK,Cubbon Park,CBPK_G,o7DnMsaJ,Cubbon Park Metro Station,14.5154,49.1728,connected
+CBPK,Cubbon Park,CBPK_G,sGRP19iw,Indian Express,288.4147,310.274,connected
+CBPK,Cubbon Park,CBPK_G,x4l8ZWho,Cubbon Park Metro Station,55.2981,153.9486,connected
+MAGR,Mahatma Gandhi Road,MAGR_A,7yd0M6Ns,Maniksha Parade Ground,240.3704,505.2415,over_limit
+MAGR,Mahatma Gandhi Road,MAGR_A,8ivUqjPG,MG Road Metro Station,27.9748,386.7687,connected
+MAGR,Mahatma Gandhi Road,MAGR_A,DlV7v13T,Maniksha Parade Ground,253.4548,560.8826,over_limit
+MAGR,Mahatma Gandhi Road,MAGR_A,xq4LPkQo,MG Road Metro Station,26.915,,no_path_within_search
+MAGR,Mahatma Gandhi Road,MAGR_B,7yd0M6Ns,Maniksha Parade Ground,224.9666,421.4817,over_limit
+MAGR,Mahatma Gandhi Road,MAGR_B,8ivUqjPG,MG Road Metro Station,81.4095,303.0089,connected
+MAGR,Mahatma Gandhi Road,MAGR_B,DlV7v13T,Maniksha Parade Ground,249.4414,477.1228,over_limit
+MAGR,Mahatma Gandhi Road,MAGR_B,EtiWxTmy,Mayohall,377.7219,500.0899,over_limit
+MAGR,Mahatma Gandhi Road,MAGR_B,xq4LPkQo,MG Road Metro Station,52.8838,,no_path_within_search
+MAGR,Mahatma Gandhi Road,MAGR_C,7yd0M6Ns,Maniksha Parade Ground,268.5771,517.41,over_limit
+MAGR,Mahatma Gandhi Road,MAGR_C,8ivUqjPG,MG Road Metro Station,31.2574,40.6463,connected
+MAGR,Mahatma Gandhi Road,MAGR_C,DlV7v13T,Maniksha Parade Ground,287.1864,569.542,over_limit
+MAGR,Mahatma Gandhi Road,MAGR_C,xq4LPkQo,MG Road Metro Station,38.4389,,no_path_within_search
+MAGR,Mahatma Gandhi Road,MAGR_D,7yd0M6Ns,Maniksha Parade Ground,315.9004,569.2267,over_limit
+MAGR,Mahatma Gandhi Road,MAGR_D,8ivUqjPG,MG Road Metro Station,67.3667,92.463,connected
+MAGR,Mahatma Gandhi Road,MAGR_D,DlV7v13T,Maniksha Parade Ground,335.4719,621.3586,over_limit
+MAGR,Mahatma Gandhi Road,MAGR_D,EtiWxTmy,Mayohall,393.1069,590.8469,over_limit
+MAGR,Mahatma Gandhi Road,MAGR_D,tStdLxCs,Brigade Road,373.6201,547.8162,over_limit
+MAGR,Mahatma Gandhi Road,MAGR_D,xq4LPkQo,MG Road Metro Station,86.945,,no_path_within_search
+TTY,Trinity,TTY_A,EPH1I8Ov,MG Road Electric B Station,365.0224,417.9475,over_limit
+TTY,Trinity,TTY_A,EuB3z31O,Trinity Circle,361.0681,462.28,over_limit
+TTY,Trinity,TTY_A,aRel1TiF,Trinity Metro Station,42.1444,61.9466,connected
+TTY,Trinity,TTY_A,ptqhvHrz,Manipal Centre MG Road,374.3244,503.8555,over_limit
+TTY,Trinity,TTY_A,rNTjvBn9,Trinity Metro Station,22.9929,30.3017,connected
+TTY,Trinity,TTY_A,u1P3558y,Trinity Circle,355.2553,451.236,over_limit
+TTY,Trinity,TTY_A,x9U51Z0k,Lido Talkies,331.4051,419.4965,over_limit
+TTY,Trinity,TTY_A,yLKzCCfj,Lido Talkies,399.0245,428.5797,over_limit
+TTY,Trinity,TTY_B,EPH1I8Ov,MG Road Electric B Station,385.1811,431.0405,over_limit
+TTY,Trinity,TTY_B,EuB3z31O,Trinity Circle,359.4696,451.497,over_limit
+TTY,Trinity,TTY_B,IjGzdFDQ,Gurudwara,368.2254,551.1217,over_limit
+TTY,Trinity,TTY_B,aRel1TiF,Trinity Metro Station,55.0394,62.466,connected
+TTY,Trinity,TTY_B,ptqhvHrz,Manipal Centre MG Road,382.7313,504.3748,over_limit
+TTY,Trinity,TTY_B,rNTjvBn9,Trinity Metro Station,53.3529,108.05,connected
+TTY,Trinity,TTY_B,u1P3558y,Trinity Circle,350.4721,440.453,over_limit
+TTY,Trinity,TTY_B,x9U51Z0k,Lido Talkies,295.1853,370.5434,connected
+TTY,Trinity,TTY_B,yLKzCCfj,Lido Talkies,369.3581,389.2917,connected
+TTY,Trinity,TTY_C,EPH1I8Ov,MG Road Electric B Station,387.9291,461.6912,over_limit
+TTY,Trinity,TTY_C,EuB3z31O,Trinity Circle,334.006,464.2362,over_limit
+TTY,Trinity,TTY_C,aRel1TiF,Trinity Metro Station,71.1041,105.6903,connected
+TTY,Trinity,TTY_C,rNTjvBn9,Trinity Metro Station,50.6292,74.0453,connected
+TTY,Trinity,TTY_C,u1P3558y,Trinity Circle,329.0802,453.1922,over_limit
+TTY,Trinity,TTY_C,x9U51Z0k,Lido Talkies,324.1038,421.4526,over_limit
+TTY,Trinity,TTY_C,yLKzCCfj,Lido Talkies,385.2892,430.5359,over_limit
+HLRU,Halasuru,HLRU_E,ArYFEPLj,Halasuru,286.2282,311.1288,connected
+HLRU,Halasuru,HLRU_E,c55HHShG,Halasuru Police Station,179.3571,206.9936,connected
+HLRU,Halasuru,HLRU_E,hYlMqqwe,Halasuru Police Station,139.1308,159.4342,connected
+HLRU,Halasuru,HLRU_E,z1QsxNIU,Halasuru Police Station,151.1542,167.1228,connected
+IDN,Indiranagar,IDN_A,5o3OL9n0,Indiranagara Metro Station,7.497,10.0667,connected
+IDN,Indiranagar,IDN_A,FS4FPy9Y,Indiranagara Metro Station,24.8024,84.7397,connected
+IDN,Indiranagar,IDN_A,Hqjw1AIt,Indiranagara Double Road,218.4706,231.2402,connected
+IDN,Indiranagar,IDN_A,WPpB1PYc,Indiranagara Police Station/KFC,239.0851,260.7442,connected
+IDN,Indiranagar,IDN_A,eDIqkSTi,Indiranagara Police Station/KFC,303.9727,317.4022,connected
+IDN,Indiranagar,IDN_A,r0pURKGn,Indiranagara Police Station/KFC,255.5948,286.8462,connected
+IDN,Indiranagar,IDN_A,rFTuFJZj,Indiranagara Double Road,207.3508,229.7877,connected
+IDN,Indiranagar,IDN_A,sJq9TgGg,Indiranagara Police Station/KFC,272.759,314.2623,connected
+IDN,Indiranagar,IDN_B,5o3OL9n0,Indiranagara Metro Station,89.4256,127.9713,connected
+IDN,Indiranagar,IDN_B,FS4FPy9Y,Indiranagara Metro Station,70.8461,79.9574,connected
+IDN,Indiranagar,IDN_B,Hqjw1AIt,Indiranagara Double Road,303.9711,313.3934,connected
+IDN,Indiranagar,IDN_B,WPpB1PYc,Indiranagara Police Station/KFC,152.6341,160.7281,connected
+IDN,Indiranagar,IDN_B,eDIqkSTi,Indiranagara Police Station/KFC,218.7011,235.8901,connected
+IDN,Indiranagar,IDN_B,r0pURKGn,Indiranagara Police Station/KFC,173.1042,205.4786,connected
+IDN,Indiranagar,IDN_B,rFTuFJZj,Indiranagara Double Road,295.2707,328.3094,connected
+IDN,Indiranagar,IDN_B,sJq9TgGg,Indiranagara Police Station/KFC,183.822,206.8972,connected
+IDN,Indiranagar,IDN_C,5o3OL9n0,Indiranagara Metro Station,62.7334,99.2214,connected
+IDN,Indiranagar,IDN_C,FS4FPy9Y,Indiranagara Metro Station,38.9727,51.2074,connected
+IDN,Indiranagar,IDN_C,Hqjw1AIt,Indiranagara Double Road,270.4062,284.6434,connected
+IDN,Indiranagar,IDN_C,WPpB1PYc,Indiranagara Police Station/KFC,186.7412,200.002,connected
+IDN,Indiranagar,IDN_C,eDIqkSTi,Indiranagara Police Station/KFC,252.8645,275.164,connected
+IDN,Indiranagar,IDN_C,r0pURKGn,Indiranagara Police Station/KFC,207.2814,244.7525,connected
+IDN,Indiranagar,IDN_C,rFTuFJZj,Indiranagara Double Road,262.4223,299.5594,connected
+IDN,Indiranagar,IDN_C,sJq9TgGg,Indiranagara Police Station/KFC,217.1842,246.1711,connected
+SVRD,Swami Vivekananda Road,SVRD_A,0jX82XJn,NGEF,397.8221,512.208,over_limit
+SVRD,Swami Vivekananda Road,SVRD_A,7KfFF8Y3,CS-Swamy Vivekanada Metro Station,91.2452,212.4935,connected
+SVRD,Swami Vivekananda Road,SVRD_A,FeMmGrUI,Bayyappanahalli Cross,211.8134,348.8837,connected
+SVRD,Swami Vivekananda Road,SVRD_A,FzolQBs9,Swamy Vivekananda Metro Station (Isolation),113.3067,255.0172,connected
+SVRD,Swami Vivekananda Road,SVRD_A,K7jWWOQV,Bayyappanahalli Cross,229.8099,313.8259,connected
+SVRD,Swami Vivekananda Road,SVRD_A,PccsUPDs,Swamy Vivekananda Metro Station (Isolation),146.9972,364.8221,connected
+SVRD,Swami Vivekananda Road,SVRD_A,TBQKT6OL,NGEF,384.8186,465.3345,over_limit
+SVRD,Swami Vivekananda Road,SVRD_A,g3npvGx3,Swamy Vivekananda Metro Station (Isolation),58.0701,176.6033,connected
+SVRD,Swami Vivekananda Road,SVRD_B,0jX82XJn,NGEF,327.7391,441.8302,over_limit
+SVRD,Swami Vivekananda Road,SVRD_B,7KfFF8Y3,CS-Swamy Vivekanada Metro Station,35.6098,211.7579,connected
+SVRD,Swami Vivekananda Road,SVRD_B,FeMmGrUI,Bayyappanahalli Cross,282.8964,424.3766,over_limit
+SVRD,Swami Vivekananda Road,SVRD_B,FzolQBs9,Swamy Vivekananda Metro Station (Isolation),107.0311,311.2492,connected
+SVRD,Swami Vivekananda Road,SVRD_B,K7jWWOQV,Bayyappanahalli Cross,302.4643,389.3188,connected
+SVRD,Swami Vivekananda Road,SVRD_B,PccsUPDs,Swamy Vivekananda Metro Station (Isolation),218.6256,440.315,over_limit
+SVRD,Swami Vivekananda Road,SVRD_B,TBQKT6OL,NGEF,314.3243,394.9567,connected
+SVRD,Swami Vivekananda Road,SVRD_B,g3npvGx3,Swamy Vivekananda Metro Station (Isolation),38.2412,246.6388,connected
+SVRD,Swami Vivekananda Road,SVRD_C,0jX82XJn,NGEF,366.5787,476.8972,over_limit
+SVRD,Swami Vivekananda Road,SVRD_C,7KfFF8Y3,CS-Swamy Vivekanada Metro Station,66.9617,91.9649,connected
+SVRD,Swami Vivekananda Road,SVRD_C,FeMmGrUI,Bayyappanahalli Cross,250.9803,440.6136,over_limit
+SVRD,Swami Vivekananda Road,SVRD_C,FzolQBs9,Swamy Vivekananda Metro Station (Isolation),54.99,82.012,connected
+SVRD,Swami Vivekananda Road,SVRD_C,K7jWWOQV,Bayyappanahalli Cross,261.9703,405.5558,over_limit
+SVRD,Swami Vivekananda Road,SVRD_C,PccsUPDs,Swamy Vivekananda Metro Station (Isolation),165.3933,234.7378,connected
+SVRD,Swami Vivekananda Road,SVRD_C,TBQKT6OL,NGEF,354.7188,430.0237,over_limit
+SVRD,Swami Vivekananda Road,SVRD_C,g3npvGx3,Swamy Vivekananda Metro Station (Isolation),37.2855,57.5354,connected
+SVRD,Swami Vivekananda Road,SVRD_D,7KfFF8Y3,CS-Swamy Vivekanada Metro Station,98.6165,130.3037,connected
+SVRD,Swami Vivekananda Road,SVRD_D,FeMmGrUI,Bayyappanahalli Cross,219.0896,478.9523,over_limit
+SVRD,Swami Vivekananda Road,SVRD_D,FzolQBs9,Swamy Vivekananda Metro Station (Isolation),79.1856,120.3507,connected
+SVRD,Swami Vivekananda Road,SVRD_D,K7jWWOQV,Bayyappanahalli Cross,228.6763,443.8945,over_limit
+SVRD,Swami Vivekananda Road,SVRD_D,PccsUPDs,Swamy Vivekananda Metro Station (Isolation),131.4954,273.0765,connected
+SVRD,Swami Vivekananda Road,SVRD_D,TBQKT6OL,NGEF,388.6039,468.3625,over_limit
+SVRD,Swami Vivekananda Road,SVRD_D,g3npvGx3,Swamy Vivekananda Metro Station (Isolation),65.0479,95.8742,connected
+SVRD,Swami Vivekananda Road,SVRD_E,7KfFF8Y3,CS-Swamy Vivekanada Metro Station,134.2093,161.1584,connected
+SVRD,Swami Vivekananda Road,SVRD_E,FeMmGrUI,Bayyappanahalli Cross,190.2598,509.8071,over_limit
+SVRD,Swami Vivekananda Road,SVRD_E,FzolQBs9,Swamy Vivekananda Metro Station (Isolation),106.7551,151.2054,connected
+SVRD,Swami Vivekananda Road,SVRD_E,K7jWWOQV,Bayyappanahalli Cross,196.4933,474.7493,over_limit
+SVRD,Swami Vivekananda Road,SVRD_E,PccsUPDs,Swamy Vivekananda Metro Station (Isolation),96.7593,303.9313,connected
+SVRD,Swami Vivekananda Road,SVRD_E,g3npvGx3,Swamy Vivekananda Metro Station (Isolation),100.1335,126.7289,connected
+BYPH,Baiyappanahalli,BYPH_E,AmTfHK4e,Karnataka High Court Staff Quarters,391.2397,666.6214,over_limit
+BYPH,Baiyappanahalli,BYPH_E,KGg82u0p,Bayyappanahalli Metro Station,294.7336,,no_path_within_search
+BYPH,Baiyappanahalli,BYPH_E,KHcraqCW,Bayyappanahalli Metro Station Back Gate,44.3062,62.1364,connected
+BYPH,Baiyappanahalli,BYPH_E,OAAgrxkq,Bayyappanahalli Metro Station Back Gate,72.881,106.0908,connected
+BYPH,Baiyappanahalli,BYPH_E,UD8IRvA8,CS-Baiyappanahalli Metro Station,314.6024,,no_path_within_search
+BYPH,Baiyappanahalli,BYPH_E,bB6HTCNF,Bayyappanahalli Metro Station Back Gate,102.7578,141.1248,connected
+BYPH,Baiyappanahalli,BYPH_E,bKvvjWgK,Bayyappanahalli Metro Station,286.4277,,no_path_within_search
+BYPH,Baiyappanahalli,BYPH_E,fcla6j8v,Bayyappanahalli Metro Station Back Gate,98.7871,166.2636,connected
+BYPH,Baiyappanahalli,BYPH_E,siwdKlLf,CS-Karnataka High Court Staff Quarters,390.904,661.364,over_limit
+BYPH,Baiyappanahalli,BYPH_E_2,AmTfHK4e,Karnataka High Court Staff Quarters,379.5176,579.1056,over_limit
+BYPH,Baiyappanahalli,BYPH_E_2,KGg82u0p,Bayyappanahalli Metro Station,356.8768,,no_path_within_search
+BYPH,Baiyappanahalli,BYPH_E_2,KHcraqCW,Bayyappanahalli Metro Station Back Gate,54.7146,135.1102,connected
+BYPH,Baiyappanahalli,BYPH_E_2,OAAgrxkq,Bayyappanahalli Metro Station Back Gate,45.3924,93.072,connected
+BYPH,Baiyappanahalli,BYPH_E_2,UD8IRvA8,CS-Baiyappanahalli Metro Station,376.0146,,no_path_within_search
+BYPH,Baiyappanahalli,BYPH_E_2,bB6HTCNF,Bayyappanahalli Metro Station Back Gate,49.4196,53.609,connected
+BYPH,Baiyappanahalli,BYPH_E_2,bKvvjWgK,Bayyappanahalli Metro Station,347.3307,,no_path_within_search
+BYPH,Baiyappanahalli,BYPH_E_2,fcla6j8v,Bayyappanahalli Metro Station Back Gate,58.0627,79.9893,connected
+BYPH,Baiyappanahalli,BYPH_E_2,siwdKlLf,CS-Karnataka High Court Staff Quarters,377.8791,573.8482,over_limit
+BYPH,Baiyappanahalli,BYPH_A,KGg82u0p,Bayyappanahalli Metro Station,113.1358,148.9138,connected
+BYPH,Baiyappanahalli,BYPH_A,KHcraqCW,Bayyappanahalli Metro Station Back Gate,260.3081,,no_path_within_search
+BYPH,Baiyappanahalli,BYPH_A,OAAgrxkq,Bayyappanahalli Metro Station Back Gate,292.8506,,no_path_within_search
+BYPH,Baiyappanahalli,BYPH_A,UD8IRvA8,CS-Baiyappanahalli Metro Station,164.8834,189.3283,connected
+BYPH,Baiyappanahalli,BYPH_A,bB6HTCNF,Bayyappanahalli Metro Station Back Gate,333.0312,,no_path_within_search
+BYPH,Baiyappanahalli,BYPH_A,bKvvjWgK,Bayyappanahalli Metro Station,56.2146,786.8483,over_limit
+BYPH,Baiyappanahalli,BYPH_A,fcla6j8v,Bayyappanahalli Metro Station Back Gate,316.5339,,no_path_within_search
+WHTM,Whitefield (Kadugodi),WHTM_A,0GIpKAvU,Kadugodi Bus Stand,33.3324,34.9905,connected
+WHTM,Whitefield (Kadugodi),WHTM_A,3XRbytG9,Kadugodi Bus Stand,64.5008,70.7276,connected
+WHTM,Whitefield (Kadugodi),WHTM_A,cDZ8FybE,Central Bank Kadugodi,305.1421,,no_path_within_search
+WHTM,Whitefield (Kadugodi),WHTM_A,pFdMQGxr,Kadugodi Bus Stand,101.0929,254.9819,connected
+WHTM,Whitefield (Kadugodi),WHTM_A,u72Qkkkb,Kadugodi Bus Stand,73.099,378.6141,connected
+WHTM,Whitefield (Kadugodi),WHTM_A,y08LvCK9,Kadugodi Bus Stand,124.3924,192.5977,connected
+WHTM,Whitefield (Kadugodi),WHTM_B,0GIpKAvU,Kadugodi Bus Stand,68.4513,76.8383,connected
+WHTM,Whitefield (Kadugodi),WHTM_B,3XRbytG9,Kadugodi Bus Stand,165.6963,179.1533,connected
+WHTM,Whitefield (Kadugodi),WHTM_B,cDZ8FybE,Central Bank Kadugodi,210.4295,,no_path_within_search
+WHTM,Whitefield (Kadugodi),WHTM_B,pFdMQGxr,Kadugodi Bus Stand,60.7014,159.7496,connected
+WHTM,Whitefield (Kadugodi),WHTM_B,u72Qkkkb,Kadugodi Bus Stand,173.8899,283.3818,connected
+WHTM,Whitefield (Kadugodi),WHTM_B,y08LvCK9,Kadugodi Bus Stand,45.7427,97.3654,connected
+UWVL,Hopefarm Channasandra,UWVL_A,98cYqKa5,Hope Farm,356.4385,367.4096,connected
+UWVL,Hopefarm Channasandra,UWVL_B,98cYqKa5,Hope Farm,359.1867,459.7516,over_limit
+UWVL,Hopefarm Channasandra,UWVL_B,aQJ4Jv8N,Hope Farm,397.1804,480.6229,over_limit
+KDGD,Kadugodi Tree Park,KDGD_A,Ss9TirFy,CS-ITPL,52.2362,54.439,connected
+KDGD,Kadugodi Tree Park,KDGD_A,dJhR2uUo,BPL ITPL Road,138.0802,273.7908,connected
+KDGD,Kadugodi Tree Park,KDGD_A,ooh6j1bL,BPL ITPL Road,85.4561,211.8345,connected
+KDGD,Kadugodi Tree Park,KDGD_A,yaE0YEL2,BPL ITPL Road,80.0992,238.3213,connected
+KDGD,Kadugodi Tree Park,KDGD_B,Ss9TirFy,CS-ITPL,66.6963,281.0605,connected
+KDGD,Kadugodi Tree Park,KDGD_B,dJhR2uUo,BPL ITPL Road,138.315,155.1427,connected
+KDGD,Kadugodi Tree Park,KDGD_B,ooh6j1bL,BPL ITPL Road,88.4976,104.6925,connected
+KDGD,Kadugodi Tree Park,KDGD_B,yaE0YEL2,BPL ITPL Road,73.1524,80.2067,connected
+ITPL,Pattandur Agrahara,ITPL_E,7NXqKVZS,ITPL,9.738,,no_path_within_search
+ITPL,Pattandur Agrahara,ITPL_E,c33DTbfv,ITPL,29.2353,,no_path_within_search
+ITPL,Pattandur Agrahara,ITPL_E,eGgH1oun,ITPL,109.8197,,no_path_within_search
+ITPL,Pattandur Agrahara,ITPL_E,meI4lbGW,ITPL,40.7293,,no_path_within_search
+ITPL,Pattandur Agrahara,ITPL_A,7NXqKVZS,ITPL,70.8462,219.9623,connected
+ITPL,Pattandur Agrahara,ITPL_A,c33DTbfv,ITPL,66.7855,82.3902,connected
+ITPL,Pattandur Agrahara,ITPL_A,eGgH1oun,ITPL,170.4729,195.7154,connected
+ITPL,Pattandur Agrahara,ITPL_A,meI4lbGW,ITPL,95.5627,107.697,connected
+ITPL,Pattandur Agrahara,ITPL_B,7NXqKVZS,ITPL,65.3281,91.3592,connected
+ITPL,Pattandur Agrahara,ITPL_B,c33DTbfv,ITPL,72.9841,224.9198,connected
+ITPL,Pattandur Agrahara,ITPL_B,eGgH1oun,ITPL,166.6004,176.9689,connected
+ITPL,Pattandur Agrahara,ITPL_B,meI4lbGW,ITPL,95.9077,186.5954,connected
+SSHP,Sri Sathya Sai Hospital,SSHP_E,05LRXBvn,Sathya Sai Hospital,180.4375,198.2687,connected
+SSHP,Sri Sathya Sai Hospital,SSHP_E,lgaMYdxH,Sathya Sai Hospital,132.7764,261.6287,connected
+SSHP,Sri Sathya Sai Hospital,SSHP_E_2,05LRXBvn,Sathya Sai Hospital,183.5794,211.6163,connected
+SSHP,Sri Sathya Sai Hospital,SSHP_E_2,lgaMYdxH,Sathya Sai Hospital,129.5357,161.0548,connected
+VDHP,Nallurahalli,VDHP_A,Bv2Ha4s7,White field Bus Stand,234.8042,,no_path_within_search
+VDHP,Nallurahalli,VDHP_A,HtqMNkOV,KTPO,283.154,,no_path_within_search
+VDHP,Nallurahalli,VDHP_A,PltkDn3C,KTPO,263.8301,,no_path_within_search
+VDHP,Nallurahalli,VDHP_A,YiMJumtX,White field Bus Stand,220.5213,,no_path_within_search
+VDHP,Nallurahalli,VDHP_B,Bv2Ha4s7,White field Bus Stand,232.2581,,no_path_within_search
+VDHP,Nallurahalli,VDHP_B,HtqMNkOV,KTPO,304.1682,330.0042,connected
+VDHP,Nallurahalli,VDHP_B,PltkDn3C,KTPO,282.135,299.2354,connected
+VDHP,Nallurahalli,VDHP_B,YiMJumtX,White field Bus Stand,199.9394,208.8534,connected
+VDHP,Nallurahalli,VDHP_C,Bv2Ha4s7,White field Bus Stand,265.8387,,no_path_within_search
+VDHP,Nallurahalli,VDHP_C,HtqMNkOV,KTPO,267.0953,,no_path_within_search
+VDHP,Nallurahalli,VDHP_C,PltkDn3C,KTPO,244.7367,,no_path_within_search
+VDHP,Nallurahalli,VDHP_C,YiMJumtX,White field Bus Stand,237.4417,,no_path_within_search
+VDHP,Nallurahalli,VDHP_D,Bv2Ha4s7,White field Bus Stand,205.0722,,no_path_within_search
+VDHP,Nallurahalli,VDHP_D,HtqMNkOV,KTPO,336.8066,363.8503,connected
+VDHP,Nallurahalli,VDHP_D,PltkDn3C,KTPO,314.8827,333.0814,connected
+VDHP,Nallurahalli,VDHP_D,YiMJumtX,White field Bus Stand,167.2672,175.6388,connected
+KDNH,Kundalahalli,KDNH_A,1CGGPbZL,SAP Labs,128.5406,213.6137,connected
+KDNH,Kundalahalli,KDNH_A,6jpkVE30,I Gate,348.9297,375.6287,connected
+KDNH,Kundalahalli,KDNH_A,8NHmdlwo,SAP Labs,136.9304,146.6839,connected
+KDNH,Kundalahalli,KDNH_A,QR5V6USf,Kundalahalli Metro Station,75.5043,98.5044,connected
+KDNH,Kundalahalli,KDNH_A,VAUcXRfG,Kundalahalli Metro Station,89.469,418.6598,over_limit
+KDNH,Kundalahalli,KDNH_A,elzmeFRf,I Gate,325.5484,347.6152,connected
+KDNH,Kundalahalli,KDNH_B,1CGGPbZL,SAP Labs,132.3149,176.329,connected
+KDNH,Kundalahalli,KDNH_B,6jpkVE30,I Gate,342.8707,353.4917,connected
+KDNH,Kundalahalli,KDNH_B,8NHmdlwo,SAP Labs,145.0904,240.9172,connected
+KDNH,Kundalahalli,KDNH_B,QR5V6USf,Kundalahalli Metro Station,72.2037,453.1417,over_limit
+KDNH,Kundalahalli,KDNH_B,VAUcXRfG,Kundalahalli Metro Station,78.2067,94.1867,connected
+KDNH,Kundalahalli,KDNH_B,elzmeFRf,I Gate,321.4123,353.5002,connected
+VWIA,Seetharampalya,VWIA_A,6mQP7pwX,Seetharampalya Metro Station Graphite,15.4302,,no_path_within_search
+VWIA,Seetharampalya,VWIA_A,EEQM7ot2,Graphite India,392.3506,,no_path_within_search
+VWIA,Seetharampalya,VWIA_A,kqGS2zkw,Seetharampalya Metro Station Graphite,72.0096,,no_path_within_search
+VWIA,Seetharampalya,VWIA_A,qHLHANtK,Graphite India,287.0757,,no_path_within_search
+VWIA,Seetharampalya,VWIA_B,6mQP7pwX,Seetharampalya Metro Station Graphite,27.7001,,no_path_within_search
+VWIA,Seetharampalya,VWIA_B,kqGS2zkw,Seetharampalya Metro Station Graphite,56.3798,,no_path_within_search
+VWIA,Seetharampalya,VWIA_B,qHLHANtK,Graphite India,277.7641,,no_path_within_search
+DKIA,Hoodi,DKIA_A,4KUHmyZM,Hoodi Metro Station,28.0243,523.6806,over_limit
+DKIA,Hoodi,DKIA_A,tWQVUOrG,Hoodi Metro Station,7.0047,177.7259,connected
+DKIA,Hoodi,DKIA_B,4KUHmyZM,Hoodi Metro Station,10.9938,155.3063,connected
+DKIA,Hoodi,DKIA_B,tWQVUOrG,Hoodi Metro Station,44.435,703.6972,over_limit
+GDCP,Garudacharpalya,GDCP_A,OePOOHbs,Brook Steel ESI,189.3069,282.3665,connected
+GDCP,Garudacharpalya,GDCP_A,Tg86jhoI,Brook Steel ESI,166.1418,179.2798,connected
+GDCP,Garudacharpalya,GDCP_A,pv48oBgR,Garudacharpalya,238.3899,264.853,connected
+GDCP,Garudacharpalya,GDCP_A,yRoEVfJR,Garudacharpalya,256.3404,272.5263,connected
+GDCP,Garudacharpalya,GDCP_B,OePOOHbs,Brook Steel ESI,191.5869,206.9632,connected
+GDCP,Garudacharpalya,GDCP_B,Tg86jhoI,Brook Steel ESI,173.0549,202.9089,connected
+GDCP,Garudacharpalya,GDCP_B,jQQIU5E0,ESI Hospital White Field,395.5323,488.3449,over_limit
+GDCP,Garudacharpalya,GDCP_B,pv48oBgR,Garudacharpalya,233.4819,247.1571,connected
+GDCP,Garudacharpalya,GDCP_B,yRoEVfJR,Garudacharpalya,253.3933,276.4657,connected
+MDVP,Singayyanapalya,MDVP_A,Baw7FQJm,Mahadevapura Hope farm,217.4135,,no_path_within_search
+MDVP,Singayyanapalya,MDVP_A,Ugpf6wwD,Singaianapalya Phoenix,337.0978,,no_path_within_search
+MDVP,Singayyanapalya,MDVP_A,hcx2GYFE,Singaianapalya Phoenix,348.425,,no_path_within_search
+MDVP,Singayyanapalya,MDVP_A,ybehejZY,Mahadevapura Hope farm,212.2775,,no_path_within_search
+KRAM,Krishnarajapura,KRAM_E,2OAdgcEa,KR Pura Railway Station,150.7365,,no_path_within_search
+KRAM,Krishnarajapura,KRAM_E,PheM7FIj,KR Pura Railway Station (Towards Ramamurthynagara),171.1277,,no_path_within_search
+KRAM,Krishnarajapura,KRAM_E,ZwyXXPul,KR Pura Metro Station,25.4397,,no_path_within_search
+KRAM,Krishnarajapura,KRAM_E,g0zncnTV,KR Pura Metro Station,77.5971,,no_path_within_search
+KRAM,Krishnarajapura,KRAM_E,j2LDDl32,KR Pura Railway Station,86.8665,,no_path_within_search
+KRAM,Krishnarajapura,KRAM_E,lmXvHw3C,CS-KR Puram Railway Station,35.0649,49.5524,connected
+KRAM,Krishnarajapura,KRAM_A,2OAdgcEa,KR Pura Railway Station,107.7087,160.9062,connected
+KRAM,Krishnarajapura,KRAM_A,PheM7FIj,KR Pura Railway Station (Towards Ramamurthynagara),210.8546,,no_path_within_search
+KRAM,Krishnarajapura,KRAM_A,ZwyXXPul,KR Pura Metro Station,36.1992,71.573,connected
+KRAM,Krishnarajapura,KRAM_A,g0zncnTV,KR Pura Metro Station,40.9014,53.2251,connected
+KRAM,Krishnarajapura,KRAM_A,j2LDDl32,KR Pura Railway Station,40.4823,53.337,connected
+KRAM,Krishnarajapura,KRAM_A,lmXvHw3C,CS-KR Puram Railway Station,43.9159,,no_path_within_search
+KRAM,Krishnarajapura,KRAM_Blue,2OAdgcEa,KR Pura Railway Station,244.4815,646.5822,over_limit
+KRAM,Krishnarajapura,KRAM_Blue,PheM7FIj,KR Pura Railway Station (Towards Ramamurthynagara),157.2208,,no_path_within_search
+KRAM,Krishnarajapura,KRAM_Blue,ZwyXXPul,KR Pura Metro Station,118.0228,481.8154,over_limit
+KRAM,Krishnarajapura,KRAM_Blue,g0zncnTV,KR Pura Metro Station,171.2321,538.9011,over_limit
+KRAM,Krishnarajapura,KRAM_Blue,j2LDDl32,KR Pura Railway Station,180.3625,539.013,over_limit
+KRAM,Krishnarajapura,KRAM_Blue,lmXvHw3C,CS-KR Puram Railway Station,123.9127,,no_path_within_search
+JTPM,Benniganahalli,JTPM_A,Jv5anQS2,Tin Factory,60.7569,,no_path_within_search
+JTPM,Benniganahalli,JTPM_A,crC6mZdl,CS-Tin Factory,50.6129,,no_path_within_search
+JTPM,Benniganahalli,JTPM_A,lQ8Frmts,Tin Factory,98.412,1016.8222,over_limit
+JTPM,Benniganahalli,JTPM_B,Jv5anQS2,Tin Factory,124.8485,166.2422,connected
+JTPM,Benniganahalli,JTPM_B,crC6mZdl,CS-Tin Factory,107.5825,170.0351,connected
+JTPM,Benniganahalli,JTPM_B,lQ8Frmts,Tin Factory,36.3849,,no_path_within_search
+BRCS,Krantivira Sangolli Rayanna Railway Station,BRCS_A,59HQqy71,Hunasemara,226.467,608.9024,over_limit
+BRCS,Krantivira Sangolli Rayanna Railway Station,BRCS_A,CFnZTeMy,KSR Railway Station,368.9945,,no_path_within_search
+BRCS,Krantivira Sangolli Rayanna Railway Station,BRCS_A,FJS0iYks,KSR Railway Station,389.9695,,no_path_within_search
+BRCS,Krantivira Sangolli Rayanna Railway Station,BRCS_A,fG8eG5RW,Hunasemara,244.7854,,no_path_within_search
+BRCS,Krantivira Sangolli Rayanna Railway Station,BRCS_C,59HQqy71,Hunasemara,14.9605,91.124,connected
+BRCS,Krantivira Sangolli Rayanna Railway Station,BRCS_C,A1LD6d8A,1st Cross Magadi Road,274.1949,321.8435,connected
+BRCS,Krantivira Sangolli Rayanna Railway Station,BRCS_C,fG8eG5RW,Hunasemara,32.7997,,no_path_within_search
+BRCS,Krantivira Sangolli Rayanna Railway Station,BRCS_C,gyH6POXU,1st Cross Magadi Road,252.6316,300.7251,connected
+BRCS,Krantivira Sangolli Rayanna Railway Station,BRCS_D,0ge31GDs,Minerva Mill,374.2303,451.785,over_limit
+BRCS,Krantivira Sangolli Rayanna Railway Station,BRCS_D,59HQqy71,Hunasemara,103.9714,126.8668,connected
+BRCS,Krantivira Sangolli Rayanna Railway Station,BRCS_D,A1LD6d8A,1st Cross Magadi Road,205.4621,223.332,connected
+BRCS,Krantivira Sangolli Rayanna Railway Station,BRCS_D,SktmAWTK,Minerva Mill,378.9676,405.633,over_limit
+BRCS,Krantivira Sangolli Rayanna Railway Station,BRCS_D,fG8eG5RW,Hunasemara,98.3534,,no_path_within_search
+BRCS,Krantivira Sangolli Rayanna Railway Station,BRCS_D,gyH6POXU,1st Cross Magadi Road,184.2977,214.9193,connected
+BRCS,Krantivira Sangolli Rayanna Railway Station,BRCS_E,0ge31GDs,Minerva Mill,353.6795,373.7543,connected
+BRCS,Krantivira Sangolli Rayanna Railway Station,BRCS_E,59HQqy71,Hunasemara,131.1893,155.1387,connected
+BRCS,Krantivira Sangolli Rayanna Railway Station,BRCS_E,A1LD6d8A,1st Cross Magadi Road,191.8447,229.5939,connected
+BRCS,Krantivira Sangolli Rayanna Railway Station,BRCS_E,SktmAWTK,Minerva Mill,358.9807,463.8897,over_limit
+BRCS,Krantivira Sangolli Rayanna Railway Station,BRCS_E,fG8eG5RW,Hunasemara,124.5966,,no_path_within_search
+BRCS,Krantivira Sangolli Rayanna Railway Station,BRCS_E,gyH6POXU,1st Cross Magadi Road,171.4755,222.4459,connected
+MIRD,Magadi Road,MIRD_A,01AKSif4,Magadi Road Metro Station,115.558,123.4234,connected
+MIRD,Magadi Road,MIRD_A,5gE5ifVA,Prasanna Theater,324.069,,no_path_within_search
+MIRD,Magadi Road,MIRD_A,jMTfcRzY,Magadi Road Metro Station,109.4239,334.5634,connected
+MIRD,Magadi Road,MIRD_A,jgyBJNih,Prasanna Theater,382.6303,,no_path_within_search
+MIRD,Magadi Road,MIRD_A,t1qGJVjR,10th Cross Magadi Road,131.3786,137.4948,connected
+MIRD,Magadi Road,MIRD_A,voHdlDG7,10th Cross Magadi Road,30.3573,250.9755,connected
+MIRD,Magadi Road,MIRD_B,01AKSif4,Magadi Road Metro Station,115.3168,354.4674,connected
+MIRD,Magadi Road,MIRD_B,5gE5ifVA,Prasanna Theater,321.3567,,no_path_within_search
+MIRD,Magadi Road,MIRD_B,jMTfcRzY,Magadi Road Metro Station,106.65,120.1178,connected
+MIRD,Magadi Road,MIRD_B,jgyBJNih,Prasanna Theater,380.0047,,no_path_within_search
+MIRD,Magadi Road,MIRD_B,t1qGJVjR,10th Cross Magadi Road,135.9653,160.0231,connected
+MIRD,Magadi Road,MIRD_B,voHdlDG7,10th Cross Magadi Road,26.2303,36.53,connected
+MIRD,Magadi Road,MIRD_C,01AKSif4,Magadi Road Metro Station,6.9873,8.9446,connected
+MIRD,Magadi Road,MIRD_C,5gE5ifVA,Prasanna Theater,211.4786,,no_path_within_search
+MIRD,Magadi Road,MIRD_C,jMTfcRzY,Magadi Road Metro Station,17.4683,445.9206,over_limit
+MIRD,Magadi Road,MIRD_C,jgyBJNih,Prasanna Theater,269.9162,,no_path_within_search
+MIRD,Magadi Road,MIRD_C,t1qGJVjR,10th Cross Magadi Road,244.3393,248.8521,connected
+MIRD,Magadi Road,MIRD_C,voHdlDG7,10th Cross Magadi Road,88.9272,362.3328,connected
+HSLI,"Sri Balagangadharanatha Swamiji Station, Hosahalli",HSLI_A,3Hs4S7Wr,Manuvana,85.1571,374.1307,connected
+HSLI,"Sri Balagangadharanatha Swamiji Station, Hosahalli",HSLI_A,9XGn06I0,Magadi Road Tollgate,338.6845,420.1201,over_limit
+HSLI,"Sri Balagangadharanatha Swamiji Station, Hosahalli",HSLI_A,P4nMWoqt,Magadi Road Tollgate,314.5354,392.5855,connected
+HSLI,"Sri Balagangadharanatha Swamiji Station, Hosahalli",HSLI_A,ThyiZZCv,Manuvana,144.5626,157.6636,connected
+HSLI,"Sri Balagangadharanatha Swamiji Station, Hosahalli",HSLI_A,U0pEDv4L,Magadi Road Tollgate,300.9082,347.9831,connected
+HSLI,"Sri Balagangadharanatha Swamiji Station, Hosahalli",HSLI_A,avdRReiC,Magadi Road Tollgate,310.8836,370.1305,connected
+HSLI,"Sri Balagangadharanatha Swamiji Station, Hosahalli",HSLI_A,txmBfi3D,Manuvana,113.4824,144.7678,connected
+HSLI,"Sri Balagangadharanatha Swamiji Station, Hosahalli",HSLI_B,3Hs4S7Wr,Manuvana,71.914,115.7378,connected
+HSLI,"Sri Balagangadharanatha Swamiji Station, Hosahalli",HSLI_B,9XGn06I0,Magadi Road Tollgate,339.9265,694.815,over_limit
+HSLI,"Sri Balagangadharanatha Swamiji Station, Hosahalli",HSLI_B,P4nMWoqt,Magadi Road Tollgate,315.6374,667.2804,over_limit
+HSLI,"Sri Balagangadharanatha Swamiji Station, Hosahalli",HSLI_B,ThyiZZCv,Manuvana,150.0848,176.541,connected
+HSLI,"Sri Balagangadharanatha Swamiji Station, Hosahalli",HSLI_B,U0pEDv4L,Magadi Road Tollgate,312.1868,622.678,over_limit
+HSLI,"Sri Balagangadharanatha Swamiji Station, Hosahalli",HSLI_B,avdRReiC,Magadi Road Tollgate,319.1364,644.8254,over_limit
+HSLI,"Sri Balagangadharanatha Swamiji Station, Hosahalli",HSLI_B,txmBfi3D,Manuvana,124.8667,178.1286,connected
+HSLI,"Sri Balagangadharanatha Swamiji Station, Hosahalli",HSLI_C,3Hs4S7Wr,Manuvana,176.945,192.2353,connected
+HSLI,"Sri Balagangadharanatha Swamiji Station, Hosahalli",HSLI_C,R6tAAlSe,MC Layout,323.2731,461.7186,over_limit
+HSLI,"Sri Balagangadharanatha Swamiji Station, Hosahalli",HSLI_C,ThyiZZCv,Manuvana,53.6017,90.447,connected
+HSLI,"Sri Balagangadharanatha Swamiji Station, Hosahalli",HSLI_C,YDM6W5sa,Vijayanagara Vijaya Bank,369.891,396.3434,connected
+HSLI,"Sri Balagangadharanatha Swamiji Station, Hosahalli",HSLI_C,txmBfi3D,Manuvana,52.8199,92.0347,connected
+VJN,Vijayanagar,VJN_A,5fmFigsC,Vijayanagara,83.6025,385.722,connected
+VJN,Vijayanagar,VJN_A,eukz3HgN,Vijayanagara,226.0307,270.0515,connected
+VJN,Vijayanagar,VJN_A,nUwPH84S,Vijayanagara,362.6525,393.1697,connected
+VJN,Vijayanagar,VJN_A,tLOI7A7S,Vijayanagara,99.2043,374.8723,connected
+VJN,Vijayanagar,VJN_B,3uGAsKJX,Maruthi Mandira,334.4736,369.4859,connected
+VJN,Vijayanagar,VJN_B,5fmFigsC,Vijayanagara,169.387,264.072,connected
+VJN,Vijayanagar,VJN_B,9FxYcagx,Maruthi Mandira,332.0153,344.0849,connected
+VJN,Vijayanagar,VJN_B,eukz3HgN,Vijayanagara,309.4491,393.0002,connected
+VJN,Vijayanagar,VJN_B,tLOI7A7S,Vijayanagara,179.129,201.956,connected
+AGPP,Attiguppe,AGPP_A,GquBdeb0,Hampi Nagara 7th Main,379.7098,600.3584,over_limit
+AGPP,Attiguppe,AGPP_A,KlsJroIU,Subbanna Garden,316.5882,517.3655,over_limit
+AGPP,Attiguppe,AGPP_A,SC2uWTm3,Vijayanagara Bus Station,358.2138,,no_path_within_search
+AGPP,Attiguppe,AGPP_A,doSzJFNt,Subbanna Garden,309.7318,512.5394,over_limit
+AGPP,Attiguppe,AGPP_A,qsTJdCVJ,Vijayanagara Bus Station,227.428,276.2638,connected
+AGPP,Attiguppe,AGPP_A,r26XWUic,Attiguppe Metro Station,29.3362,482.3762,over_limit
+AGPP,Attiguppe,AGPP_A,xU8yeKoo,Hampi Nagara 7th Main,386.2589,587.9083,over_limit
+AGPP,Attiguppe,AGPP_A,zt0jfkWs,Vijayanagara bus station,398.5805,,no_path_within_search
+AGPP,Attiguppe,AGPP_B,GquBdeb0,Hampi Nagara 7th Main,390.8142,554.7906,over_limit
+AGPP,Attiguppe,AGPP_B,KlsJroIU,Subbanna Garden,347.5067,582.226,over_limit
+AGPP,Attiguppe,AGPP_B,c9YuFKRN,Income Tax Layout,371.4391,570.9807,over_limit
+AGPP,Attiguppe,AGPP_B,doSzJFNt,Subbanna Garden,340.8715,577.3998,over_limit
+AGPP,Attiguppe,AGPP_B,qkT2Y45o,Income Tax Layout,372.3074,565.1416,over_limit
+AGPP,Attiguppe,AGPP_B,qsTJdCVJ,Vijayanagara Bus Station,277.2725,341.1243,connected
+AGPP,Attiguppe,AGPP_B,r26XWUic,Attiguppe Metro Station,49.3318,547.2366,over_limit
+AGPP,Attiguppe,AGPP_B,xU8yeKoo,Hampi Nagara 7th Main,398.5215,553.1941,over_limit
+AGPP,Attiguppe,AGPP_C,KlsJroIU,Subbanna Garden,355.817,470.2448,over_limit
+AGPP,Attiguppe,AGPP_C,c9YuFKRN,Income Tax Layout,307.3957,405.07,over_limit
+AGPP,Attiguppe,AGPP_C,doSzJFNt,Subbanna Garden,349.6991,465.4187,over_limit
+AGPP,Attiguppe,AGPP_C,qkT2Y45o,Income Tax Layout,308.275,399.231,connected
+AGPP,Attiguppe,AGPP_C,qsTJdCVJ,Vijayanagara Bus Station,325.6612,357.8136,connected
+AGPP,Attiguppe,AGPP_C,r26XWUic,Attiguppe Metro Station,91.3208,93.8843,connected
+DJNR,Deepanjali Nagar,DJNR_A,GWCRMCQl,Deepanjalinagara,223.3291,,no_path_within_search
+DJNR,Deepanjali Nagar,DJNR_A,OkeeC5nH,BCC Layout Cross,309.9516,,no_path_within_search
+DJNR,Deepanjali Nagar,DJNR_A,U34cCYpR,Deepanjalinagara,68.2901,181.7341,connected
+DJNR,Deepanjali Nagar,DJNR_A,dU9Co7fd,BCC Layout Cross,399.8855,,no_path_within_search
+DJNR,Deepanjali Nagar,DJNR_A,l3elWYHW,CS-Deepanjalinagara,67.4745,87.3269,connected
+DJNR,Deepanjali Nagar,DJNR_A,sTDcP19r,BHEL Mysore Road,397.6753,,no_path_within_search
+DJNR,Deepanjali Nagar,DJNR_B,GWCRMCQl,Deepanjalinagara,183.382,,no_path_within_search
+DJNR,Deepanjali Nagar,DJNR_B,OkeeC5nH,BCC Layout Cross,264.9663,,no_path_within_search
+DJNR,Deepanjali Nagar,DJNR_B,U34cCYpR,Deepanjalinagara,99.0115,116.0387,connected
+DJNR,Deepanjali Nagar,DJNR_B,dU9Co7fd,BCC Layout Cross,352.2416,,no_path_within_search
+DJNR,Deepanjali Nagar,DJNR_B,l3elWYHW,CS-Deepanjalinagara,21.8035,41.2083,connected
+DJNR,Deepanjali Nagar,DJNR_B,sTDcP19r,BHEL Mysore Road,399.2731,,no_path_within_search
+MYRD,Mysore Road,MYRD_A,0zRa7Jl5,Nayandahalli Junction,243.731,,no_path_within_search
+MYRD,Mysore Road,MYRD_A,Uu8WwAos,Nayandahalli Junction,326.5106,,no_path_within_search
+MYRD,Mysore Road,MYRD_A,igkRWimD,Mysore Road Metro Station,58.3627,127.4252,connected
+MYRD,Mysore Road,MYRD_A,lS9Z5Woi,Nayandahalli Junction,214.2385,292.4914,connected
+MYRD,Mysore Road,MYRD_A,o57JxpVG,Mysore Road Metro Station,62.3977,460.1573,over_limit
+MYRD,Mysore Road,MYRD_A,qgc49Csh,CS-Mysore Road Metro Station,63.6498,121.9483,connected
+MYRD,Mysore Road,MYRD_A,rFYJup6u,Nayandahalli Junction,303.1625,410.3168,over_limit
+MYRD,Mysore Road,MYRD_B,0zRa7Jl5,Nayandahalli Junction,267.5754,,no_path_within_search
+MYRD,Mysore Road,MYRD_B,Uu8WwAos,Nayandahalli Junction,335.8403,,no_path_within_search
+MYRD,Mysore Road,MYRD_B,igkRWimD,Mysore Road Metro Station,82.1625,225.1972,connected
+MYRD,Mysore Road,MYRD_B,lS9Z5Woi,Nayandahalli Junction,240.2787,268.6729,connected
+MYRD,Mysore Road,MYRD_B,o57JxpVG,Mysore Road Metro Station,57.5648,490.755,over_limit
+MYRD,Mysore Road,MYRD_B,qgc49Csh,CS-Mysore Road Metro Station,87.5971,228.3324,connected
+MYRD,Mysore Road,MYRD_B,rFYJup6u,Nayandahalli Junction,329.2759,386.4984,connected
+MYRD,Mysore Road,MYRD_C,0zRa7Jl5,Nayandahalli Junction,263.2296,,no_path_within_search
+MYRD,Mysore Road,MYRD_C,Uu8WwAos,Nayandahalli Junction,272.8943,,no_path_within_search
+MYRD,Mysore Road,MYRD_C,igkRWimD,Mysore Road Metro Station,105.7382,375.5407,connected
+MYRD,Mysore Road,MYRD_C,lS9Z5Woi,Nayandahalli Junction,261.7472,308.4804,connected
+MYRD,Mysore Road,MYRD_C,o57JxpVG,Mysore Road Metro Station,28.078,44.8444,connected
+MYRD,Mysore Road,MYRD_C,qgc49Csh,CS-Mysore Road Metro Station,109.8265,378.6759,connected
+MYRD,Mysore Road,MYRD_C,rFYJup6u,Nayandahalli Junction,350.1898,426.3058,over_limit
+MYRD,Mysore Road,MYRD_D,0zRa7Jl5,Nayandahalli Junction,185.0158,,no_path_within_search
+MYRD,Mysore Road,MYRD_D,Uu8WwAos,Nayandahalli Junction,309.8431,,no_path_within_search
+MYRD,Mysore Road,MYRD_D,igkRWimD,Mysore Road Metro Station,31.0677,66.2582,connected
+MYRD,Mysore Road,MYRD_D,lS9Z5Woi,Nayandahalli Junction,148.0444,231.3243,connected
+MYRD,Mysore Road,MYRD_D,o57JxpVG,Mysore Road Metro Station,106.395,398.9902,connected
+MYRD,Mysore Road,MYRD_D,qgc49Csh,CS-Mysore Road Metro Station,30.0164,60.7812,connected
+MYRD,Mysore Road,MYRD_D,rFYJup6u,Nayandahalli Junction,236.7587,349.1498,connected
+NYHM,Pantharapalya - Nayandahalli,NYHM_A,LcScyxxz,Nayandahalli,131.3422,,no_path_within_search
+NYHM,Pantharapalya - Nayandahalli,NYHM_A,e4MZ0pJD,BWSSB Quarters Nayandahalli,210.3851,,no_path_within_search
+NYHM,Pantharapalya - Nayandahalli,NYHM_A,eXt0lqEu,BWSSB Quarters Nayandahalli,268.4104,,no_path_within_search
+NYHM,Pantharapalya - Nayandahalli,NYHM_A,yg0xKEXp,Nayandahalli,144.8235,,no_path_within_search
+NYHM,Pantharapalya - Nayandahalli,NYHM_B,LcScyxxz,Nayandahalli,136.3521,,no_path_within_search
+NYHM,Pantharapalya - Nayandahalli,NYHM_B,e4MZ0pJD,BWSSB Quarters Nayandahalli,210.1603,,no_path_within_search
+NYHM,Pantharapalya - Nayandahalli,NYHM_B,eXt0lqEu,BWSSB Quarters Nayandahalli,263.7462,380.9925,connected
+NYHM,Pantharapalya - Nayandahalli,NYHM_B,yg0xKEXp,Nayandahalli,143.7121,,no_path_within_search
+RRRN,Rajarajeshwari Nagar,RRRN_A,LGCM8F58,Rajarajeshwari Gate,19.4127,24.7733,connected
+RRRN,Rajarajeshwari Nagar,RRRN_A,QivIlrhZ,Rajarajeshwari Gate,109.1471,,no_path_within_search
+RRRN,Rajarajeshwari Nagar,RRRN_A,SuAJEcEa,Rajarajeshwari Gate,47.0706,,no_path_within_search
+RRRN,Rajarajeshwari Nagar,RRRN_A,hQM5NXsI,Rajarajeshwari Gate,162.2708,,no_path_within_search
+RRRN,Rajarajeshwari Nagar,RRRN_A,kJN4jJDo,Rajarajeshwari Gate,165.2741,,no_path_within_search
+RRRN,Rajarajeshwari Nagar,RRRN_A,vuZwjIIw,Rajarajeshwari Gate,204.2889,,no_path_within_search
+RRRN,Rajarajeshwari Nagar,RRRN_B,LGCM8F58,Rajarajeshwari Gate,43.2761,,no_path_within_search
+RRRN,Rajarajeshwari Nagar,RRRN_B,QivIlrhZ,Rajarajeshwari Gate,102.5702,,no_path_within_search
+RRRN,Rajarajeshwari Nagar,RRRN_B,SuAJEcEa,Rajarajeshwari Gate,18.8359,29.8971,connected
+RRRN,Rajarajeshwari Nagar,RRRN_B,hQM5NXsI,Rajarajeshwari Gate,172.159,,no_path_within_search
+RRRN,Rajarajeshwari Nagar,RRRN_B,kJN4jJDo,Rajarajeshwari Gate,178.5381,,no_path_within_search
+RRRN,Rajarajeshwari Nagar,RRRN_B,vuZwjIIw,Rajarajeshwari Gate,199.0014,536.5821,over_limit
+BGUC,Jnanabharathi,BGUC_A,g7mUpL5z,Bengaluru University Gate,103.8766,,no_path_within_search
+BGUC,Jnanabharathi,BGUC_A,gaaTyHQX,Bengaluru University Gate,60.2403,63.7469,connected
+BGUC,Jnanabharathi,BGUC_A,jrRUjmIX,Bengaluru University Gate,139.3994,,no_path_within_search
+BGUC,Jnanabharathi,BGUC_A,uA4C9ZmS,Bengaluru University Gate,113.8172,,no_path_within_search
+BGUC,Jnanabharathi,BGUC_B,g7mUpL5z,Bengaluru University Gate,80.0403,128.0208,connected
+BGUC,Jnanabharathi,BGUC_B,gaaTyHQX,Bengaluru University Gate,61.5651,,no_path_within_search
+BGUC,Jnanabharathi,BGUC_B,jrRUjmIX,Bengaluru University Gate,129.4254,195.6021,connected
+BGUC,Jnanabharathi,BGUC_B,uA4C9ZmS,Bengaluru University Gate,83.8749,112.7799,connected
+BGUC,Jnanabharathi,BGUC_C,g7mUpL5z,Bengaluru University Gate,143.2096,,no_path_within_search
+BGUC,Jnanabharathi,BGUC_C,gaaTyHQX,Bengaluru University Gate,103.5734,125.0563,connected
+BGUC,Jnanabharathi,BGUC_C,jrRUjmIX,Bengaluru University Gate,182.5894,,no_path_within_search
+BGUC,Jnanabharathi,BGUC_C,uA4C9ZmS,Bengaluru University Gate,150.8889,,no_path_within_search
+PATG,Pattanagere,PATG_A,12eNMIGc,CS-RV College,377.0449,,no_path_within_search
+PATG,Pattanagere,PATG_A,94tXOlww,RV College,169.2932,,no_path_within_search
+PATG,Pattanagere,PATG_A,BzOfnFl3,Dubasipalya Cross,292.2454,,no_path_within_search
+PATG,Pattanagere,PATG_A,b48CvWPd,Dubasipalya Cross,282.3166,,no_path_within_search
+PATG,Pattanagere,PATG_A,tXx4SMr7,RV College,175.183,,no_path_within_search
+PATG,Pattanagere,PATG_B,12eNMIGc,CS-RV College,366.2598,,no_path_within_search
+PATG,Pattanagere,PATG_B,94tXOlww,RV College,151.7549,,no_path_within_search
+PATG,Pattanagere,PATG_B,BzOfnFl3,Dubasipalya Cross,299.2002,,no_path_within_search
+PATG,Pattanagere,PATG_B,b48CvWPd,Dubasipalya Cross,292.5647,,no_path_within_search
+PATG,Pattanagere,PATG_B,tXx4SMr7,RV College,161.579,,no_path_within_search
+MLSD,Kengeri Bus Terminal,MLSD_A,Xd65BuUI,Kengeri Bus Stand,308.8838,,no_path_within_search
+MLSD,Kengeri Bus Terminal,MLSD_A,b9aUrVBW,Kengeri Bus Stand,79.1729,,no_path_within_search
+MLSD,Kengeri Bus Terminal,MLSD_A,igiuDAkD,Kengeri Bus Stand,300.8905,,no_path_within_search
+MLSD,Kengeri Bus Terminal,MLSD_A,jfYWCCAO,CS-Kengeri Bus Stand,108.6065,,no_path_within_search
+MLSD,Kengeri Bus Terminal,MLSD_A,vhkVNxGb,Kengeri Bus Stand,99.0458,,no_path_within_search
+MLSD,Kengeri Bus Terminal,MLSD_B,L8K8iVYr,Mylasandra Cross Kengeri,367.5336,,no_path_within_search
+MLSD,Kengeri Bus Terminal,MLSD_B,YEqlR4Og,Mylasandra Cross Kengeri,385.1137,,no_path_within_search
+MLSD,Kengeri Bus Terminal,MLSD_B,b9aUrVBW,Kengeri Bus Stand,178.4948,,no_path_within_search
+MLSD,Kengeri Bus Terminal,MLSD_B,jfYWCCAO,CS-Kengeri Bus Stand,217.9604,,no_path_within_search
+MLSD,Kengeri Bus Terminal,MLSD_B,vhkVNxGb,Kengeri Bus Stand,209.7291,,no_path_within_search
+KGIT,Kengeri,KGIT_A,3GQfHTZf,Kengeri Metro Station,55.5302,83.4168,connected
+KGIT,Kengeri,KGIT_A,MCGhrVs1,Kengeri Metro Station,74.539,,no_path_within_search
+KGIT,Kengeri,KGIT_B,3GQfHTZf,Kengeri Metro Station,58.4308,,no_path_within_search
+KGIT,Kengeri,KGIT_B,MCGhrVs1,Kengeri Metro Station,71.0832,98.195,connected
+CLGA,Challaghatta,CLGA_A,KKvlGFOA,RR Medical College,145.8872,321.5758,connected
+CLGA,Challaghatta,CLGA_A,kPIIx6wh,RR Medical College,146.0682,351.6786,connected
+CLGA,Challaghatta,CLGA_A,mRgWom7T,RR Medical College,63.3756,481.3894,over_limit
+CLGA,Challaghatta,CLGA_A,oVve0sKf,CS-RR Medical College,100.37,282.2214,connected
+CLGA,Challaghatta,CLGA_B,KKvlGFOA,RR Medical College,153.4763,195.9632,connected
+CLGA,Challaghatta,CLGA_B,kPIIx6wh,RR Medical College,160.36,226.0659,connected
+CLGA,Challaghatta,CLGA_B,mRgWom7T,RR Medical College,92.435,355.7767,connected
+CLGA,Challaghatta,CLGA_B,oVve0sKf,CS-RR Medical College,111.4261,167.566,connected

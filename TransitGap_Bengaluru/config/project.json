@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-09",
+  "crs": 32643,
+  "bus_m": 400,
+  "metro_m": 800,
+  "edge_buffer_m": 2000,
+  "transfer_m": 400,
+  "weights": {
+    "walking": 0.5,
+    "availability": 0.3,
+    "transfer": 0.2
+  },
+  "max_stops": 3,
+  "detour_limit": null,
+  "solver": null,
+  "seed": 42,
+  "raw": "data/raw",
+  "out": "data/processed",
+  "gtfs_commit": "9932a4feec2df3d6586e16501cafb132e5d62fc8",
+  "walking_snap_m": {
+    "demand": 75,
+    "bus": 45,
+    "gate": 45
+  },
+  "shape_offset_m": 100,
+  "shape_order_tolerance_m": 35,
+  "routing_search_m": 2000
+}

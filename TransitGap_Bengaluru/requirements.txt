@@ -1,0 +1,4 @@
+# Tested with Debian 13 system packages. Do not install PyQGIS from pip.
+# apt install qgis python3-qgis python3-gdal python3-numpy gdal-bin git curl
+# /usr/bin/python3 3.13.5, QGIS 3.40.6, GDAL 3.10.3
+numpy==2.2.4

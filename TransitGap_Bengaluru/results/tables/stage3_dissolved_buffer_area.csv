@@ -1,0 +1,4 @@
+mode,threshold_m,clipped_union_area_km2,segments_per_quadrant
+bus,400,525.5124134319045,24
+metro,800,120.12890330638182,24
+linked,400,500.31023842680725,24

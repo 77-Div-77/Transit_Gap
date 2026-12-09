@@ -1,0 +1,29 @@
+{
+  "demand_cells": 86978,
+  "known_population": 6048447.282546113,
+  "model_area_km2": 717.2095771547213,
+  "nodata_cells": 2562,
+  "active_bus_patterns": 8457,
+  "analysed_bus_stops": 5160,
+  "stops_beyond_buffer_for_transfer": 17,
+  "metro_stations": 88,
+  "no_demand_snap": 12275,
+  "no_bus_snap": 60,
+  "no_gate_snap": 1,
+  "linked_stops": 3699,
+  "candidate_transfers": 1603,
+  "route_witnesses": 357327,
+  "station_status": {
+    "proxy_only": 7,
+    "multiple_supported_routes": 76,
+    "unresolved": 5
+  },
+  "transfer_status": {
+    "station_point_proxy": 41,
+    "connected": 647,
+    "over_limit": 414,
+    "no_path_within_search": 493,
+    "unsupported_snap": 8
+  },
+  "nonnull_index": 55657
+}

@@ -1,0 +1,89 @@
+station_id,station_name,lines,mapped_entrances,proxy_only,nearby_stops,connected_stops,unresolved_stops,nearest_confirmed_m,continuous_routes,station_status
+SGRC,S.G. Palya (Suddagunte Palya),PINK,0,1,7,0,7,,0,proxy_only
+JDHP,Jayadeva Hospital,"PINK,YELLOW",12,0,13,9,4,21.6779,243,multiple_supported_routes
+NSPL,N.S. Palya - J.P. Nagar 4th Phase,PINK,0,1,9,0,9,,0,proxy_only
+IIMB,Bilekahalli-I.I.M.B,PINK,0,1,5,0,5,,0,proxy_only
+HIMU,Hulimavu,PINK,0,1,4,0,4,,0,proxy_only
+GTGR,Kalena Agrahara,PINK,0,1,6,0,6,,0,proxy_only
+APTS,Silk Institute,GREEN,2,0,7,2,4,42.3617,109,multiple_supported_routes
+TGTP,Thalaghattapura,GREEN,2,0,6,2,4,9.3354,108,multiple_supported_routes
+VJRH,Vajarahalli,GREEN,2,0,6,2,4,40.1793,119,multiple_supported_routes
+KLPK,Doddakallasandra,GREEN,2,0,6,2,2,37.9529,122,multiple_supported_routes
+APRC,Konanakunte Cross,GREEN,2,0,12,7,3,33.8186,176,multiple_supported_routes
+PUTH,Yelachenahalli,GREEN,5,0,8,3,5,48.9253,144,multiple_supported_routes
+JPN,Jaya Prakash Nagar,GREEN,3,0,10,5,0,75.8285,154,multiple_supported_routes
+BSNK,Banashankari,GREEN,3,0,12,4,2,74.4417,142,multiple_supported_routes
+RVR,Rashtreeya Vidyalaya Road,"GREEN,YELLOW",3,0,10,6,2,125.7792,62,multiple_supported_routes
+JYN,Jayanagar,GREEN,3,0,13,10,0,34.0793,137,multiple_supported_routes
+SECE,South End Circle,GREEN,3,0,10,8,0,62.8618,174,multiple_supported_routes
+LBGH,Lalbagh,GREEN,3,0,8,7,0,140.601,79,multiple_supported_routes
+NLC,National College,GREEN,3,0,9,4,0,103.9293,141,multiple_supported_routes
+KRMT,Krishna Rajendra Market,GREEN,7,0,15,9,0,107.267,610,multiple_supported_routes
+CKPE,Chickpete,GREEN,4,0,7,2,0,263.8477,65,multiple_supported_routes
+KGWA,"Nadaprabhu Kempegowda Station, Majestic","GREEN,PURPLE",5,0,9,3,6,250.2432,30,multiple_supported_routes
+SPGD,Mantri Square Sampige Road,GREEN,3,0,12,5,3,190.9136,450,multiple_supported_routes
+SPRU,Srirampura,GREEN,3,0,5,3,2,42.9982,66,multiple_supported_routes
+KVPR,Mahakavi Kuvempu Road,GREEN,3,0,7,5,0,89.0894,65,multiple_supported_routes
+RJNR,Rajajinagar,GREEN,3,0,10,7,0,61.3769,148,multiple_supported_routes
+MHLI,Mahalakshmi,GREEN,4,0,9,7,0,11.4386,114,multiple_supported_routes
+SSFY,Sandal Soap Factory,GREEN,2,0,4,3,0,38.0422,74,multiple_supported_routes
+YPM,Yeshwantpur,GREEN,6,0,5,1,3,44.6479,239,multiple_supported_routes
+YPI,Goraguntepalya,GREEN,4,0,6,3,3,121.6309,347,multiple_supported_routes
+PEYA,Peenya,GREEN,1,0,6,0,6,,0,unresolved
+PYID,Peenya Industry,GREEN,2,0,2,1,0,53.2652,243,multiple_supported_routes
+JLHL,Jalahalli,GREEN,2,0,10,9,0,58.0138,433,multiple_supported_routes
+DSH,Dasarahalli,GREEN,2,0,2,1,0,55.8483,291,multiple_supported_routes
+NGSA,Nagasandra,GREEN,3,0,6,3,3,71.367,155,multiple_supported_routes
+MNJN,Manjunathanagara,GREEN,0,1,5,0,5,,0,proxy_only
+JIDL,Chikkabidarakallu,GREEN,0,1,5,0,5,,0,proxy_only
+BIET,Madavara,GREEN,3,0,3,3,0,77.6527,183,multiple_supported_routes
+RGDT,Ragigudda,YELLOW,2,0,5,2,0,46.6164,105,multiple_supported_routes
+BTML,BTM Layout,YELLOW,2,0,11,4,3,103.2054,105,multiple_supported_routes
+SBJT,Central Silk Board,YELLOW,3,0,8,2,5,44.9892,107,multiple_supported_routes
+HSRL,Bommanahalli,YELLOW,1,0,6,1,4,140.5791,220,multiple_supported_routes
+OFDC,Hongasandra,YELLOW,2,0,5,1,4,178.644,163,multiple_supported_routes
+MSRN,Kudlu Gate,YELLOW,2,0,6,3,3,23.2949,192,multiple_supported_routes
+CKBR,Singasandra,YELLOW,2,0,6,4,2,20.9816,171,multiple_supported_routes
+BSRD,Hosa Road,YELLOW,2,0,11,3,8,146.6639,178,multiple_supported_routes
+HOSR,Beratena Agrahara,YELLOW,2,0,2,1,1,36.0885,151,multiple_supported_routes
+ETCT,Electronic City,YELLOW,3,0,7,3,3,117.2566,207,multiple_supported_routes
+ECTN,Infosys Foundation Konappana Agrahara,YELLOW,3,0,13,7,6,54.6815,229,multiple_supported_routes
+HSKR,Huskur Road,YELLOW,2,0,6,5,1,147.8882,182,multiple_supported_routes
+HBGI,Biocon Hebbagodi,YELLOW,1,0,3,2,1,223.362,103,multiple_supported_routes
+BMSD,Delta Electronics Bommasandra,YELLOW,2,0,8,7,0,8.1233,176,multiple_supported_routes
+VSWA,"Sir M. Visvesvaraya Stn., Central College",PURPLE,5,0,11,8,0,70.8158,799,multiple_supported_routes
+VDSA,"Dr. B. R. Ambedkar Station, Vidhana Soudha",PURPLE,5,0,8,5,0,98.5321,204,multiple_supported_routes
+CBPK,Cubbon Park,PURPLE,7,0,16,11,4,26.1347,526,multiple_supported_routes
+MAGR,Mahatma Gandhi Road,PURPLE,4,0,6,1,1,40.6463,11,multiple_supported_routes
+TTY,Trinity,PURPLE,3,0,9,4,0,30.3017,208,multiple_supported_routes
+HLRU,Halasuru,PURPLE,1,0,4,4,0,159.4342,231,multiple_supported_routes
+IDN,Indiranagar,PURPLE,3,0,8,8,0,10.0667,89,multiple_supported_routes
+SVRD,Swami Vivekananda Road,PURPLE,5,0,8,7,0,57.5354,261,multiple_supported_routes
+BYPH,Baiyappanahalli,PURPLE,3,0,9,6,1,53.609,216,multiple_supported_routes
+WHTM,Whitefield (Kadugodi),PURPLE,2,0,6,5,1,34.9905,134,multiple_supported_routes
+UWVL,Hopefarm Channasandra,PURPLE,2,0,2,1,0,367.4096,77,multiple_supported_routes
+KDGD,Kadugodi Tree Park,PURPLE,2,0,4,4,0,54.439,176,multiple_supported_routes
+ITPL,Pattandur Agrahara,PURPLE,3,0,4,4,0,82.3902,181,multiple_supported_routes
+SSHP,Sri Sathya Sai Hospital,PURPLE,2,0,2,2,0,161.0548,51,multiple_supported_routes
+VDHP,Nallurahalli,PURPLE,4,0,4,3,1,175.6388,51,multiple_supported_routes
+KDNH,Kundalahalli,PURPLE,2,0,6,6,0,94.1867,50,multiple_supported_routes
+VWIA,Seetharampalya,PURPLE,2,0,4,0,4,,0,unresolved
+DKIA,Hoodi,PURPLE,2,0,2,2,0,155.3063,115,multiple_supported_routes
+GDCP,Garudacharpalya,PURPLE,2,0,5,4,0,179.2798,132,multiple_supported_routes
+MDVP,Singayyanapalya,PURPLE,1,0,4,0,4,,0,unresolved
+KRAM,Krishnarajapura,PURPLE,3,0,6,5,1,49.5524,281,multiple_supported_routes
+JTPM,Benniganahalli,PURPLE,2,0,3,2,1,166.2422,348,multiple_supported_routes
+BRCS,Krantivira Sangolli Rayanna Railway Station,PURPLE,4,0,8,4,3,91.124,186,multiple_supported_routes
+MIRD,Magadi Road,PURPLE,3,0,6,4,2,8.9446,185,multiple_supported_routes
+HSLI,"Sri Balagangadharanatha Swamiji Station, Hosahalli",PURPLE,3,0,9,7,0,90.447,149,multiple_supported_routes
+VJN,Vijayanagar,PURPLE,2,0,6,6,0,201.956,169,multiple_supported_routes
+AGPP,Attiguppe,PURPLE,3,0,10,3,2,93.8843,141,multiple_supported_routes
+DJNR,Deepanjali Nagar,PURPLE,2,0,6,2,4,41.2083,114,multiple_supported_routes
+MYRD,Mysore Road,PURPLE,4,0,7,5,2,44.8444,347,multiple_supported_routes
+NYHM,Pantharapalya - Nayandahalli,PURPLE,2,0,4,1,3,380.9925,255,multiple_supported_routes
+RRRN,Rajarajeshwari Nagar,PURPLE,2,0,6,2,4,24.7733,11,multiple_supported_routes
+BGUC,Jnanabharathi,PURPLE,3,0,4,4,0,63.7469,256,multiple_supported_routes
+PATG,Pattanagere,PURPLE,2,0,5,0,5,,0,unresolved
+MLSD,Kengeri Bus Terminal,PURPLE,2,0,7,0,7,,0,unresolved
+KGIT,Kengeri,PURPLE,2,0,2,2,0,83.4168,183,multiple_supported_routes
+CLGA,Challaghatta,PURPLE,2,0,4,4,0,167.566,205,multiple_supported_routes
