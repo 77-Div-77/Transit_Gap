@@ -1,0 +1,56 @@
+{
+  "valid_layers": 67,
+  "groups": [
+    "00 Study Area",
+    "01 Administrative Boundaries",
+    "02 BMTC Transport Network",
+    "03 Operational Namma Metro",
+    "04 Pedestrian and Road Networks",
+    "05 WorldPop Population",
+    "06 Walking Accessibility",
+    "07 Multimodal Accessibility",
+    "08 Population and Transit Gaps",
+    "09 Pilot Area and Feeder Candidates",
+    "10 Baseline Scenario",
+    "11 Heuristic Scenario",
+    "12 Optimized Scenario",
+    "13 Validation and Field Samples"
+  ],
+  "themes": [
+    "00 Overview",
+    "01 Integrated transport",
+    "02 Bus walks",
+    "03 Ward access",
+    "04 Transit gaps",
+    "05 Candidates",
+    "06 Baseline",
+    "07 Heuristic",
+    "08 Optimized",
+    "09 Field sample"
+  ],
+  "bookmarks": [
+    "Greater Bengaluru",
+    "Kundalahalli pilot"
+  ],
+  "layouts": [
+    "01  Greater Bengaluru and its five corporations",
+    "02  Bus and metro networks",
+    "03  Population by ward",
+    "04  How far is a bus stop on foot?",
+    "05  Multimodal accessibility by demand cell",
+    "06  Population-weighted ward accessibility",
+    "07  Where residents lack qualifying metro access",
+    "08  Bus connections at metro stations",
+    "09  Kundalahalli feeder candidates",
+    "10  Three proposed stops to Kundalahalli Metro",
+    "11  How the feeder changes metro access",
+    "12  Kundalahalli field verification plan"
+  ],
+  "resolution": [
+    3779,
+    2125
+  ],
+  "relative": true,
+  "scenario_match": true,
+  "bus_patterns": 8264
+}

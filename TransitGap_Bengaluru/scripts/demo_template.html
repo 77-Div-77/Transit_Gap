@@ -1,0 +1,81 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TransitGap Bengaluru</title>
+<style>__CSS__</style>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#102D3D;font:15px/1.4 system-ui,Arial,sans-serif;background:#F8FAFB}main{display:grid;grid-template-columns:345px 1fr;height:100vh}aside{padding:23px 22px;background:white;overflow:auto;border-right:1px solid #d0dfe3}header{font-size:12px;font-weight:750;letter-spacing:2px;color:#14877D}h1{font-size:27px;line-height:1.15;letter-spacing:-.8px;margin:10px 0 16px}h2{font-size:14px;margin:19px 0 8px}button,select{font:inherit;cursor:pointer;color:#102D3D;border:1px solid #bfd1d8;background:#fff;border-radius:7px;padding:8px}button:focus-visible,select:focus-visible{outline:3px solid #D6A044}nav{display:grid;grid-template-columns:1fr 1fr;gap:6px}button[aria-pressed=true]{background:#102D3D;color:white;border-color:#102D3D}select{width:100%}#map{background:#eaf1f3;min-height:360px}#stats{margin-top:15px;background:#eff7f6;border-radius:9px;padding:14px}strong{font-size:32px;line-height:1.1;color:#096c65;display:block}small,.muted{color:#476170;font-size:12px}dl{margin:12px 0 0;display:grid;grid-template-columns:1fr auto;font-size:14px;row-gap:5px}dd{font-weight:700;text-align:right;margin:0}p{margin:10px 0;font-size:13px}.checks{display:grid;grid-template-columns:1fr 1fr;gap:7px 4px;font-size:13px}input{accent-color:#14877D}label{cursor:pointer}#legend{background:#fffffff7;padding:14px 16px;border-radius:8px;box-shadow:0 2px 14px #102d3d20;min-width:152px;font:13px/1.75 system-ui;color:#102D3D}#legend i{display:inline-block;width:12px;height:12px;margin-right:7px;border-radius:2px;vertical-align:middle}.leaflet-popup-content{min-width:220px;font:14px/1.55 system-ui;color:#102D3D}.leaflet-popup-content b{font-size:16px}.leaflet-container{font-family:system-ui}.leaflet-control-attribution{font-size:10px}.tip{font-size:12px;font-weight:600}.key{margin:12px 0;border-top:1px solid #dfebee;padding-top:10px}#fit{width:100%;font-size:13px;margin-top:14px}
+@media(max-width:720px){main{display:flex;flex-direction:column;height:auto}#map{order:-1;height:54vh;min-height:350px}aside{padding:15px}h1{font-size:22px}#legend{font-size:10px;min-width:110px;padding:7px;line-height:1.5}.leaflet-control-attribution{max-width:250px}}
+</style></head><body><main><aside><header>TRANSITGAP &nbsp; / &nbsp; BENGALURU</header><h1 id="title">Where are the gaps?</h1>
+<nav><button data-scene="0">City overview</button><button data-scene="1">Baseline</button><button data-scene="2">Heuristic</button><button data-scene="3">Optimized</button></nav>
+<section id="stats" aria-live="polite"></section><p id="story"></p>
+<section id="cityControls"><h2>Ward shading</h2><select aria-label="Ward shading" id="metric"><option value="underserved_pct">Underserved share</option><option value="weighted_A">Weighted accessibility</option><option value="population">Estimated population</option></select></section>
+<h2>Map layers</h2><div id="checks" class="checks"></div><button id="fit">Reset map extent</button>
+<p class="muted key">Select a ward, station or stop to inspect it. Use + and − to zoom. Drag to pan.</p>
+<small>9 Dec 2026 service model · WorldPop 2025<br>Potential access only. Field visits pending.</small></aside><div id="map" aria-label="Interactive Bengaluru transit map"></div></main>
+<script>__LEAF__</script>
+<script>
+const data=__DATA__;
+const el=id=>document.getElementById(id), navy='#102D3D',teal='#14877D',red='#C65A45',amber='#D6A044',purple='#7652A8',gray='#959EAC',blue='#5884a4';
+const fmt=x=>Number(x).toLocaleString('en-US',{maximumFractionDigits:0}),pct=x=>Number(x).toFixed(2)+'%',km=x=>(x/1000).toFixed(2)+' km',esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const map=L.map('map',{zoomSnap:.1,zoomAnimation:false,fadeAnimation:false,preferCanvas:true,minZoom:9,maxZoom:18,attributionControl:false});
+L.control.attribution({prefix:'Leaflet'}).addAttribution('GBA · WorldPop · Vonter GTFS · © OpenStreetMap contributors').addTo(map);
+L.control.scale({imperial:false}).addTo(map);
+const controls=L.control({position:'bottomright'});controls.onAdd=()=>{let d=L.DomUtil.create('div');d.id='legend';return d};controls.addTo(map);
+map.createPane('corridors');map.getPane('corridors').style.zIndex=410;map.getPane('corridors').style.pointerEvents='none';const layers={},ramps={underserved_pct:[[5,15,30,50],['#fceee5','#f6c7a8','#e89270',red,'#862f29'],['Under 5%','5 to <15%','15 to <30%','30 to <50%','50% or more']],weighted_A:[[.2,.4,.6,.8],['#e7f4ef','#b6e3d5','#65beaa',teal,'#074d50'],['0 to <0.2','0.2 to <0.4','0.4 to <0.6','0.6 to <0.8','0.8 to 1']],population:[[10000,15000,20000,30000],['#e8f1f6','#bfdce8','#80b4ce','#397f9e','#164768'],['Under 10,000','10,000 to <15,000','15,000 to <20,000','20,000 to <30,000','30,000 or more']]};
+let scene=0,metric='underserved_pct';
+function wardStyle(f){const r=ramps[metric],v=f.properties[metric];return{color:'#fff',weight:.75,fillOpacity:.93,fillColor:v==null?gray:r[1][r[0].filter(k=>v>=k).length]}}
+function bind(layer,title,body){layer.bindTooltip(esc(title),{className:'tip',sticky:true}).bindPopup('<b>'+esc(title)+'</b><br>'+body)}
+function points(key,color,radius,describe){return L.geoJSON(data[key],{pointToLayer:(f,ll)=>L.circleMarker(ll,{radius,color:'white',weight:1,fillOpacity:1,fillColor:typeof color==='function'?color(f.properties):color}),onEachFeature:(f,l)=>describe(f.properties,l)})}
+layers.wards=L.geoJSON(data.wards,{style:wardStyle,onEachFeature:(f,l)=>{let w=f.properties;bind(l,w.ward_name,esc(w.corporation)+' · '+esc(w.ward_uid)+'<br>Population '+fmt(w.population)+'<br>Metro access '+pct(w.combined_pct)+'<br>Underserved '+fmt(w.underserved_pop)+' ('+pct(w.underserved_pct)+')<br>Weighted index '+Number(w.weighted_A).toFixed(3)+'<br>Unresolved '+fmt(w.combined_unknown_pop))}});
+function outline(k,c,w){return L.geoJSON(data[k],{style:{color:c,weight:w,fill:false,interactive:false},interactive:false})}
+layers.corp=outline('corp',navy,1.6);
+layers.rail=outline('rail',purple,3);
+layers.pilot=outline('pilot',navy,3);
+layers.stations=points('stations',purple,5,(v,l)=>bind(l,v.station_name,'Transfer stops '+v.connected_stops+'<br>Distinct routes '+v.continuous_routes+'<br>Shortest transfer '+(v.nearest_confirmed_m==null?'unresolved':fmt(v.nearest_confirmed_m)+' m')+'<br>'+esc(v.screen)+' · '+v.unresolved_stops+' unresolved stops<br>'+(v.proxy_only?'Station proxy only':'Mapped entrances · desktop assessment')));
+layers.candidates=points('candidates',amber,5,(v,l)=>bind(l,v.candidate,esc(v.kind)+' · '+esc(v.road)+'<br>Standalone gain '+fmt(v.individual)+'<br>Field review required'));
+for(const k of ['bus','roads'])layers[k]=L.imageOverlay(data[k].url,data[k].bounds,{opacity:k==='roads'?0.58:0.65,pane:k==='roads'?'overlayPane':'corridors'});
+layers.stops=L.layerGroup(data.stops.map(r=>L.circleMarker([r[0],r[1]],{radius:2.7,weight:.4,color:'white',fillColor:teal,fillOpacity:1}).bindTooltip(esc(r[2]))));
+const captions={wards:'Ward boundaries',corp:'Corporations',bus:'Bus routes',stops:'Bus stops',rail:'Metro lines',stations:'Metro stations',pilot:'Pilot outline',roads:'Pilot streets',candidates:'Candidates',existing:'Existing access',remaining:'Remaining gap',gain:'New access',unknown:'Unresolved',route:'Feeder route',selected:'Selected stops'};
+const pilotBounds=layers.pilot.getBounds().extend(L.geoJSON(data.optimizedLine).getBounds()).pad(.09),cityBounds=layers.corp.getBounds().pad(.04);
+function fit(){map.fitBounds(scene?pilotBounds:cityBounds,{paddingTopLeft:[20,20],paddingBottomRight:[window.innerWidth>720?155:6,24],animate:false})}
+function legend(){
+ let r=ramps[metric],list=scene?[[blue,'Existing access'],[red,'Remaining gap'],[gray,'Unresolved']]:r[1].map((c,i)=>[c,r[2][i]]);
+ if(scene>1)list.push([teal,'New access'],[amber,'Feeder route'],[navy,'Selected sites']);
+ if(!scene&&!map.hasLayer(layers.wards))list=[];if(map.hasLayer(layers.candidates))list.push([amber,'Candidates']);
+ if(map.hasLayer(layers.stations)||map.hasLayer(layers.rail))list.push([purple,'Metro']);
+ if(map.hasLayer(layers.bus))list.push(['#376f92','Bus routes']);
+ if(map.hasLayer(layers.stops))list.push([teal,'Bus stops']);
+ el('legend').innerHTML='<b>'+(scene?'Pilot access':map.hasLayer(layers.wards)?el('metric').selectedOptions[0].text:'Network')+'</b>'+list.map(([c,t])=>'<div><i style="background:'+c+'"></i>'+t+'</div>').join('');
+}
+function update(){
+ const boxes=[...el('checks').querySelectorAll('input')];
+ boxes.forEach(b=>{let layer=layers[b.value];if(!b.checked)map.removeLayer(layer);else if(!map.hasLayer(layer))layer.addTo(map)});
+ for(const k of ['rail','stations','candidates','route','selected'])if(layers[k]&&map.hasLayer(layers[k]))layers[k].bringToFront();
+ legend()
+}
+function show(n){
+ scene=n;map.closePopup();Object.values(layers).forEach(l=>map.removeLayer(l));
+ document.querySelectorAll('[data-scene]').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===n)));
+ el('title').textContent=['Where are the gaps?','Kundalahalli today','Ranked stop choices','Optimized feeder'][n];
+ el('cityControls').hidden=n!==0;
+ let keys=['wards','corp','pilot','bus','stops','rail','stations'],on=['wards','corp','pilot','rail','stations'];
+ let total='50.25%',details=[['Wards','369'],['Measured residents','6,048,447'],['Confirmed gap','1,056,914'],['Unresolved','1,952,089']];
+ if(n){
+ const row=data.stats[n-1],mode=n===2?'heuristic':'optimized';
+ total=pct(row.coverage_pct);details=[['Qualifying residents',fmt(row.covered)],['Additional residents','+'+fmt(row.gain)],['Remaining gap',fmt(row.remaining)],['Unresolved',fmt(row.unknown)],['Change',Number(row.pp).toFixed(2)+' pp'],['Inbound route',n===1?'None':row.route+' · '+km(row.length_m)]];
+ keys=['roads','pilot','existing','remaining','unknown'];if(n>1)keys.push('gain','route','selected');
+ on=keys.slice();keys.push('candidates','rail','stations','bus','stops');
+ for(const [key,color] of Object.entries({existing:blue,remaining:red,unknown:gray,gain:teal})){
+ layers[key]=L.layerGroup(data.cells.features.filter(f=>{let v=f.properties;return (v.baseline===1?'existing':v.baseline<0?'unknown':n>1&&v[mode]?'gain':'remaining')===key}).map(f=>{
+ let v=f.properties,l=L.circleMarker(f.geometry.coordinates.slice().reverse(),{radius:key==='gain'?5:3.6,weight:.6,color:'white',fillColor:color,fillOpacity:.95});bind(l,captions[key],esc(v.cell_id)+'<br>Ward share '+Number(v.population).toFixed(1)+' residents');return l}))
+ }
+ if(n>1){
+ layers.route=outline(mode+'Line',amber,5);
+ layers.selected=points(mode+'Stops',navy,7,(v,l)=>bind(l,v.candidate,esc(v.station)+' Metro · '+v.route+'<br>Inbound path '+km(v.length_m)+'<br>Standalone gain '+fmt(v.individual)+'<br>Lost if removed '+fmt(v.exclusive)+'<br>'+esc(v.status)+' · '+esc(v.reason)))
+ }}
+ el('stats').innerHTML='<small>'+(n?'Kundalahalli · 46,005 residents':'Greater Bengaluru')+'</small><strong>'+total+'</strong>with qualifying metro access<dl>'+details.map(x=>'<dt>'+x[0]+'</dt><dd>'+x[1]+'</dd>').join('')+'</dl>';
+ el('story').textContent=['The dark outline in East marks Kundalahalli. Choose Baseline to inspect its population cells.','Each dot represents a population cell. Switch on Candidates to see all 36 screened sites.','Three sites ranked by standalone reach. Overlapping catchments count once.','F548 serves C0448, C0093 and C0114. It adds 336 residents over the heuristic.'][n];
+ el('checks').innerHTML=keys.map(k=>'<label><input type="checkbox" value="'+k+'" '+(on.includes(k)?'checked':'')+'> '+captions[k]+'</label>').join('');
+ update();fit()
+}
+el('checks').onchange=update;el('metric').onchange=e=>{metric=e.target.value;layers.wards.setStyle(wardStyle);legend()};
+el('fit').onclick=fit;document.querySelectorAll('[data-scene]').forEach(b=>b.onclick=()=>show(+b.dataset.scene));show(0);
+</script></body></html>

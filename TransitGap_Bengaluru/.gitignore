@@ -27,3 +27,8 @@ __pycache__/
 /maps/stage5/*.png
 /maps/stage6/*.png
 /results/local_survey/
+/maps/final/
+/maps/Stage7_Atlas.pdf
+/qgis/styles/
+/demo/TransitGap.html
+/presentation/*.png
