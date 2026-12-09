@@ -1,0 +1,9 @@
+method,budget,reference,recomputed,delta,sets,reason,evidence
+heuristic,0,0.0,0,0.0,1,Unique demand union reproduced,stage5/coverage_matrix.csv + alternatives.csv
+heuristic,1,1376.989980864164,1376.9899808641642,0.0,37,Unique demand union reproduced,stage5/coverage_matrix.csv + alternatives.csv
+heuristic,2,1695.0553037401405,1695.0553037401407,0.0,273,Unique demand union reproduced,stage5/coverage_matrix.csv + alternatives.csv
+heuristic,3,2044.8800152269355,2044.8800152269357,0.0,1210,Unique demand union reproduced,stage5/coverage_matrix.csv + alternatives.csv
+optimal,0,0.0,0,0.0,1,Unique demand union reproduced,stage5/coverage_matrix.csv + alternatives.csv
+optimal,1,1376.989980864164,1376.9899808641642,0.0,37,Unique demand union reproduced,stage5/coverage_matrix.csv + alternatives.csv
+optimal,2,2044.8800152269355,2044.8800152269357,0.0,273,Unique demand union reproduced,stage5/coverage_matrix.csv + alternatives.csv
+optimal,3,2381.3382766637146,2381.338276663715,0.0,1210,Unique demand union reproduced,stage5/coverage_matrix.csv + alternatives.csv

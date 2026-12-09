@@ -18,7 +18,7 @@ themes=project.mapThemeCollection().mapThemes()
 bookmarks=project.bookmarkManager().bookmarks()
 layouts=project.layoutManager().layouts()
 print(len(layers),groups,themes,len(bookmarks),len(layouts),flush=True)
-assert len(layers)==len(root.findLayers())==67 and len(groups)==14 and len(themes)==10 and len(bookmarks)==2 and len(layouts)==12
+assert len(layers)==len(root.findLayers())==(69 if project.mapLayersByName("Directed trials (field checks pending)") else 67) and len(groups)==14 and len(themes)==10 and len(bookmarks)==2 and len(layouts)==12
 assert {n.layer().name() for n in root.findLayers() if n.isVisible()}=={'Five city corporations','GBA study area'}
 for l in layers:
     assert l.isValid() and str(Path.cwd()) in l.source(),(l.name(),l.source())
