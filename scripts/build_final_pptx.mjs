@@ -3,7 +3,7 @@ import path from 'node:path';
 import { Presentation, PresentationFile } from '@oai/artifact-tool';
 
 const deck = Presentation.create({slideSize:{width:1280,height:720}});
-const rows = JSON.parse(await fs.readFile('presentation/final/slides.json','utf8'));
+const rows = JSON.parse(await fs.readFile('presentation/slides.json','utf8'));
 const navy='#102D3D',teal='#14877D',muted='#446072',paper='#F8FAFB';
 function text(slide,name,value,left,top,width,height,style) {
   const shape=slide.shapes.add({name,geometry:'textbox',position:{left,top,width,height}});
@@ -39,4 +39,4 @@ for (const row of rows) {
   slide.speakerNotes.text=[`Time ${row.t} seconds`,`Main point • ${row.subtitle}`,`Script • ${row.script}`,`Technical detail • ${row.technical}`,`Transition • ${row.transition}`].join('\n\n');
 }
 const file=await PresentationFile.exportPptx(deck);
-await file.save('presentation/final/TransitGap_Bengaluru.pptx');
+await file.save('presentation/TransitGap_Bengaluru.pptx');

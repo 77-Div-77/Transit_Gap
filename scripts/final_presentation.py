@@ -1,6 +1,6 @@
 import csv,json
 from pathlib import Path
-p=Path('presentation/final')
+p=Path('presentation')
 rows=[]
 for i,r in enumerate(csv.reader((p/'slides.pipe').open(),delimiter='|'),1):
     title,t,page,subtitle,body,script,technical,transition=r
