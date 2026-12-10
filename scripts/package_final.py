@@ -9,7 +9,7 @@ previous=Path(sys.argv[1]).resolve()
 target=Path(sys.argv[2]).resolve()
 prefix='TransitGap_Bengaluru/'
 overlays=[Path('README.md')]
-for folder in ['scripts','tests','docs','presentation/final','results']:
+for folder in ['scripts','tests','docs','presentation','results']:
     for p in Path(folder).rglob('*'):
         if not p.is_file() or '__pycache__' in p.parts:continue
         if folder=='results' and not p.name.startswith('final_'):continue
@@ -28,6 +28,7 @@ try:
             if rel.name in {'Pasted text.txt','Pasted text(1).txt','Pasted text(3).txt','india.tif'}:continue
             # Full-resolution publication maps are kept. Older stage maps can be regenerated.
             if rel.parts[0]=='maps' and rel.parts[1] in {'stage4','stage5','stage6'} and rel.suffix=='.png':continue
+            if rel.parts[:2]==('presentation','final'):rel=PurePosixPath('presentation',*rel.parts[2:])
             records[rel.as_posix()]=entry
         for p in overlays:records[p.as_posix()]=p
         if len(sys.argv)>3:records['maps/Stage7_Atlas.pdf']=Path(sys.argv[3]).resolve()
